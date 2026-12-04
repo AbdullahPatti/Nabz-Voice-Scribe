@@ -66,7 +66,8 @@ Details and commands: the "Rerun" sections of `results/RUN_NOTES.md`.
 - The phone test was run on a Pixel 8 Pro (14 Nov 2026). Still open: the same test on a mid-range 6-8 GB phone,
   and a decision on the note writer, which takes 256 s per note against a 30 s budget.
 - 5 Dec 2026, same phone: 2B Q4_K_M 31.4 s per note, 0.8B 13.4 s, 4B IQ3_M 218 s (RUN_NOTES "smaller note
-  writers"). IQ3 is the slow part on ARM; next is 4B Q4_K_M and Q4_0 on the phone.
+  writers"). 4B Q4_0 59.9 s, 4B Q4_K_M 87.1 s, both with ~5-5.7 GB peak RAM. Nothing at 4B fits 30 s;
+  the note-writer decision (2B at ~30 s, or 4B Q4 with the note arriving later) is the user's.
 - The release upload above.
 - From "After this" in NEXT_STEPS: correct the own-words references, replace `lexicon.txt` with the DRAP export.
 

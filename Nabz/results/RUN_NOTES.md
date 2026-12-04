@@ -649,6 +649,18 @@ Quality columns are the capped-schema rows of "Rerun: phone-tier note writers" (
    slower at reading the prompt and 5 times slower at writing. The IQ3 (i-quant) kernels are much slower than Q4 on
    this ARM CPU. This run it measured 4.59 / 2.75 t/s (218 s per note) against 3.98 / 2.32 (256 s) on 14 Nov, a
    15-18% run-to-run spread.
-4. Not measured: **4B in a Q4 quant on the phone** (Q4_K_M, the best note writer on the PC, and Q4_0, which
-   llama.cpp repacks for ARM). From the 2B numbers, 4B Q4 should take roughly 60 s per note, which is over the
-   budget but 3-4 times faster than IQ3_M with better notes.
+
+4B in Q4 quants, measured the same evening (`termux_bench_llm.sh Qwen_Qwen3.5-4B-Q4_0.gguf Qwen_Qwen3.5-4B-Q4_K_M.gguf`,
+GGUFs from bartowski/Qwen_Qwen3.5-4B-GGUF, downloaded on the phone):
+
+| note writer | GGUF | prompt t/s | gen t/s | s per note | peak RAM | ref med / strength recall (PC) | ref neg_flips (PC) |
+|---|---|---|---|---|---|---|---|
+| qwen3.5 4b Q4_0 | 2.78 GB | 37.9 | 7.3 | **59.9** | 5,016 MB | not scored | not scored |
+| qwen3.5 4b Q4_K_M | 3.01 GB | 20.7 | 5.3 | **87.1** | 5,656 MB | 88% / 86% | 3 |
+
+4. **The quant matters more than the size.** 4B Q4_0 is 3.6 times faster than 4B IQ3_M (60 s vs 218 s), Q4_K_M
+   2.5 times. Neither fits 30 s: generation alone is 49 s (Q4_0) and 68 s (Q4_K_M).
+5. **Peak RAM is about twice the file size for the Q4 quants** (5.0 and 5.7 GB). Likely cause, not verified: the
+   ARM weight repacking keeps a second copy of the weights beside the memory-mapped file, and `time %M` counts both.
+   Untested: `llama-bench --mmap 0`. Until then, 4B Q4 is not safe on a 6 GB phone.
+6. **4B Q4_0 note quality has not been scored on the PC.** Only Q4_K_M and IQ3_M were.
