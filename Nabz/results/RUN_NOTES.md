@@ -624,3 +624,31 @@ Against the budgets in `config.json` (30 s each, p90):
 **This phone is a flagship with 11.3 GB RAM, not the mid-range 6-8 GB phone `phone/README.md` asks for.** A mid-range
 phone will be slower, so the speech margin may not hold there and the note writer will be further over. Not measured:
 a mid-range phone, a second run when hot, Qwen3.5 2B on a phone, GPU or NPU back ends.
+
+## Phone test: smaller note writers on the Pixel 8 Pro, 5 December 2026
+
+    # in Termux, GGUFs downloaded on the phone with wget from bartowski/Qwen_Qwen3.5-{0.8B,2B}-GGUF
+    bash ~/storage/downloads/nabz/termux_bench_llm.sh    # results/phone/google-pixel-8-pro-llm.txt
+
+Same phone, build and settings as the 14 November test (`llama-bench -p 400 -n 360 -t 4 -r 2`). One run each;
+battery and temperature not recorded. Seconds per note = 400 / prompt t/s + 360 / generation t/s (cold start, p90).
+
+| note writer | GGUF | prompt t/s | gen t/s | s per note | peak RAM | ref med / strength recall (PC) | ref neg_flips (PC) |
+|---|---|---|---|---|---|---|---|
+| qwen3.5 0.8b Q4_K_M | 0.58 GB | 141.4 | 34.1 | **13.4** | 1,183 MB | 28% / 29% | 34 |
+| qwen3.5 2b Q4_K_M | 1.40 GB | 69.4 | 14.1 | **31.4** | 2,670 MB | 78% / 57% | 9 |
+| qwen3.5 4b IQ3_M | 2.48 GB | 4.6 | 2.8 | **218** | 3,580 MB | 85% / 71% | 0 |
+
+Quality columns are the capped-schema rows of "Rerun: phone-tier note writers" (reference transcripts).
+
+1. **2B is at the budget: 31.4 s against 30 s.** Generation varied ±1.56 t/s between the two repetitions, which
+   puts a note between about 29 and 35 s. But its notes are weaker: strength recall 57% vs 71% and 9 negation flips
+   vs 0 for 4B IQ3_M.
+2. **0.8B fits easily (13.4 s) but is not usable**: 28% medicine recall and 34 negation flips on reference text.
+3. **4B IQ3_M is slow for its size, not just because it is 4B.** It is 2.2 times the parameters of 2B but 15 times
+   slower at reading the prompt and 5 times slower at writing. The IQ3 (i-quant) kernels are much slower than Q4 on
+   this ARM CPU. This run it measured 4.59 / 2.75 t/s (218 s per note) against 3.98 / 2.32 (256 s) on 14 Nov, a
+   15-18% run-to-run spread.
+4. Not measured: **4B in a Q4 quant on the phone** (Q4_K_M, the best note writer on the PC, and Q4_0, which
+   llama.cpp repacks for ARM). From the 2B numbers, 4B Q4 should take roughly 60 s per note, which is over the
+   budget but 3-4 times faster than IQ3_M with better notes.
