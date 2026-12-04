@@ -1,0 +1,44 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months, worse on stairs. No swelling, no fever. Panadol 2 tablets twice a day. Light exercise daily. Come back in 1 month.",
+  "witness": null,
+  "raw": "P female 60\nC knee pain|2 months|worst on stairs\nN swelling\nN fever\nM Panadol|2 tablets|twice daily|-|-\nD light exercise\nU return in 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months|worst on stairs"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "2 tablets",
+        "dose": "twice daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "light exercise"
+    ],
+    "follow_up": "return in 1 month"
+  },
+  "timings": {
+    "prompt_n": 105,
+    "predicted_n": 47,
+    "gpu_wall_s": 0.23
+  }
+}

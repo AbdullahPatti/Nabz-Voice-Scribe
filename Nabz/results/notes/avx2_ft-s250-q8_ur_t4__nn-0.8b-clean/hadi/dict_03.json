@@ -1,0 +1,70 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "witness": null,
+  "raw": "P male 44\nC diarrhoea|since last night\nN diarrhoea\nF Hb 10\nM Jismetoril|-|-|in water|-|-\nM Glastrofax|400|three times daily|5 days|-\nM Quadroxeras|-|-|-|-\nM Dagrabexaxab|-|reduce|as needed|-|-\nX Foran\nX Dulcolax",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no diarrhoea"
+    ],
+    "findings": [
+      "Hb 10"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Jismetoril",
+        "strength": null,
+        "dose": null,
+        "frequency": "in water",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Glastrofax",
+        "strength": "400",
+        "dose": "three times daily",
+        "frequency": "5 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Quadroxeras",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Dagrabexaxab",
+        "strength": null,
+        "dose": "reduce",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Foran",
+      "Dulcolax"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 173,
+    "predicted_n": 90,
+    "gpu_wall_s": 0.44
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "transcript": "Khatoon, 26 saal. Do din se peshab mein jalan hai aur baar baar aata hai. Bukhar nahi, kamar mein dard nahi. Pregnant nahi hain. Cipro 500 din mein do baar, teen din. Paani zyada piyein. Peshab ka test karwa lein. Teen din mein farq na pare to dobara aayein.",
+  "witness": null,
+  "raw": "P female 26\nC burning urination|2 days\nC back pain|once daily\nN fever\nN pregnant\nM Cipro|500|twice daily|3 days|-\nI burning skin test\nD drink plenty of water\nU after 14 days",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "back pain",
+        "duration": "once daily"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no pregnant"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cipro",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "3 days",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "burning skin test"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 14 days"
+  },
+  "timings": {
+    "prompt_n": 155,
+    "predicted_n": 60,
+    "gpu_wall_s": 0.47
+  }
+}

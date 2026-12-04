@@ -1,0 +1,82 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "witness": null,
+  "raw": "P male 25\nC headache|-\nC fever|5 days\nC sore throat|-\nN diarrhoea\nN vomiting\nM Cefspositi|-|-|after symptoms\nM Panadol|-|2 tablets|three times daily|-|-\nM Candai|-|Ratine|fever|-|-\nM Eziumx|500|1 tablet|7 days|-|-\nM Typhoid|-|-|when fever\nU after 2 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "sore throat",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no diarrhoea",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cefspositi",
+        "strength": null,
+        "dose": null,
+        "frequency": "after symptoms",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Candai",
+        "strength": null,
+        "dose": "Ratine",
+        "frequency": "fever",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Eziumx",
+        "strength": "500",
+        "dose": "1 tablet",
+        "frequency": "7 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Typhoid",
+        "strength": null,
+        "dose": null,
+        "frequency": "when fever",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 2 days"
+  },
+  "timings": {
+    "prompt_n": 180,
+    "predicted_n": 99,
+    "gpu_wall_s": 0.34
+  }
+}

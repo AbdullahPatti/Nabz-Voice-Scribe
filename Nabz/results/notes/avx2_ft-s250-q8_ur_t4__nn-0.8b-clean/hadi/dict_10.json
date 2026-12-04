@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 68\nN cough\nN fever\nN sitefax\nA Penicillin\nM Zyrtec|-|half tablet|at night|-|-\nX Fexclinatobariz\nX Serc\nM Dastan|-|1 month|-|-|after this\nX augmentin",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [],
+    "negatives": [
+      "no cough",
+      "no fever",
+      "no sitefax"
+    ],
+    "findings": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Dastan",
+        "strength": null,
+        "dose": "1 month",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after this"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Fexclinatobariz",
+      "Serc",
+      "augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 157,
+    "predicted_n": 64,
+    "gpu_wall_s": 0.34
+  }
+}

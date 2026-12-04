@@ -1,0 +1,64 @@
+{
+  "transcript": "Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.",
+  "witness": null,
+  "raw": "P male 35\nC Trotor fever|2 days\nN cough\nN shortness of breath\nF Hb 9\nM Evlorothiazolide|3 days|-|-\nM Panadol|as needed|-|when fever\nM Warms|-|15 days|hot water\nX Dramyx\nD Metin|-|once daily|-|-",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "Trotor fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no shortness of breath"
+    ],
+    "findings": [
+      "Hb 9"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Evlorothiazolide",
+        "strength": "3 days",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Panadol",
+        "strength": "as needed",
+        "dose": null,
+        "frequency": "when fever",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Warms",
+        "strength": null,
+        "dose": "15 days",
+        "frequency": "hot water",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Dramyx"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Metin|-|once daily|-|-"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 142,
+    "predicted_n": 78,
+    "gpu_wall_s": 0.34
+  }
+}

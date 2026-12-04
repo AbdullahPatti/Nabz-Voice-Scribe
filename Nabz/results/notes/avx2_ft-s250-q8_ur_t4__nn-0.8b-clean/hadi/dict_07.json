@@ -1,0 +1,73 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.",
+  "witness": null,
+  "raw": "P male 45\nC sputum|-\nC cough|1 week\nN fever\nM Augmentin|625|twice daily|-|-\nM Terafax|-|half tablet|-|-\nM Fulta sinegi|-|-|-|-\nM 5 days|cough|at night|3 times daily|-|-\nI Cbc test\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Terafax",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Fulta sinegi",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "5 days",
+        "strength": "cough",
+        "dose": "at night",
+        "frequency": "3 times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Cbc test"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 157,
+    "predicted_n": 82,
+    "gpu_wall_s": 0.44
+  }
+}

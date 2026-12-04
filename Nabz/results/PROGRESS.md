@@ -83,13 +83,17 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | 4B Q4_0 note quality (`rerun_notes.py q40`) | done 5 Dec, 384d8e1: equal to IQ3_M, replaces it |
 | synthetic note corpus: 8,000 items (`synth_notes.py`), TTS (7,531 ≤ 28 s) | done |
 | degradation calibrated (sker ft 26% vs Hadi 29%), augmentation | done |
-| transcription of the corpus by both ASR models (PyTorch, GPU) | running |
-| train + eval nn-0.8b-clean, nn-0.8b-dual, nn-0.8b-single, nn-2b-dual | queued |
+| transcription of the corpus by both ASR models (PyTorch, GPU) | done 5 Dec (session closed at 264/7,531 base; resumed, 5568856) |
+| train + eval nn-0.8b-clean, nn-0.8b-dual, nn-0.8b-single, nn-2b-dual | clean done; dual stalled at bs 8 (GPU memory), restarted bs 4 x accum 4 (`dl/queue_nabznote2.sh`); single, 2B queued |
+| train/test overlap audit (`audit_overlap.py`) | done: no clip near-duplicated (3-gram Jaccard max 0.10, longest shared run 5 words); 38/39 answer-key medicine+strength pairs occur in training notes (shared drug list) |
+| app pipeline on the PC (CPU llama-server, nn-0.8b-clean Q4_0) | done: dict_01 in 6.3 s (ASR pair 3.3 s, note 3.0 s, 93 tokens); `note_input` option added for single-input models |
 | baselines: stock 0.8B / 2B on ft transcripts (`small-ft`), stock 4B with both transcripts (`pair`) | queued |
 | choose on Hadi; GGUF Q4_0; test once via llama-server (`eval_nabznote_gguf.py`) | todo |
 | on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | todo |
 | native Android APK | blocked: SDK licences must be accepted by the user |
 | paper draft (`paper/main.tex`, `paper/refs.bib`) | started |
+
+**Push status (5 Dec):** commits after fe7f655 are local only. Pushing per-clip transcripts of the real speakers was blocked by the session's safety check while the repo is public, and that is the right call: nothing more is pushed until the repo is private. Run `git push` yourself once it is.
 
 **For the user:** the GitHub repo is public and tracks the speakers' recordings (56 files under `recordings/` and
 `data/<speaker>/`), while the consent text says they will not be published. Make the repo private or purge them.
