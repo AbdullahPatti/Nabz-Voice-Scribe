@@ -17,7 +17,9 @@ import re
 
 from nabzlib import RESULTS
 from negation_guard import CLAUSE, NEG
-from synth_notes import SYM_EN
+
+# Copy of synth_notes.SYM_EN, so the phone app needs no grammar code; --selftest checks they are equal.
+SYM_EN = {'bukhar': 'fever', 'khansi': 'cough', 'sar dard': 'headache', 'pet dard': 'abdominal pain', 'dast': 'diarrhoea', 'ulti': 'vomiting', 'chakkar': 'dizziness', 'kamzori': 'weakness', 'gala kharab': 'sore throat', 'nazla': 'runny nose', 'zukaam': 'common cold', 'seene mein jalan': 'heartburn', 'kamar dard': 'back pain', 'ghutnon mein dard': 'knee pain', 'saans phoolna': 'shortness of breath', 'kaan dard': 'ear pain', 'aankh lal': 'red eye', 'peshab mein jalan': 'burning urination', 'kharish': 'itching', 'jism par daane': 'skin rash', 'bhook na lagna': 'loss of appetite', 'neend na aana': 'insomnia', 'jodon mein dard': 'joint pain', 'seene mein dard': 'chest pain', 'ghabrahat': 'anxiety', 'sujan': 'swelling', 'balgham': 'sputum', 'qabz': 'constipation', 'khoon aana': 'bleeding', 'thand lagna': 'chills', 'pairon mein sun': 'numbness in feet'}
 
 WINDOW = 4
 EN_SYM = {}
@@ -81,6 +83,8 @@ def selftest():
     n = {"complaints": [{"symptom": "fever", "duration": None}], "negatives": []}
     assert guard(n, "Bukhar hai. Kal bukhar nahi tha.")[0]["complaints"], "said once without negation: keep"
     assert guard({"complaints": [{"symptom": "dizziness"}], "negatives": []}, "Chakkar nahi aate.")[1]
+    from synth_notes import SYM_EN as GRAMMAR
+    assert SYM_EN == GRAMMAR, "SYM_EN is out of date with synth_notes.py"
     print("selftest ok")
 
 
