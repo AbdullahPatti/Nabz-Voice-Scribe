@@ -7,5 +7,6 @@
   "lexicon": "lexicon.txt",
   "llama_url": "http://127.0.0.1:8081",
   "threads": 4,
-  "note_input": "single"
+  "note_input": "dual",
+  "lex_grammar": false
 }

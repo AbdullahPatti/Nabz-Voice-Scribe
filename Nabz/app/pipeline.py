@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE.parent))  # nabzlib, nabznote, drug_check, negation_
 
 from drug_check import in_lexicon, load_lexicon  # noqa: E402
 from nabzlib import find_term  # noqa: E402
-from nabznote import SYSTEM, SYSTEM_SINGLE, to_note, user_message  # noqa: E402
+from nabznote import SYSTEM, SYSTEM_SINGLE, lexicon_grammar, to_note, user_message  # noqa: E402
 from negation_guard import negated  # noqa: E402
 
 CHATML = ("<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n"
@@ -40,6 +40,9 @@ class Pipeline:
         root = (HERE / self.cfg.get("root", "..")).resolve()
         self.p = lambda k: str((root / self.cfg[k]).resolve()) if not Path(self.cfg[k]).is_absolute() else self.cfg[k]
         self.lex = load_lexicon(Path(self.p("lexicon")))
+        names = [l.strip() for l in Path(self.p("lexicon")).read_text(encoding="utf-8").splitlines()
+                 if l.strip() and not l.startswith("#")]
+        self.grammar = lexicon_grammar(names) if self.cfg.get("lex_grammar") else None
 
     def asr(self, model_key, wav):
         t0 = time.perf_counter()
@@ -54,6 +57,8 @@ class Pipeline:
         prompt = CHATML.format(system=SYSTEM if dual else SYSTEM_SINGLE, user=user_message(a, b if dual else None))
         body = {"prompt": prompt, "n_predict": 400, "temperature": 0, "cache_prompt": True,
                 "stop": ["<|im_end|>"]}
+        if self.grammar:
+            body["grammar"] = self.grammar
         req = urllib.request.Request(self.cfg["llama_url"].rstrip("/") + "/completion",
                                      data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
         t0 = time.perf_counter()

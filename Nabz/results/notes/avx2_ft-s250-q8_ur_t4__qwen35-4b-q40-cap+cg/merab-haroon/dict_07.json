@@ -1,0 +1,75 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellowish sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"low grade fever\", \"duration\": \"1 week\"},\n    {\"symptom\": \"shortness of breath on exertion\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 week\"},\n    {\"symptom\": \"abdominal pain\", \"duration\": \"1 week\"},\n    {\"symptom\": \"increased need for air\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take 2 spoons three times daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"cigarettes\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\n  \"advice\": [\n    \"get a check-up\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellowish sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "low grade fever",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "shortness of breath on exertion",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "abdominal pain",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "increased need for air",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take 2 spoons three times daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "cigarettes"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "get a check-up"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 116,
+    "prompt_ms": 72.77,
+    "prompt_per_token_ms": 0.6273275862068965,
+    "prompt_per_second": 1594.0634877009757,
+    "predicted_n": 335,
+    "predicted_ms": 3885.712,
+    "predicted_per_token_ms": 11.633868263473055,
+    "predicted_per_second": 85.95593291525466
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,56 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.",
+  "witness": "خطون شبی سال دو دین سے پیشا میں جلن ہے اور بار بار آتا ہے بوخار نہیں کمر میں درد ہے پرگنن نہیں ہے سیپرو پانسو دین میں دو بار 3 دین پانیز یادا پیئے شاو کو ٹیشٹ کروالے 3 دین میں فرقنا پرے تو دبارا آئے",
+  "raw": "P female 26\nC burning urination|2 days\nC back pain|-\nC dizziness|-\nN fever\nN constipation\nF Hb 12\nM Cipro|500|2 puffs|twice daily|3 days|-\nI ultrasound\nD drink plenty of water\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "back pain",
+        "duration": null
+      },
+      {
+        "symptom": "dizziness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no constipation"
+    ],
+    "findings": [
+      "Hb 12"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cipro",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 264,
+    "predicted_n": 73,
+    "gpu_wall_s": 0.57
+  }
+}

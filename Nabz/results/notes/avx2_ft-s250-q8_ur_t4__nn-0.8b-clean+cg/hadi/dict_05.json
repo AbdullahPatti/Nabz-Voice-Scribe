@@ -1,0 +1,73 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": null,
+  "raw": "P male 50\nC numbness in feet|-\nC burning urination|-\nF blood sugar 111\nF Hb 7\nM Glucophage|7 days|twice daily|-|-\nM Cbc|-|on an empty stomach\nM Paramix|-|-|no numbness\nM Pairlil Glucophage|-|5 ml|twice daily|-|-\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "numbness in feet",
+        "duration": null
+      },
+      {
+        "symptom": "burning urination",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "blood sugar 111",
+      "Hb 7"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "7 days",
+        "dose": "twice daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cbc",
+        "strength": null,
+        "dose": "on an empty stomach",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Paramix",
+        "strength": null,
+        "dose": null,
+        "frequency": "no numbness",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Pairlil Glucophage",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 168,
+    "predicted_n": 88,
+    "gpu_wall_s": 0.44
+  },
+  "complaint_guard": []
+}

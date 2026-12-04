@@ -1,0 +1,47 @@
+{
+  "transcript": "Man, 35 years. Solu-Cortan fever for 2 days. No cough. No breathing problems. Panadolvan deres fever. Worms hot water goli golias, 3 times a day. Come back, if not better, in 3 days.",
+  "witness": null,
+  "raw": "P male 35\nC Solu-Cortan fever|2 days\nC Panadolvan fever|-\nN cough\nN breathing problems\nM Worms|hot water|golias|3 times daily|-|-\nU come back|if not better|3 days|-|-",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "Solu-Cortan fever",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Panadolvan fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no breathing problems"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Worms",
+        "strength": "hot water",
+        "dose": "golias",
+        "frequency": "3 times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "come back|if not better|3 days|-|-"
+  },
+  "timings": {
+    "prompt_n": 120,
+    "predicted_n": 59,
+    "gpu_wall_s": 0.42
+  },
+  "complaint_guard": []
+}

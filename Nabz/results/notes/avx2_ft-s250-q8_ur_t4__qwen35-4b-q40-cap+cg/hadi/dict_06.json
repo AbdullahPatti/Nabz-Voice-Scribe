@@ -1,0 +1,61 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"perioral itching\", \"duration\": null},\n    {\"symptom\": \"itching worse after bathing\", \"duration\": null}\n  ],\n  \"negatives\": [\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Rasac\",\n      \"strength\": \"20\",\n      \"dose\": \"morning on empty stomach\",\n      \"frequency\": \"twice daily\",\"duration\": null,\n      \"instructions\": \"take on empty stomach\"\n    },\n    {\n      \"name\": \"Gaviscon\",\n      \"strength\": null,\n      \"dose\": \"two spoonfuls\",\n      \"frequency\": \"twice daily\",\n      \"duration\": null,\n      \"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid spicy food\"\n  ],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "perioral itching",
+        "duration": null
+      },
+      {
+        "symptom": "itching worse after bathing",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Rasac",
+        "strength": "20",
+        "dose": "morning on empty stomach",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": "take on empty stomach"
+      },
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "two spoonfuls",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid spicy food"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 100,
+    "prompt_ms": 71.457,
+    "prompt_per_token_ms": 0.7145699999999999,
+    "prompt_per_second": 1399.4430216773726,
+    "predicted_n": 285,
+    "predicted_ms": 3329.819,
+    "predicted_per_token_ms": 11.724714788732394,
+    "predicted_per_second": 85.28992116388308
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "witness": "مرد پنیا سال شوگر کا پر آنہ مریز نہار مو شوگر ایک سی اور کانے گئی بعد دو سو خط پہلے گلکو فیز پنسو دین میں دو بار لی رہا تھا اب لکو فیز ہزار دین میں دو بار کانے کے ساتھ تین میں ہی نی وال لیے شوگر ٹیشٹ کروائی ہے پیروں میں سن ہونا نہیں ہے\nاُس اُس اُس اُس اُس اُس",
+  "raw": "P male 55\nC constipation|long-standing\nN numbness in feet\nM Glucophage|1000|2 puffs|as needed|3 months|-\nM Gaviscon|-|1 teaspoon|-|-|after meals\nM Glucophage|500|2 puffs|twice daily|-|-\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": "long-standing"
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "2 puffs",
+        "frequency": "as needed",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 289,
+    "predicted_n": 76,
+    "gpu_wall_s": 0.47
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,70 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "witness": null,
+  "raw": "P male 45\nC shortness of breath|-|5 days|on an empty stomach\nC sputum|1 week\nM Augmentin|625|twice daily|-|-\nM Talaft|-|-|as needed|-|-\nM Crest X-ray|-|-|-|-\nM 5 days|Cough|-|3 teaspoons|three times daily|-\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "-|5 days|on an empty stomach"
+      },
+      {
+        "symptom": "sputum",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Talaft",
+        "strength": null,
+        "dose": null,
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Crest X-ray",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "5 days",
+        "strength": "Cough",
+        "dose": null,
+        "frequency": "3 teaspoons",
+        "duration": "three times daily",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 162,
+    "predicted_n": 85,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

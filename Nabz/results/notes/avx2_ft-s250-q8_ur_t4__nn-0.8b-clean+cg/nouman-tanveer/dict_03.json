@@ -1,0 +1,86 @@
+{
+  "transcript": "Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein.\nGah, Gah.",
+  "witness": null,
+  "raw": "P male 40\nC diarrhoea|since last night\nC diarrhoea|-\nC weakness|-\nN bleeding\nM ORAS|-|1 tablet|-|-\nM Acyclovir|-|Dapha|-|-\nM Flagyl|400|three times daily|5 days|-\nM Gah|-|-|-|-\nM Toforan|-|-|-|-\nD Doodh\nD skin rash|-|-|-|-\nD light daily exercise\nU Hard diarrhoea\nU p male",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "diarrhoea",
+        "duration": null
+      },
+      {
+        "symptom": "weakness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "ORAS",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Acyclovir",
+        "strength": null,
+        "dose": "Dapha",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "three times daily",
+        "frequency": "5 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Gah",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Toforan",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Doodh",
+      "skin rash|-|-|-|-",
+      "light daily exercise"
+    ],
+    "follow_up": "p male"
+  },
+  "timings": {
+    "prompt_n": 187,
+    "predicted_n": 111,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

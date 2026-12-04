@@ -1,0 +1,82 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "witness": null,
+  "raw": "P male 22\nC itching|-\nF Hb 8\nM Zartek|-|1 tablet|-|-|on an empty stomach\nM Nexum|mentolin|2 puffs|twice daily|-|-\nM Zartem|-|as needed|-|when fever\nM Deface|zytoxane|-|-|at night\nM Pursune|-|silti|-|-|after meals\nM Amitriax|-|fukhar|-|-|when fever",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zartek",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Nexum",
+        "strength": "mentolin",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Zartem",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": "when fever",
+        "instructions": null
+      },
+      {
+        "name": "Deface",
+        "strength": "zytoxane",
+        "dose": null,
+        "frequency": null,
+        "duration": "at night",
+        "instructions": null
+      },
+      {
+        "name": "Pursune",
+        "strength": null,
+        "dose": "silti",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      },
+      {
+        "name": "Amitriax",
+        "strength": null,
+        "dose": "fukhar",
+        "frequency": null,
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 154,
+    "predicted_n": 104,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

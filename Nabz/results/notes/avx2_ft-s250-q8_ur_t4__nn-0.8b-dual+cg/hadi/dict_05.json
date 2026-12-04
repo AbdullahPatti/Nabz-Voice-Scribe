@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": "مرد 50 ساتھ شوگر کا پر آنہ مریس نہار موش شوگر ایک سو اصیر کھانے گا دوستہ ساتھ پہلے گلوکو فیج پانس دین میں دو بار لے رہا تھا پلوکو فیجھا چاہد دین میں دو بار کھانے گے چاہد تھا تین مینے والا شوگر ٹیسٹ کروان ہے پیروں میں سون ہونہ نہیں ہے",
+  "raw": "P male 50\nC runny nose|-\nF blood sugar 111\nM Glucophage|200|5 ml|twice daily|1 week|-\nM Ciprofloxacin|20|1 teaspoon|as needed|-|when fever\nM Pioglitazone|100|10 ml|twice daily|1 week|-\nI blood sugar\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "runny nose",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "blood sugar 111"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "200",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Ciprofloxacin",
+        "strength": "20",
+        "dose": "1 teaspoon",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      },
+      {
+        "name": "Pioglitazone",
+        "strength": "100",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 292,
+    "predicted_n": 92,
+    "gpu_wall_s": 0.57
+  },
+  "complaint_guard": []
+}

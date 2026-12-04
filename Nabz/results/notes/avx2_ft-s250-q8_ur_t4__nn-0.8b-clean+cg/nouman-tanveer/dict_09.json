@@ -1,0 +1,66 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "witness": null,
+  "raw": "P male 22\nC shortness of breath|-\nC chest pain|since yesterday\nC Cbc|-|at night|-|-\nN fever\nM Valantolix|-|2 puffs|at 4 days|on an empty stomach\nM Erythrax|-|1 tablet|from Dolorodium|-|-\nM Acycd|-|-|-|-",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "since yesterday"
+      },
+      {
+        "symptom": "Cbc",
+        "duration": "-|at night|-|-"
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Valantolix",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "at 4 days",
+        "duration": "on an empty stomach",
+        "instructions": null
+      },
+      {
+        "name": "Erythrax",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "from Dolorodium",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Acycd",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 148,
+    "predicted_n": 79,
+    "gpu_wall_s": 0.42
+  },
+  "complaint_guard": []
+}

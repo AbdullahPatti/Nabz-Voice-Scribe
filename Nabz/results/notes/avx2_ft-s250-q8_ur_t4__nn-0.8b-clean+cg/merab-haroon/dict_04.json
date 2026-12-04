@@ -1,0 +1,74 @@
+{
+  "transcript": "Khatoon, 55 saal. Acycline BP 167. Suwa hai. Sarbhabi raat raat hai. Chakkar nahi. Atencine mein dard nahi hai. Norvasc 5 raat ko. Ek goli sudo karni hai. Namak kam karna hai. Do hafte baad dikhayein. Cbc 12 check up.",
+  "witness": null,
+  "raw": "P female 55\nC swelling|-\nC headache|at night|-|-\nN dizziness\nF BP 167\nM Norvasc|5|at night|-|-\nM Cbc|12|check up|-|-\nM Atencine|-|-|on an empty stomach\nD reduce salt\nM sudo|-|-|-|-\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": null
+      },
+      {
+        "symptom": "headache",
+        "duration": "at night|-|-"
+      }
+    ],
+    "negatives": [
+      "no dizziness"
+    ],
+    "findings": [
+      "BP 167"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Norvasc",
+        "strength": "5",
+        "dose": "at night",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cbc",
+        "strength": "12",
+        "dose": "check up",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Atencine",
+        "strength": null,
+        "dose": null,
+        "frequency": "on an empty stomach",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "sudo",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "prompt_n": 152,
+    "predicted_n": 81,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

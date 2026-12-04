@@ -1,0 +1,56 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": null,
+  "raw": "P female 60\nC neepend|2 months\nM Serc|-|1 month|-|-\nM Dexamepaira|-|2 tablets|-|-|on an empty stomach\nM Swann|Swell|no fever|-|-\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "neepend",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Serc",
+        "strength": null,
+        "dose": "1 month",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Dexamepaira",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Swann",
+        "strength": "Swell",
+        "dose": "no fever",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 125,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

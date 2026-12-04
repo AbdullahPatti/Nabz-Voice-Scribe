@@ -719,3 +719,48 @@ medicines in the note, ties by fewer wrong medicines unflagged after the cross-c
 The chosen model is then converted to GGUF Q4_0 and run once on the test speakers through llama-server exactly as
 the app does (`eval_nabznote_gguf.py`); that is the result of record. Every variant is also reported on test, but
 none is chosen by it. Baseline: Qwen3.5 4B Q4_0, stock, capped JSON schema, same inputs (A only).
+
+### Nabz-Note protocol addendum (written 5 December 2026, ~04:40, after nn-0.8b-clean's scores and before any dual/single/2B result)
+
+1. **Batch size.** Dual inputs are about twice as long as clean (p99 723 vs 321 tokens). With Qwen3.5's 248k-token
+   vocabulary, batch 8 stalled at the trainer's 0.85 GPU-memory cap (no step logged in 14 min). nn-0.8b-dual and
+   nn-0.8b-single are trained with bs 4 x accum 4, nn-2b-dual with bs 2 x accum 8: the same effective batch of 16
+   and the same 452 optimizer steps as nn-0.8b-clean (`dl/queue_nabznote2.sh`).
+2. **'+lex' variant: lexicon-constrained decoding.** llama.cpp GBNF grammar (`nabznote.lexicon_grammar`) under which
+   an `M` line can only name a `lexicon.txt` drug; all other lines are free. No training. It is run on the GGUF of
+   the chosen model only (`eval_nabznote_gguf.py --lex`), on Hadi first, and kept only if it wins on Hadi by the same
+   choice rule; then test once, both with and without it reported. Known risk, stated before the result: it turns a
+   garbled name into a real but possibly wrong drug, which the gate's exact-lexicon check can no longer catch, so it
+   leans entirely on the said-in-A and heard-in-B checks. First look (nn-0.8b-clean Q4_0, Hadi dict_01, app on the
+   PC): "Azamlac" became the correct "Azomax", and three non-dictated drugs (Tylenol, Paracetamol, Renitec) were
+   written, all flagged by the gate.
+3. **Overlap audit** (`audit_overlap.py`, `results/overlap_nabznote.csv`). No real clip is close to a training
+   dictation: highest word 3-gram Jaccard 0.10, longest shared word run 5, on average 19% of a clip's 3-grams occur
+   somewhere in training (generic phrases such as "bukhar nahi hai"); own-words clips of the test speakers share
+   none. 38 of 39 answer-key (medicine, strength) pairs occur in some training note, because training drugs are drawn
+   from the same lexicon the deployed system uses. Reference-text scores therefore measure copying known drug names
+   in a new context, not recognising unseen ones.
+
+First result, nn-0.8b-clean (trained on gold text, reads A only), all 39 clips: on reference text med_recall 100%,
+strength 100%, neg_recall 80%, 3 negation flips (stock 4B Q4_0: 81% / 71% / 92% / 3). On the phone-pair transcripts
+(ft-s250-q8) med_recall 60%, strength 48%, but 87 extra medicines (4B Q4_0: 31) and 2 avoid violations: trained on
+clean text, it copies whatever drug-like word the ASR wrote. Hadi (dev): 58% medicines, 11 right / 30 wrong, 1 avoid
+violation; 4B Q4_0 62%, 11 / 12, 0.
+4. **Complaint guard** (`complaint_guard.py`, added 5 Dec ~04:30 after seeing nn-0.8b-dual's dev flips, before any
+   test-speaker result was looked at). The negation guard's rule applied to complaints: a complaint whose Roman-Urdu
+   words (from the synthetic grammar's own table `synth_notes.SYM_EN`, never the answer key) occur in transcript A
+   only ever followed by a negation within 4 tokens in the same clause moves to the negatives. Writes
+   `results/notes/<run>+cg/`; scored by the unchanged scorer. It is part of the gate for every system compared,
+   stock 4B included. On Hadi it moved 2 complaints in all runs, both correct ("bukhar nahi" -> fever):
+   nn-0.8b-dual flips 4 -> 3, nn-0.8b-clean 3 -> 2, 4B Q4_0 unchanged (1). Nothing else changed.
+
+nn-0.8b-dual (bs 4 x 4, val loss 0.30 at the end; clean reached 0.03 because its input is the gold text), Hadi:
+med_recall 50%, strength 43%, neg_recall 47%, 4 flips, 0 avoid violations, 11 extra medicines, right / wrong 9 / 11,
+0 wrong unflagged after the cross-check. Dual input cuts extra medicines from 31 (clean) to 11, against 12 for 4B
+Q4_0, at 12 points fewer medicines than 4B. On reference text (A = B = reference) it has 13 flips: B is always Urdu
+script in training and Roman here, an input the model never saw, so the reference row is not a fair condition for
+dual models and is reported only for completeness.
+
+Estimated phone time (`phone_estimate.py`: each note's token counts x Pixel 8 Pro throughput measured for the same
+size; Q4_K_M rates stand in for Q4_0 at 0.8B, which errs slow): nn-0.8b-dual median 3.6 s, p90 4.4 s per note (60 /
+76 generated tokens), 39 of 39 within 30 s; stock 4B Q4_0 39 s / 58 s (270 / 401 tokens), 1 of 39.
