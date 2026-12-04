@@ -1,0 +1,29 @@
+# Nabz phone benchmark, note writer only 2026-12-05 (Termux output as pasted by the user; header lines not captured)
+device: Google Pixel 8 Pro  soc: Tensor G3  threads: 4  (same phone as google-pixel-8-pro.txt)
+
+## Qwen_Qwen3.5-0.8B-Q4_K_M.gguf
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 0.8B Q4_K - Medium      | 542.31 MiB |   772.85 M | CPU        |       4 |           pp400 |        141.42 ± 1.09 |
+| qwen35 0.8B Q4_K - Medium      | 542.31 MiB |   772.85 M | CPU        |       4 |           tg360 |         34.07 ± 0.94 |
+
+build: 961c376 (1)
+peak_ram_mb 1183
+
+## Qwen_Qwen3.5-2B-Q4_K_M.gguf
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 2B Q4_K - Medium        |   1.29 GiB |     1.94 B | CPU        |       4 |           pp400 |         69.35 ± 0.00 |
+| qwen35 2B Q4_K - Medium        |   1.29 GiB |     1.94 B | CPU        |       4 |           tg360 |         14.07 ± 1.56 |
+
+build: 961c376 (1)
+peak_ram_mb 2670
+
+## Qwen_Qwen3.5-4B-IQ3_M.gguf
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen35 4B IQ3_S mix - 3.66 bpw |   2.30 GiB |     4.33 B | CPU        |       4 |           pp400 |          4.59 ± 0.02 |
+| qwen35 4B IQ3_S mix - 3.66 bpw |   2.30 GiB |     4.33 B | CPU        |       4 |           tg360 |          2.75 ± 0.17 |
+
+build: 961c376 (1)
+peak_ram_mb 3580
