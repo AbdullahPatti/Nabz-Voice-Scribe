@@ -1,0 +1,59 @@
+{
+  "transcript": "Khatoon, 55 saal. Acycline BP 167. Suwa hai. Sarbhabi raat raat hai. Chakkar nahi. Atencine mein dard nahi hai. Norvasc 5 raat ko. Ek goli sudo karni hai. Namak kam karna hai. Do hafte baad dikhayein. Cbc 12 check up.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\"symptom\": \"hypertension\", \"duration\": \"nightly\"}\n  ],\n  \"negatives\": [\n    \"dizziness\",\n    \"headache\"\n  ],\n  \"findings\": [\n    \"BP 167\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Norvasc\",\n      \"strength\": \"5\",\n      \"dose\": \"1 tablet at night\",\"frequency\": \"nightly\",\"duration\": \"unknown\",\"instructions\": \"take one tablet at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"salt\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC 12 check up\"\n  ],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"follow up in 2 weeks\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "nightly"
+      }
+    ],
+    "negatives": [
+      "dizziness",
+      "headache"
+    ],
+    "findings": [
+      "BP 167"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Norvasc",
+        "strength": "5",
+        "dose": "1 tablet at night",
+        "frequency": "nightly",
+        "duration": "unknown",
+        "instructions": "take one tablet at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "salt"
+    ],
+    "investigations_ordered": [
+      "CBC 12 check up"
+    ],
+    "advice": [
+      "reduce salt intake",
+      "follow up in 2 weeks"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 106,
+    "prompt_ms": 71.856,
+    "prompt_per_token_ms": 0.6778867924528301,
+    "prompt_per_second": 1475.1725673569363,
+    "predicted_n": 261,
+    "predicted_ms": 3133.757,
+    "predicted_per_token_ms": 12.052911538461538,
+    "predicted_per_second": 82.96750513840097
+  },
+  "complaint_guard": []
+}

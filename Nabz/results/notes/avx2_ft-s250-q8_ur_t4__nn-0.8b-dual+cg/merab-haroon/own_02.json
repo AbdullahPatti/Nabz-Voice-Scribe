@@ -1,0 +1,44 @@
+{
+  "transcript": "9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.",
+  "witness": "انہیں 30 سورٹورکہ پر کچھ دوڑیس میں پر کچھ کچھ پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر",
+  "raw": "P male 9\nC common cold|2 days\nN shortness of breath\nM Penicillin|1000|10 ml|as needed|3 days|when fever\nD reduce dairy\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 9
+    },
+    "complaints": [
+      {
+        "symptom": "common cold",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no shortness of breath"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Penicillin",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": "3 days",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 260,
+    "predicted_n": 50,
+    "gpu_wall_s": 0.43
+  },
+  "complaint_guard": []
+}

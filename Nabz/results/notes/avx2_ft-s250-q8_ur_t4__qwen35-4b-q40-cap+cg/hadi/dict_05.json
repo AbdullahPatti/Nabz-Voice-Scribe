@@ -1,0 +1,52 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"diabetes mellitus\", \"duration\": \"11 years\"}\n  ],\n  \"negatives\": [\n    \"paramyxitis\"\n  ],\n  \"findings\": [\n    \"CBC normal\",\n    \"Hb 7\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"500\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"7 days\",\"duration\": \"1 year\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"sugar test\"\n  ],\"advice\": [],\"follow_up\": \"sugar test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes mellitus",
+        "duration": "11 years"
+      }
+    ],
+    "negatives": [
+      "paramyxitis"
+    ],
+    "findings": [
+      "CBC normal",
+      "Hb 7"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "7 days",
+        "duration": "1 year",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "sugar test"
+    ],
+    "advice": [],
+    "follow_up": "sugar test"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 122,
+    "prompt_ms": 78.127,
+    "prompt_per_token_ms": 0.6403852459016393,
+    "prompt_per_second": 1561.5600240633842,
+    "predicted_n": 225,
+    "predicted_ms": 2776.477,
+    "predicted_per_token_ms": 12.394986607142856,
+    "predicted_per_second": 80.6777797907204
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,71 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"phlegm\", \"duration\": \"1 week\"},\n    {\"symptom\": \"sore throat\", \"duration\": \"1 week\"},\n    {\"symptom\": \"hoarseness\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"dyspnea\"\n  ],\n  \"findings\": [\n    \"sinus mass\",\n    \"size of a grain\"\n  ],\n  \"allergies\": [\n    \"aspirin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Crest X\",\n      \"strength\": \"500\",\n      \"dose\": \"take with food\",\"frequency\": \"twice daily\",\"duration\": \"5 days\",\"instructions\": \"CBC test required\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"aspirin\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC\"\n  ],\"advice\": [\n    \"cough syrup: 2 teaspoons three times daily at night\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "phlegm",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "sore throat",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "hoarseness",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "dyspnea"
+    ],
+    "findings": [
+      "sinus mass",
+      "size of a grain"
+    ],
+    "allergies": [
+      "aspirin"
+    ],
+    "medications": [
+      {
+        "name": "Crest X",
+        "strength": "500",
+        "dose": "take with food",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": "CBC test required"
+      }
+    ],
+    "drugs_to_avoid": [
+      "aspirin"
+    ],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "cough syrup: 2 teaspoons three times daily at night"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 128,
+    "prompt_ms": 74.2,
+    "prompt_per_token_ms": 0.5796875,
+    "prompt_per_second": 1725.0673854447439,
+    "predicted_n": 316,
+    "predicted_ms": 3547.447,
+    "predicted_per_token_ms": 11.261736507936508,
+    "predicted_per_second": 88.79625262900333
+  },
+  "complaint_guard": []
+}

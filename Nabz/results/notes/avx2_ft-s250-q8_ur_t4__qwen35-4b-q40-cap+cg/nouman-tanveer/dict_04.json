@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"10 days\"}\n  ],\n  \"negatives\": [\n    \"dizziness\",\n    \"chest pain\"\n  ],\n  \"findings\": [\n    \"BP 118/80\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorak\",\n      \"strength\": \"5\",\n      \"dose\": \"nightly\",\n      \"frequency\": \"regular\",\"duration\": \"2 weeks\",\"instructions\": \"reduce salt intake\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"continue medication for 2 weeks\",\n    \"reduce salt intake\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "10 days"
+      }
+    ],
+    "negatives": [
+      "dizziness",
+      "chest pain"
+    ],
+    "findings": [
+      "BP 118/80"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorak",
+        "strength": "5",
+        "dose": "nightly",
+        "frequency": "regular",
+        "duration": "2 weeks",
+        "instructions": "reduce salt intake"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "continue medication for 2 weeks",
+      "reduce salt intake"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 71.737,
+    "prompt_per_token_ms": 0.6642314814814815,
+    "prompt_per_second": 1505.499254220277,
+    "predicted_n": 237,
+    "predicted_ms": 2899.973,
+    "predicted_per_token_ms": 12.288021186440679,
+    "predicted_per_second": 81.38006802132296
+  },
+  "complaint_guard": []
+}

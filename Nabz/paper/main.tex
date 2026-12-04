@@ -121,8 +121,15 @@ will raise both coverage and false matches. The synthetic data comes from one TT
 calibrated on the development speaker only. The phone numbers come from a single flagship device.
 
 \section{Ethics}
-\todo{Consent wording; recordings not released; doctor remains in control (nothing auto-accepted that the gate
-flags); on-device processing.}
+The three speakers are adult volunteers who recorded scripted and own-words dictations after reading a consent text
+stating that the recordings are used for this evaluation and will not be published; they contain no patient data
+(the dictations describe invented patients). We therefore release transcripts' aggregate scores, the answer key and
+all synthetic data, but not the audio. \todo{exact consent wording and IRB/ERC status.} The system is a
+documentation aid, not a prescriber: every medicine the gate cannot corroborate is shown for confirmation with its
+reason, a medicine said with a negation is moved to a ``do not give -- confirm'' list, and nothing leaves the phone.
+The failure we most want to prevent, a wrong drug reaching the note unflagged, is the primary safety metric; we
+report it alongside recall rather than folding it into an average. Synthetic training data means no real patient
+or clinician speech was used to train any model.
 
 \bibliographystyle{plainnat}
 \bibliography{refs}

@@ -105,6 +105,21 @@ def to_note(text):
     return note
 
 
+def lexicon_grammar(names):
+    """GBNF for llama.cpp: NabzNote lines where an M line can only name a drug from the lexicon. Every other line is
+    free text. Used by the '+lex' variant (RUN_NOTES, Nabz-Note protocol addendum)."""
+    def q(x):
+        return '"' + x.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    drugs = " | ".join(q(n) for n in sorted(set(names), key=lambda n: (-len(n), n)))
+    return "\n".join([
+        r'root  ::= line ("\n" line)* "\n"?',
+        r'line  ::= mline | oline',
+        r'mline ::= "M " drug "|" fld "|" fld "|" fld "|" fld "|" fld',
+        r'oline ::= [PCNFAXIDU] " " [^\n]*',
+        r'fld   ::= [^|\n]*',
+        "drug  ::= " + drugs])
+
+
 if __name__ == "__main__":
     from nabzlib import ROOT
     n = 0

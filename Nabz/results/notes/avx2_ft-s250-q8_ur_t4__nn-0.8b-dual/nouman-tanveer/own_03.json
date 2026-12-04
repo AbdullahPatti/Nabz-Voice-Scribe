@@ -1,0 +1,43 @@
+{
+  "transcript": "Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.",
+  "witness": "ویمان ویمان ویمان ویمان ویمان ویمان",
+  "raw": "P female 45\nC common cold|1 week\nN vomiting\nF BP 140/90\nM Panadol|-|10 ml|as needed|-|-\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "common cold",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 150,
+    "predicted_n": 45,
+    "gpu_wall_s": 0.39
+  }
+}

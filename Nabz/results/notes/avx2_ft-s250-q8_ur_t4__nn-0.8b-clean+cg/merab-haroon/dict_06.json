@@ -1,0 +1,74 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC bleeding|-\nF Hb 20\nM Gaviscon|-|2 teaspoons|in the morning|-|-\nM Percopad|on an empty stomach|as needed|-|-\nM Ivermectin|-|-|reduce intake\nM Pesubahali|-|white sugar|2 weeks|-|-\nM Warzaar|-|as needed|-|-",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "bleeding",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 20"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "in the morning",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Percopad",
+        "strength": "on an empty stomach",
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Ivermectin",
+        "strength": null,
+        "dose": null,
+        "frequency": "reduce intake",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Pesubahali",
+        "strength": null,
+        "dose": "white sugar",
+        "frequency": "2 weeks",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Warzaar",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 151,
+    "predicted_n": 83,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

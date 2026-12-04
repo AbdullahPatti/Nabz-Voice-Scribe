@@ -1,0 +1,54 @@
+{
+  "transcript": "Khatoon, 68 saal. Serafolov ke nahi hai. Pucrex twice koi raat sun waqt. Koi sargapak nahi. Bukhar nahi khansi nahi. Penicillin se allergy hai. Is liye augmentant nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 68\nC Penicillin\nM Zyrtec|-|half tablet|at night|-|-\nM Pucrex|-|twice daily|as needed|-|-\nX Sargapak\nX Serafolov\nX Bukhar\nX Dastan\nX augmentant\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "Penicillin",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Pucrex",
+        "strength": null,
+        "dose": "twice daily",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Sargapak",
+      "Serafolov",
+      "Bukhar",
+      "Dastan",
+      "augmentant"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 150,
+    "predicted_n": 68,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

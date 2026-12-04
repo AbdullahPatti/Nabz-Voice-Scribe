@@ -1,0 +1,61 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.",
+  "witness": null,
+  "raw": "P female 34\nC fever|3 days\nC skin rash|10|2 nights|red pain\nN bleeding\nF platelets 95,000\nM Serc paradol|-|2 tablets|three times daily|-|-\nM Disprin|-|-|as needed|-|-\nX Profen\nX Califone\nI fever",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "skin rash",
+        "duration": "10|2 nights|red pain"
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Serc paradol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Disprin",
+        "strength": null,
+        "dose": null,
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Profen",
+      "Califone"
+    ],
+    "investigations_ordered": [
+      "fever"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 160,
+    "predicted_n": 76,
+    "gpu_wall_s": 0.44
+  },
+  "complaint_guard": []
+}

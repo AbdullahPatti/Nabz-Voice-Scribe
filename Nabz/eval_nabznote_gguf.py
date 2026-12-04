@@ -15,7 +15,7 @@ import urllib.request
 
 from app.pipeline import CHATML
 from nabzlib import RESULTS, ROOT, append_csv, read_manifest, read_reference
-from nabznote import SYSTEM, SYSTEM_SINGLE, to_note, user_message
+from nabznote import SYSTEM, SYSTEM_SINGLE, lexicon_grammar, to_note, user_message
 from run_note import FIELDS
 
 SERVER = ROOT / "llama.cpp/build/bin/llama-server.exe"
@@ -45,8 +45,11 @@ def main():
     ap.add_argument("--witness")
     ap.add_argument("--single", action="store_true", help="A only (single/clean models)")
     ap.add_argument("--cpu", type=int, help="run on this many CPU threads instead of the GPU")
+    ap.add_argument("--lex", action="store_true", help="'+lex' variant: M lines constrained to lexicon.txt (GBNF)")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
+    grammar = lexicon_grammar(l.strip() for l in (ROOT / "lexicon.txt").read_text(encoding="utf-8").splitlines()
+                              if l.strip() and not l.startswith("#")) if args.lex else None
     dev = ["-t", str(args.cpu), "-ngl", "0"] if args.cpu else ["-ngl", "99"]
     srv = subprocess.Popen([str(SERVER), "-m", str(ROOT / args.gguf), "-c", "2048", "--port", "8082", *dev],
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -73,6 +76,8 @@ def main():
                 system, msg = SYSTEM, user_message(a, b)
             body = {"prompt": CHATML.format(system=system, user=msg), "n_predict": 400, "temperature": 0,
                     "cache_prompt": False, "stop": ["<|im_end|>"]}
+            if grammar:
+                body["grammar"] = grammar
             req = urllib.request.Request(URL + "/completion", data=json.dumps(body).encode(),
                                          headers={"Content-Type": "application/json"})
             t1 = time.perf_counter()

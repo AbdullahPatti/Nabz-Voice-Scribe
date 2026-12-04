@@ -1,0 +1,76 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "witness": null,
+  "raw": "P male 55\nC swelling|long-standing\nN numbness in feet\nM Nexat|-|mo|-|as needed|-|after meals\nM Hath|aadlucophage|1000|twice daily|-|-\nM Glucophage|500|twice daily|-|-|-\nM Doverfax|-|-|-|-|after meals\nI blood sugar\nM Mareeza",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": "long-standing"
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Nexat",
+        "strength": null,
+        "dose": "mo",
+        "frequency": null,
+        "duration": "as needed",
+        "instructions": null
+      },
+      {
+        "name": "Hath",
+        "strength": "aadlucophage",
+        "dose": "1000",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Doverfax",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      },
+      {
+        "name": "Mareeza",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 167,
+    "predicted_n": 86,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

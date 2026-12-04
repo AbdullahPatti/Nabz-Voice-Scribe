@@ -1,0 +1,56 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"vomiting\",\n    \"cramps\",\n    \"penicillin allergy\"\n  ],\n  \"findings\": [],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Serc\",\n      \"strength\": \"1/2 tablet\",\n      \"dose\": \"1/2 tablet\",\n      \"frequency\": \"not specified\",\n      \"duration\": \"10 days\",\"instructions\": \"take at night\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"Augmentin\"\n    ],\"investigations_ordered\": [],\n    \"advice\": [\n      \"follow up in 1 month\"\n    ],\"follow_up\": \"1 month\"\n  }",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "vomiting",
+      "cramps",
+      "penicillin allergy"
+    ],
+    "findings": [],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Serc",
+        "strength": "1/2 tablet",
+        "dose": "1/2 tablet",
+        "frequency": "not specified",
+        "duration": "10 days",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "follow up in 1 month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 78.852,
+    "prompt_per_token_ms": 0.6978053097345133,
+    "prompt_per_second": 1433.0644752193984,
+    "predicted_n": 247,
+    "predicted_ms": 2864.016,
+    "predicted_per_token_ms": 11.642341463414635,
+    "predicted_per_second": 85.89337489734693
+  },
+  "complaint_guard": []
+}

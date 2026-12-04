@@ -1,0 +1,48 @@
+{
+  "transcript": "Man 35 years, sore throat and fever for two days. No cough, no breathing problem. Panadol when there is fever. Warm salt water gargles three times a day. Come back if not better in three days.",
+  "witness": "Man 35 years, sore throat and fever for two days. No cough, no breathing problem. Panadol when there is fever. Warm salt water gargles three times a day. Come back if not better in three days.",
+  "raw": "P male 35\nC sore throat|-\nC fever|2 days\nN cough\nN breathing problem\nM Panadol|-|10 ml|as needed|-|when fever\nD warm salt-water gargles\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "sore throat",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no breathing problem"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "warm salt-water gargles"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 179,
+    "predicted_n": 53,
+    "gpu_wall_s": 0.47
+  }
+}

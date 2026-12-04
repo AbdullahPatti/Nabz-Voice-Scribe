@@ -1,0 +1,56 @@
+{
+  "transcript": "Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.",
+  "witness": null,
+  "raw": "P female 45\nC Kadhaiq|-|1 week\nC Ibupin|-|1 week\nF BP 140/90\nN vomiting\nM Erythrola\nM Pranadol|1000|injured|-|-\nU Depet\nU Pranadol after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "Kadhaiq",
+        "duration": "-|1 week"
+      },
+      {
+        "symptom": "Ibupin",
+        "duration": "-|1 week"
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Erythrola",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Pranadol",
+        "strength": "1000",
+        "dose": "injured",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "Pranadol after 1 week"
+  },
+  "timings": {
+    "prompt_n": 126,
+    "predicted_n": 70,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

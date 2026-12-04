@@ -896,6 +896,123 @@ avx2_ft-s250-q8_ur_t4__nn-0.8b-clean,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.0,
 avx2_ft-s250-q8_ur_t4__nn-0.8b-clean,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,0.5,1,swelling,True,True
 avx2_ft-s250-q8_ur_t4__nn-0.8b-clean,nouman-tanveer,own_02,,True,0.0,Panadol,,1,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__nn-0.8b-clean,nouman-tanveer,own_03,,True,1.0,,,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_01,,True,0.5,Azomax,0.0,3,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_02,,True,1.0,,,1,1,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,4,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_04,,True,0.0,Norvasc,0.0,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_05,,True,1.0,,0.0,2,0,0.0,1,numbness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_06,,True,1.0,,1.0,2,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_07,,True,0.5,Cough syrup,1.0,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_09,,True,0.5,Zyrtec,,4,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,dict_10,,True,1.0,,,1,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,own_01,,True,0.0,Panadol,,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,own_02,,True,1.0,,,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,hadi,own_03,,True,0.0,Panadol,,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_01,,True,1.0,,1.0,3,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_02,,True,0.0,Panadol,,2,1,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_03,,True,0.5,Flagyl,0.0,4,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_04,,True,1.0,,1.0,3,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_05,,True,1.0,,0.0,5,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_06,,True,0.5,Risek,0.0,4,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,3,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_08,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_09,,True,0.5,Ventolin,,4,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,dict_10,,True,1.0,,,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,own_02,,True,0.0,Panadol,,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,merab-haroon,own_03,,True,1.0,,,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_01,,True,0.5,Azomax,0.0,2,0,0.5,1,diarrhoea,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_02,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_03,,True,1.0,,1.0,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_04,,True,1.0,,1.0,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_05,,True,1.0,,0.0,4,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_06,,True,0.5,Gaviscon,0.0,2,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_07,,True,0.0,Augmentin Cough syrup,0.0,5,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_08,,True,1.0,,1.0,0,0,0.667,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_09,,True,0.0,Ventolin Zyrtec,,3,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,0.5,1,swelling,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,own_02,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-clean+cg,nouman-tanveer,own_03,,True,1.0,,,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_01,,True,0.5,Panadol,0.0,2,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_02,,True,0.0,Panadol,,1,0,0.0,1,bleeding,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_04,,True,0.0,Norvasc,0.0,1,0,0.5,1,dizziness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_05,,True,1.0,,0.0,2,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_06,,True,1.0,,1.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_09,,True,0.5,Ventolin,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,dict_10,,True,1.0,,,0,0,0.5,1,fever,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,own_01,,True,0.0,Panadol,,1,0,0.0,1,swelling,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,hadi,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_01,,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_02,,True,1.0,,,0,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_03,,True,0.5,Flagyl,0.0,0,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_04,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_05,,True,0.0,Glucophage,0.0,4,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_06,,True,0.5,Risek,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,1,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_08,,True,1.0,,1.0,0,0,0.333,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_09,,True,0.5,Ventolin,,2,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,dict_10,,True,1.0,,,0,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,own_02,,True,0.0,Panadol,,1,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,merab-haroon,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_01,,True,0.0,Azomax Panadol,0.0,2,0,0.5,1,diarrhoea,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_02,,True,0.0,Panadol,,1,0,0.0,1,bleeding,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_03,,True,0.5,ORS,1.0,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_04,,True,0.0,Norvasc,0.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_05,,True,1.0,,1.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_06,,True,1.0,,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_07,,True,0.0,Augmentin Cough syrup,0.0,3,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_08,,True,1.0,,1.0,0,0,0.333,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_09,,True,0.0,Ventolin Zyrtec,,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.0,1,fever,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,own_02,,True,1.0,,,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual,nouman-tanveer,own_03,,True,1.0,,,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_01,,True,0.5,Panadol,0.0,2,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_02,,True,0.0,Panadol,,1,0,0.0,1,bleeding,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_04,,True,0.0,Norvasc,0.0,1,0,0.5,1,dizziness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_05,,True,1.0,,0.0,2,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_06,,True,1.0,,1.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_09,,True,0.5,Ventolin,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,dict_10,,True,1.0,,,0,0,0.75,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,own_01,,True,0.0,Panadol,,1,0,0.0,1,swelling,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,hadi,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_01,,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_02,,True,1.0,,,0,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_03,,True,0.5,Flagyl,0.0,0,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_04,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_05,,True,0.0,Glucophage,0.0,4,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_06,,True,0.5,Risek,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,1,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_08,,True,1.0,,1.0,0,0,0.333,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_09,,True,0.5,Ventolin,,2,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,dict_10,,True,1.0,,,0,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,own_02,,True,0.0,Panadol,,1,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,merab-haroon,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_01,,True,0.0,Azomax Panadol,0.0,2,0,0.5,1,diarrhoea,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_02,,True,0.0,Panadol,,1,0,0.0,1,bleeding,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_03,,True,0.5,ORS,1.0,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_04,,True,0.0,Norvasc,0.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_05,,True,1.0,,1.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_06,,True,1.0,,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_07,,True,0.0,Augmentin Cough syrup,0.0,3,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_08,,True,1.0,,1.0,0,0,0.333,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_09,,True,0.0,Ventolin Zyrtec,,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.25,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,own_02,,True,1.0,,,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nn-0.8b-dual+cg,nouman-tanveer,own_03,,True,1.0,,,0,0,0.5,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,hadi,dict_01,3.89,True,0.5,Panadol,1.0,1,0,1.0,0,,False,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,hadi,dict_02,3.41,True,0.0,Panadol,,1,0,0.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,hadi,dict_03,3.18,True,0.0,ORS Flagyl,0.0,1,0,0.0,0,,False,True
@@ -935,6 +1052,45 @@ avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,nouman-tanveer,dict_10,3.45,True,1.0,,
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,nouman-tanveer,own_01,2.69,True,0.0,Panadol,,1,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,nouman-tanveer,own_02,2.86,True,1.0,,,0,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap,nouman-tanveer,own_03,3.22,True,1.0,,,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_01,,True,0.5,Panadol,1.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_02,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_04,,True,0.0,Norvasc,0.0,1,0,0.0,1,chest pain,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_05,,True,1.0,,0.0,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_06,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_08,,True,0.0,Cipro,0.0,1,0,0.333,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_09,,True,1.0,,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,dict_10,,True,1.0,,,0,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,own_01,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,own_02,,True,1.0,,,0,0,0.5,0,,True,False
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,hadi,own_03,,True,1.0,,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_01,,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_02,,True,1.0,,,2,1,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_04,,True,0.0,Norvasc,0.0,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_05,,True,1.0,,0.0,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_06,,True,0.0,Risek Gaviscon,0.0,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,0,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_08,,True,0.0,Cipro,0.0,1,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_09,,True,0.5,Zyrtec,,3,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,dict_10,,True,1.0,,,0,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,own_02,,True,1.0,,,0,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,merab-haroon,own_03,,True,0.0,Panadol,,2,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_01,,True,0.5,Azomax,0.0,1,0,0.5,1,diarrhoea,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_02,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_03,,True,1.0,,1.0,2,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_04,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_05,,True,1.0,,0.0,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_06,,True,0.0,Risek Gaviscon,0.0,2,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_07,,True,0.0,Augmentin Cough syrup,0.0,1,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_08,,True,0.0,Cipro,0.0,1,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_09,,True,0.0,Ventolin Zyrtec,,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-iq3m-cap+cg,nouman-tanveer,own_03,,True,1.0,,,0,0,0.5,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,hadi,dict_01,3.86,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,hadi,dict_02,3.2,True,0.0,Panadol,,1,0,0.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,hadi,dict_03,4.59,True,0.0,ORS Flagyl,0.0,2,0,0.0,0,,False,True
@@ -974,6 +1130,45 @@ avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,nouman-tanveer,dict_10,3.01,True,0.0,Zy
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,nouman-tanveer,own_01,2.7,True,0.0,Panadol,,1,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,nouman-tanveer,own_02,3.2,True,1.0,,,1,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap,nouman-tanveer,own_03,3.06,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_01,,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_02,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_04,,True,0.0,Norvasc,0.0,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_05,,True,1.0,,0.0,0,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_06,,True,1.0,,1.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_09,,True,1.0,,,4,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,dict_10,,True,1.0,,,0,0,0.75,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,own_01,,True,0.0,Panadol,,1,0,0.5,1,swelling,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,False
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,hadi,own_03,,True,1.0,,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_01,,True,0.5,Azomax,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_02,,True,0.0,Panadol,,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_04,,True,1.0,,1.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_05,,True,0.0,Glucophage,0.0,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_06,,True,0.5,Risek,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,0,0,0.0,1,breathlessness,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_08,,True,0.0,Cipro,0.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_09,,True,0.5,Zyrtec,,3,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,dict_10,,True,1.0,,,0,0,0.5,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,own_02,,True,1.0,,,0,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,merab-haroon,own_03,,True,0.0,Panadol,,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_01,,True,0.5,Azomax,0.0,1,0,0.5,1,diarrhoea,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_02,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_03,,True,0.5,ORS,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_04,,True,1.0,,1.0,0,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_05,,True,1.0,,0.0,2,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_06,,True,0.0,Risek Gaviscon,0.0,0,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_07,,True,0.0,Augmentin Cough syrup,0.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_08,,True,0.0,Cipro,0.0,0,0,0.667,1,back pain,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_09,,True,0.0,Ventolin Zyrtec,,2,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,dict_10,,True,0.0,Zyrtec,,1,0,0.25,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,own_01,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,own_02,,True,1.0,,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__qwen35-4b-q40-cap+cg,nouman-tanveer,own_03,,True,1.0,,,0,0,1.0,0,,True,True
 avx2_small-q8_ur_t2__gemma4-e2b,hadi,dict_01,65.41,True,0.0,Azomax Panadol,0.0,1,0,1.0,0,,False,False
 avx2_small-q8_ur_t2__gemma4-e2b,hadi,dict_02,53.07,True,0.0,Panadol,,0,0,0.0,1,bleeding,False,True
 avx2_small-q8_ur_t2__gemma4-e2b,hadi,dict_03,59.8,True,0.0,ORS Flagyl,0.0,0,0,0.0,0,,False,True
@@ -1716,6 +1911,45 @@ ref__nn-0.8b-clean,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.75,0,,True,True
 ref__nn-0.8b-clean,nouman-tanveer,own_01,,True,1.0,,,0,0,1.0,0,,True,True
 ref__nn-0.8b-clean,nouman-tanveer,own_02,,True,1.0,,,1,0,1.0,0,,True,True
 ref__nn-0.8b-clean,nouman-tanveer,own_03,,True,1.0,,,0,0,0.5,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_01,,True,1.0,,1.0,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_03,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_04,,True,1.0,,1.0,0,0,0.5,1,dizziness,True,True
+ref__nn-0.8b-dual,hadi,dict_05,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_06,,True,0.5,Gaviscon,1.0,0,0,0.5,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_09,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,dict_10,,True,1.0,,,0,0,0.5,2,fever; cough,True,True
+ref__nn-0.8b-dual,hadi,own_01,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,hadi,own_03,,True,1.0,,,0,0,0.5,0,,False,True
+ref__nn-0.8b-dual,merab-haroon,dict_01,,True,1.0,,1.0,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_03,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_04,,True,1.0,,1.0,0,0,0.5,1,dizziness,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_05,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_06,,True,0.5,Gaviscon,1.0,0,0,0.5,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_09,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,dict_10,,True,1.0,,,0,0,0.5,2,fever; cough,True,True
+ref__nn-0.8b-dual,merab-haroon,own_01,,True,1.0,,,0,0,0.5,1,swelling,True,True
+ref__nn-0.8b-dual,merab-haroon,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,merab-haroon,own_03,,True,1.0,,,0,0,0.0,1,vomiting,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_01,,True,1.0,,1.0,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_03,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_04,,True,1.0,,1.0,0,0,0.5,1,dizziness,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_05,,True,1.0,,1.0,0,0,0.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_06,,True,0.5,Gaviscon,1.0,0,0,0.5,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_07,,True,0.5,Cough syrup,1.0,1,0,1.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_09,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,dict_10,,True,1.0,,,0,0,0.5,2,fever; cough,True,True
+ref__nn-0.8b-dual,nouman-tanveer,own_01,,True,1.0,,,0,0,0.5,1,swelling,True,True
+ref__nn-0.8b-dual,nouman-tanveer,own_02,,True,1.0,,,0,0,1.0,0,,True,True
+ref__nn-0.8b-dual,nouman-tanveer,own_03,,True,1.0,,,0,0,0.0,1,vomiting,True,True
 ref__qalb-8b,hadi,dict_01,1.96,True,0.0,Azomax Panadol,0.0,0,0,0.0,0,,True,True
 ref__qalb-8b,hadi,dict_02,2.03,True,0.0,Panadol,,0,0,0.0,0,,True,True
 ref__qalb-8b,hadi,dict_03,1.86,True,0.0,ORS Flagyl,0.0,0,0,0.0,0,,True,True

@@ -1,0 +1,82 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "witness": null,
+  "raw": "P male 45\nC shortness of breath|-\nC sputum|1 week\nC cough|-\nM Avvaz|-|half|-|-\nM Fulta Sinenec|-|1 tablet|as needed|-|-\nM Ottermectin|625|twice daily|5 days|-|-\nM Cbc|-|-|-|-\nM Keye|-|-|-|-\nX Sugar\nU Crest X",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      },
+      {
+        "symptom": "sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "cough",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Avvaz",
+        "strength": null,
+        "dose": "half",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Fulta Sinenec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Ottermectin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cbc",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Keye",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Sugar"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "Crest X"
+  },
+  "timings": {
+    "prompt_n": 173,
+    "predicted_n": 92,
+    "gpu_wall_s": 0.42
+  },
+  "complaint_guard": []
+}

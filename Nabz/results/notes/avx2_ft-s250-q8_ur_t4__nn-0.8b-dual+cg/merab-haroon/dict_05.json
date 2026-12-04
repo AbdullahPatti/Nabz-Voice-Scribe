@@ -1,0 +1,66 @@
+{
+  "transcript": "Mard, 55 saal. Sugar Kaan. Kuranah Mareez. Nexum harnon. Sugar eksofasil aur khane ke baad, 200 saal. Penicillin glycofez paanch ml din mein paanch ml din mein do baar, lena hai. Agar glycofec 1000 din mein do baar, khane ke saad. 3 mahine wala subah nahi.\nGorkas karwana hai. Pairon mein sun khoonna nahi hai.",
+  "witness": "ایک سو ارسی اور کھانے کے بعد دوسو ساتھ پہلے گلائکہ فیش پانسو دن میں دو بار لے رہا ہے اب گلائکہ فیش پانسو دن میں دو بار کھانے کے ساتھ\nپہلے گلائکہ فیش پانسو دن",
+  "raw": "P male 55\nC ear pain|-\nN numbness in feet\nM Gliclazide|200|10 ml|twice daily|1 week|-\nM Glibenclamide|1000|10 ml|twice daily|3 months|-\nM Fefol|-|5 ml|twice daily|-|-\nM Fefol|200|10 ml|-|-|after meals\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "ear pain",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gliclazide",
+        "strength": "200",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Glibenclamide",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Fefol",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Fefol",
+        "strength": "200",
+        "dose": "10 ml",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 269,
+    "predicted_n": 101,
+    "gpu_wall_s": 0.62
+  },
+  "complaint_guard": []
+}

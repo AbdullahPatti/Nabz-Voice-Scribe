@@ -1,0 +1,78 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat se dast lagna hai. Atenol dava ho chukin hai. Dast mein khoon nahi hai. Jism mein torythrocin paani ke kami hai. HB 10 ke baad. ORS eklaz flagell 400 din mein teen baar, 5 din. Doodh Urtelewex cheezein band. Agar peshab karmoja to foran wapas aayein.\nMareeza.",
+  "witness": null,
+  "raw": "P male 44\nC diarrhoea|since last night\nN bleeding\nF Hb 10\nM Atenol|-|5|as needed|-|-\nM ORS|Eklaz|400|three times daily|5 days|-\nM Torythrocin|-|-|-|on an empty stomach\nM Mareeza|-|-|-|-\nD Doodh Urtelewex|-|-|avoid|-|-\nM Karmoja|-|-|as needed|-|-",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [
+      "Hb 10"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Atenol",
+        "strength": null,
+        "dose": "5",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "ORS",
+        "strength": "Eklaz",
+        "dose": "400",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Torythrocin",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": "on an empty stomach",
+        "instructions": null
+      },
+      {
+        "name": "Mareeza",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Karmoja",
+        "strength": null,
+        "dose": null,
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Doodh Urtelewex|-|-|avoid|-|-"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 171,
+    "predicted_n": 105,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

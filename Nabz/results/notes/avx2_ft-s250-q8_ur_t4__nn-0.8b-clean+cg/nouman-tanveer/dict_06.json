@@ -1,0 +1,66 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC itching|-\nC heartburn|-\nN vomiting\nM Sercat|-|-|-|-\nM Risek|-|2 teaspoons|in the morning|2 weeks|on an empty stomach\nM Gavisod|-|2 teaspoons|-|-\nX Warzankam\nD reduce tea",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": null
+      },
+      {
+        "symptom": "heartburn",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Sercat",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Risek",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "in the morning",
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Gavisod",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Warzankam"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce tea"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 153,
+    "predicted_n": 67,
+    "gpu_wall_s": 0.34
+  },
+  "complaint_guard": []
+}

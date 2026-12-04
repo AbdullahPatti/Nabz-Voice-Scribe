@@ -1,0 +1,59 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "witness": "مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "P male 22\nC shortness of breath|-\nF Hb 8\nM Zetro|-|1 tablet|twice daily|2 weeks|-\nM Zentel|-|2 puffs|once daily|-|-\nM Zyrtec|-|1 tablet|as needed|2 weeks|when fever\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zetro",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": null
+      },
+      {
+        "name": "Zentel",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": "2 weeks",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 254,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.45
+  }
+}

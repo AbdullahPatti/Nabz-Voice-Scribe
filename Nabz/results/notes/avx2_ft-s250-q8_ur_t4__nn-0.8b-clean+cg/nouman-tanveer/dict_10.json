@@ -1,0 +1,50 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 38\nC sore throat|-\nC Serc|-|half tablet|-|-\nN Penicillin\nN Cranci\nN Diflucan\nM Zyrtec|-|half tablet|at night|10 days|-\nX Octamacin\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "sore throat",
+        "duration": null
+      },
+      {
+        "symptom": "Serc",
+        "duration": "-|half tablet|-|-"
+      }
+    ],
+    "negatives": [
+      "no Penicillin",
+      "no Cranci",
+      "no Diflucan"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": "10 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Octamacin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 159,
+    "predicted_n": 63,
+    "gpu_wall_s": 0.42
+  },
+  "complaint_guard": []
+}

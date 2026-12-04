@@ -1,0 +1,74 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC itching|long-standing\nC heartburn|-\nN vomiting\nM Gaviscon|-|2 teaspoons|-|-|on an empty stomach\nM Risac|20|in the morning|-|2 hours|on an empty stomach\nM Dicveran|-|-|-|-\nM Percopra|-|heartburn|-|-|on an empty stomach\nX Vazan\nD Mixte",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "long-standing"
+      },
+      {
+        "symptom": "heartburn",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Risac",
+        "strength": "20",
+        "dose": "in the morning",
+        "frequency": null,
+        "duration": "2 hours",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Dicveran",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Percopra",
+        "strength": null,
+        "dose": "heartburn",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Vazan"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Mixte"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 146,
+    "predicted_n": 88,
+    "gpu_wall_s": 0.44
+  },
+  "complaint_guard": []
+}
