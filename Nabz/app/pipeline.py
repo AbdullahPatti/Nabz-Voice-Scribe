@@ -21,6 +21,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))  # nabzlib, nabznote, drug_check, negation_guard live one level up
 
+from complaint_guard import guard as complaint_guard  # noqa: E402
 from drug_check import in_lexicon, load_lexicon  # noqa: E402
 from nabzlib import find_term  # noqa: E402
 from nabznote import SYSTEM, SYSTEM_SINGLE, lexicon_grammar, to_note, user_message  # noqa: E402
@@ -86,6 +87,11 @@ class Pipeline:
             keep.append(m)
             review.append({"name": name, "status": "flagged" if reasons else "ok", "reasons": reasons})
         note["medications"] = keep
+        note, moved = complaint_guard(note, a)
+        for sym, ev in moved:   # tell the doctor why it moved, as for medicines
+            note["negatives"] = [f"{x} (moved from complaints: \"{ev}\" - confirm)" if x == "no " + sym else x
+                                 for x in note["negatives"]]
+            review.append({"name": sym, "status": "complaint moved to negatives", "reasons": ["negation: " + ev]})
         return note, review
 
     def run(self, wav):

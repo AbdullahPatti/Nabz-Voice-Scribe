@@ -23,7 +23,7 @@ APP=~/nabz-app
 rm -rf "$APP" && mkdir -p "$APP/app/static"
 cp "$B"/app/*.py "$APP/app/" && cp "$B/app/static/index.html" "$APP/app/static/"
 cp "$B/app/config.phone.json" "$APP/app/config.json"
-cp "$B"/nabzlib.py "$B"/nabznote.py "$B"/drug_check.py "$B"/negation_guard.py "$B"/lexicon.txt "$APP/"
+cp "$B"/nabzlib.py "$B"/nabznote.py "$B"/complaint_guard.py "$B"/drug_check.py "$B"/negation_guard.py "$B"/lexicon.txt "$APP/"
 ln -sf "$B/ggml-ft-s250-q8_0.bin" "$APP/ggml-ft-s250-q8_0.bin"
 ln -sf "$B/ggml-base-q8_0.bin" "$APP/ggml-base-q8_0.bin"
 
