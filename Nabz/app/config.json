@@ -6,5 +6,6 @@
   "asr_witness": "whisper.cpp/models/ggml-base-q8_0.bin",
   "lexicon": "lexicon.txt",
   "llama_url": "http://127.0.0.1:8081",
-  "threads": 4
+  "threads": 4,
+  "note_input": "single"
 }

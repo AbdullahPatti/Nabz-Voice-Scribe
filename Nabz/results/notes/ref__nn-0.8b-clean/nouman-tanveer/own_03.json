@@ -1,0 +1,48 @@
+{
+  "transcript": "Woman 45 years, headache in the evening for one week. BP 140 over 90. No problem with eyesight, no vomiting. Panadol when needed, eat less salt. BP check again after one week.",
+  "witness": null,
+  "raw": "P female 45\nC headache|1 week|evening\nN vomiting\nN eye problem\nF BP 140/90\nM Panadol|when needed|-|-\nI BP check\nD eat less salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week|evening"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no eye problem"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "when needed",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "BP check"
+    ],
+    "advice": [
+      "eat less salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 111,
+    "predicted_n": 55,
+    "gpu_wall_s": 0.23
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "witness": null,
+  "raw": "P female 45\nC shabot|-\nF BP 140\nF Hb 9\nM Xobar|90|-|-\nM Deltacac|1 week|BP 140\nM Novorapid|-|as needed|-|-\nX Seretimil\nI BP after 1 week\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "shabot",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "BP 140",
+      "Hb 9"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Xobar",
+        "strength": "90",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Deltacac",
+        "strength": "1 week",
+        "dose": "BP 140",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Novorapid",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Seretimil"
+    ],
+    "investigations_ordered": [
+      "BP after 1 week"
+    ],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 143,
+    "predicted_n": 75,
+    "gpu_wall_s": 0.34
+  }
+}

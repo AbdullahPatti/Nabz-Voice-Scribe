@@ -1,0 +1,75 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "witness": null,
+  "raw": "P male 23\nC headache|-\nC chills|-\nC fever|5 days\nN vomiting\nN diarrhoea\nN back pain\nM Paradal|-|2 tablets|three times daily|-|-\nM Azamlac|-|5 ml|daily|-|-\nM Typhoid|-|-|-|on an empty stomach\nM Renqually|7 days|-|-|-\nU after 2 days when fever",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "chills",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no diarrhoea",
+      "no back pain"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paradal",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Azamlac",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Typhoid",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": "on an empty stomach",
+        "instructions": null
+      },
+      {
+        "name": "Renqually",
+        "strength": "7 days",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 2 days when fever"
+  },
+  "timings": {
+    "prompt_n": 177,
+    "predicted_n": 91,
+    "gpu_wall_s": 0.44
+  }
+}

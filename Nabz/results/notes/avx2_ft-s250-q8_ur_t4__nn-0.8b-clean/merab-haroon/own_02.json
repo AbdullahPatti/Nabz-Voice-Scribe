@@ -1,0 +1,51 @@
+{
+  "transcript": "9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.",
+  "witness": null,
+  "raw": "P male 9.35\nC Throxacan fever|2 days\nC Penadol|banderilis fever|-|-\nM Wansolv|-|to water gargles|3 days|-\nM Carbimaxe|-|back|-|-\nU Is not better in 3 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "Throxacan fever",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Penadol",
+        "duration": "banderilis fever|-|-"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Wansolv",
+        "strength": null,
+        "dose": "to water gargles",
+        "frequency": "3 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Carbimaxe",
+        "strength": null,
+        "dose": "back",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "Is not better in 3 days"
+  },
+  "timings": {
+    "prompt_n": 120,
+    "predicted_n": 62,
+    "gpu_wall_s": 0.34
+  }
+}

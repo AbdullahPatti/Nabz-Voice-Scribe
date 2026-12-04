@@ -1,0 +1,49 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months, wards, nostrils, no swelling, no fever. Pantor do tablets twice a day, lagatar. Suicide daily. Come back in one month.",
+  "witness": null,
+  "raw": "P female 60\nC knee pain|2 months\nC swelling|-\nC swelling|-\nN fever\nM Pantor|-|2 tablets|twice daily|continuous|-\nU return in 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "swelling",
+        "duration": null
+      },
+      {
+        "symptom": "swelling",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Pantor",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "continuous",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "return in 1 month"
+  },
+  "timings": {
+    "prompt_n": 106,
+    "predicted_n": 45,
+    "gpu_wall_s": 0.42
+  }
+}

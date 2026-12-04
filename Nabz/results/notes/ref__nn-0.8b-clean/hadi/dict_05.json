@@ -1,0 +1,61 @@
+{
+  "transcript": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "witness": null,
+  "raw": "P male 50\nC sore throat|-\nN numbness in feet\nF blood sugar|long-standing\nM Glucophage|1000|2 times daily|-|-|on an empty stomach\nM Nihar|180|-|260|after meals\nM Glucophage|500|2 times daily|-|-\nI blood sugar\nU after Glucophage",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "sore throat",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [
+      "blood sugar|long-standing"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "2 times daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Nihar",
+        "strength": "180",
+        "dose": null,
+        "frequency": "260",
+        "duration": "after meals",
+        "instructions": null
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "2 times daily",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": "after Glucophage"
+  },
+  "timings": {
+    "prompt_n": 158,
+    "predicted_n": 85,
+    "gpu_wall_s": 0.51
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "transcript": "Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.",
+  "witness": null,
+  "raw": "P female 45\nC eye sight|-\nC day in the evening|-\nF BP 140-90\nM Panadolvan|8|less salt|-|-\nI BP check after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "eye sight",
+        "duration": null
+      },
+      {
+        "symptom": "day in the evening",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "BP 140-90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolvan",
+        "strength": "8",
+        "dose": "less salt",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "BP check after 1 week"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 115,
+    "predicted_n": 47,
+    "gpu_wall_s": 0.42
+  }
+}

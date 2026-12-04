@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE.parent))  # nabzlib, nabznote, drug_check, negation_
 
 from drug_check import in_lexicon, load_lexicon  # noqa: E402
 from nabzlib import find_term  # noqa: E402
-from nabznote import SYSTEM, to_note, user_message  # noqa: E402
+from nabznote import SYSTEM, SYSTEM_SINGLE, to_note, user_message  # noqa: E402
 from negation_guard import negated  # noqa: E402
 
 CHATML = ("<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n"
@@ -50,7 +50,8 @@ class Pipeline:
         return text, time.perf_counter() - t0
 
     def write_note(self, a, b):
-        prompt = CHATML.format(system=SYSTEM, user=user_message(a, b))
+        dual = self.cfg.get("note_input", "dual") == "dual"   # "single": the note writer reads A only
+        prompt = CHATML.format(system=SYSTEM if dual else SYSTEM_SINGLE, user=user_message(a, b if dual else None))
         body = {"prompt": prompt, "n_predict": 400, "temperature": 0, "cache_prompt": True,
                 "stop": ["<|im_end|>"]}
         req = urllib.request.Request(self.cfg["llama_url"].rstrip("/") + "/completion",
@@ -95,4 +96,5 @@ class Pipeline:
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     print(json.dumps(Pipeline().run(sys.argv[1]), indent=2, ensure_ascii=False))

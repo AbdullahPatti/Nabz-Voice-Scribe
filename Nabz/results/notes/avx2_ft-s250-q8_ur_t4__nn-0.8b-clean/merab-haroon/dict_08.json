@@ -1,0 +1,51 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. Ol baar baad raat hai. Bukhar nahi. Kamarime dard nahi. Pregnant nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din mein farq na pareto do baar aayein.",
+  "witness": null,
+  "raw": "P female 26\nC burning urination|2 days\nC insomnia|-\nN back pain\nN fever\nN pregnancy\nM Sipro|500|twice daily|3 days|-|-\nI burning skin test\nD drink plenty of water\nU after 3 days",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "insomnia",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no back pain",
+      "no fever",
+      "no pregnancy"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Sipro",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "3 days",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "burning skin test"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 3 days"
+  },
+  "timings": {
+    "prompt_n": 159,
+    "predicted_n": 61,
+    "gpu_wall_s": 0.4
+  }
+}

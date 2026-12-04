@@ -1,0 +1,66 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "witness": null,
+  "raw": "P female 55\nC headache|-\nC diarrhoea|-\nN dizziness\nN chest pain\nF BP 118/100\nM Novorak|5|at night|-|-\nM Egoli|-|shurukardhi|-|-\nM Bipid|-|-|after meals\nD reduce salt\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "diarrhoea",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no dizziness",
+      "no chest pain"
+    ],
+    "findings": [
+      "BP 118/100"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorak",
+        "strength": "5",
+        "dose": "at night",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Egoli",
+        "strength": null,
+        "dose": "shurukardhi",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Bipid",
+        "strength": null,
+        "dose": null,
+        "frequency": "after meals",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "prompt_n": 154,
+    "predicted_n": 78,
+    "gpu_wall_s": 0.34
+  }
+}

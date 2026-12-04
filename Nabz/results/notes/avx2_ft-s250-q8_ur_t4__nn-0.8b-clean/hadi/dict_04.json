@@ -1,0 +1,64 @@
+{
+  "transcript": "Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.",
+  "witness": null,
+  "raw": "P female 55\nC fever|-\nC diarrhoea|-\nN atencine\nN Cbc\nM Novorapid|5|at night|-|-\nM Aadhi piyeksu|7,000|-|-|-\nM Doft|-|after fever\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      },
+      {
+        "symptom": "diarrhoea",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no atencine",
+      "no Cbc"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "at night",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Aadhi piyeksu",
+        "strength": "7,000",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Doft",
+        "strength": null,
+        "dose": "after fever",
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 143,
+    "predicted_n": 64,
+    "gpu_wall_s": 0.44
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "transcript": "Khatoon, 30 saal. Pait ke upar jalan hoti hai, khane ke baad zyada. Kehndi ae khatte dakaar aunde ne. Ulti nahi, wazan kam nahi hua. Risek 20 subah khali pait, do hafte. Raat ko Gaviscon ke do chamach. Chai aur mirch kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC burning urination|-\nC cough|-\nN vomiting\nM Gaviscon|-|2 teaspoons|at night|-|-\nM Risek|20|subah|-|2 weeks|on an empty stomach\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Risek",
+        "strength": "20",
+        "dose": "subah",
+        "frequency": null,
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 153,
+    "predicted_n": 55,
+    "gpu_wall_s": 0.47
+  }
+}
