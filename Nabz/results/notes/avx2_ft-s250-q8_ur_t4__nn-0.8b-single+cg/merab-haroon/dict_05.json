@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 55 saal. Sugar Kaan. Kuranah Mareez. Nexum harnon. Sugar eksofasil aur khane ke baad, 200 saal. Penicillin glycofez paanch ml din mein paanch ml din mein do baar, lena hai. Agar glycofec 1000 din mein do baar, khane ke saad. 3 mahine wala subah nahi.\nGorkas karwana hai. Pairon mein sun khoonna nahi hai.",
+  "witness": null,
+  "raw": "P male 55\nC ear pain|-\nN numbness in feet\nF blood sugar 190\nM Penicillin|200|5 ml|twice daily|1 month|-\nM Gaviscon|1000|10 ml|twice daily|3 months|-\nM Osnate|-|1 teaspoon|-|1 week|after meals\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "ear pain",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [
+      "blood sugar 190"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Penicillin",
+        "strength": "200",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "1 month",
+        "instructions": null
+      },
+      {
+        "name": "Gaviscon",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Osnate",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": null,
+        "duration": "1 week",
+        "instructions": "after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 180,
+    "predicted_n": 88,
+    "gpu_wall_s": 0.54
+  },
+  "complaint_guard": []
+}

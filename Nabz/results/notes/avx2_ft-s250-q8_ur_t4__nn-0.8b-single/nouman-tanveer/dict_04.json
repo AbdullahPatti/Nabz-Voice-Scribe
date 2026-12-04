@@ -1,0 +1,46 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "witness": null,
+  "raw": "P female 55\nC headache|-\nN chest pain\nN dizziness\nF BP 118/100\nM Novorapid|5|10 ml|at night|-|-\nD reduce salt\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no dizziness"
+    ],
+    "findings": [
+      "BP 118/100"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "10 ml",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "prompt_n": 154,
+    "predicted_n": 54,
+    "gpu_wall_s": 0.47
+  }
+}

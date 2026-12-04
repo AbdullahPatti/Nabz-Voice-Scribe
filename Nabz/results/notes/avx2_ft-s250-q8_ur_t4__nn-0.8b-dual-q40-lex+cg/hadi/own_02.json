@@ -1,0 +1,51 @@
+{
+  "transcript": "Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.",
+  "witness": "میں این این این این این این این این این این این این این",
+  "raw": "P male 35\nC fever|2 days\nN cough\nN shortness of breath\nM Panadol|-|10 ml|as needed|-|when fever\nD warm salt-water gargles\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no shortness of breath"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "warm salt-water gargles"
+    ],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 179,
+    "prompt_ms": 377.026,
+    "prompt_per_token_ms": 2.1062905027932963,
+    "prompt_per_second": 474.76831836531164,
+    "predicted_n": 50,
+    "predicted_ms": 841.443,
+    "predicted_per_token_ms": 17.17230612244898,
+    "predicted_per_second": 58.23329684839021
+  },
+  "complaint_guard": []
+}

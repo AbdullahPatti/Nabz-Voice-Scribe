@@ -1,0 +1,55 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC burning urination|-\nC ear pain|-\nN vomiting\nM Gaviscon|-|2 teaspoons|as needed|-|when fever\nM Risek|20|2 puffs|-|-|on an empty stomach\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      },
+      {
+        "symptom": "ear pain",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      },
+      {
+        "name": "Risek",
+        "strength": "20",
+        "dose": "2 puffs",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 146,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.45
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "witness": null,
+  "raw": "P male 45\nC sputum|-\nC cough|1 week\nC shortness of breath|-\nM Cipro|625|2 teaspoons|twice daily|5 days|-\nM Fefol|-|1 teaspoon|daily|-|-\nM Cipro|20|2 teaspoons|three times daily|-|-\nI CBC\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cipro",
+        "strength": "625",
+        "dose": "2 teaspoons",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Fefol",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "20",
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 173,
+    "predicted_n": 79,
+    "gpu_wall_s": 0.53
+  }
+}

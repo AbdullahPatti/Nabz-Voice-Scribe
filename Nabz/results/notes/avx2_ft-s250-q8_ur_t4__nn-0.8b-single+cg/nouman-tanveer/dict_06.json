@@ -1,0 +1,57 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC burning urination|-\nC itching|-\nN vomiting\nN constipation\nM Risek|-|1 teaspoon|in the morning|2 weeks|on an empty stomach\nM Gaviscon|-|2 teaspoons|as needed|-|-\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      },
+      {
+        "symptom": "itching",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no constipation"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risek",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "in the morning",
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 153,
+    "predicted_n": 60,
+    "gpu_wall_s": 0.47
+  },
+  "complaint_guard": []
+}

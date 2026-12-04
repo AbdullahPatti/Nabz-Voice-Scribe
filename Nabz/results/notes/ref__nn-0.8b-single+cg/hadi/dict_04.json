@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 55 saal. Aaj BP 160 aur 100 aaya hai. Sar bhaari rehta hai, chakkar nahi aate. Seene mein dard nahi hai. Norvasc 5 raat ko ek goli shuru kar di hai. Namak kam karna hai. Do hafte baad BP dobara check karwayein.",
+  "witness": null,
+  "raw": "P female 55\nC dizziness|-\nC fever|-\nN chest pain\nN headache\nF BP 160/100\nM Norvasc|5|1 tablet|at night|-|-\nD reduce salt\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no headache",
+      "no dizziness"
+    ],
+    "findings": [
+      "BP 160/100"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Norvasc",
+        "strength": "5",
+        "dose": "1 tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "prompt_n": 149,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.63
+  },
+  "complaint_guard": [
+    [
+      "dizziness",
+      "chakkar nahi aate"
+    ]
+  ]
+}

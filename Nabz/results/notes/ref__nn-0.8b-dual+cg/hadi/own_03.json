@@ -1,0 +1,47 @@
+{
+  "transcript": "Aurat paintalees saal, shaam ka time headache ek hafte se. BP one forty aur ninety. Eyesight mein koi masla nahi aur no ulti. Panadol jab zaroorat pare, aur namak kam khayein. BP ek hafte baad phir check karwayein.",
+  "witness": "Aurat paintalees saal, shaam ka time headache ek hafte se. BP one forty aur ninety. Eyesight mein koi masla nahi aur no ulti. Panadol jab zaroorat pare, aur namak kam khayein. BP ek hafte baad phir check karwayein.",
+  "raw": "P female 1\nC headache|1 week\nN vomiting\nN numbness in feet\nF BP 140/99\nM Panadol|-|as needed|-|-|when fever\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 1
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no numbness in feet"
+    ],
+    "findings": [
+      "BP 140/99"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 219,
+    "predicted_n": 52,
+    "gpu_wall_s": 0.48
+  },
+  "complaint_guard": []
+}

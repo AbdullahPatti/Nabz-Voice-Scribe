@@ -1,0 +1,48 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 38\nC constipation|-\nN chest pain\nN fever\nF weight 10 kg\nA Penicillin\nM Zyrtec|-|half tablet|at night|10 days|-\nX Octamycin\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no fever"
+    ],
+    "findings": [
+      "weight 10 kg"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": "10 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Octamycin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 159,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.53
+  }
+}

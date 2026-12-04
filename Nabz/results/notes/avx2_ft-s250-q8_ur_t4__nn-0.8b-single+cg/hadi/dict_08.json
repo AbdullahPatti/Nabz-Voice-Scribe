@@ -1,0 +1,49 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12. Bukhar nahi. Kamarim dard nahi. Plaquenil nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din wapas na pareta dobara hai.",
+  "witness": null,
+  "raw": "P female 26\nC burning urination|2 days\nN back pain\nN fever\nF Hb 12\nM Symbicort|500|2 puffs|twice daily|3 days|-\nI typhoid test\nD drink plenty of water\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no back pain",
+      "no fever"
+    ],
+    "findings": [
+      "Hb 12"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Symbicort",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "typhoid test"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 153,
+    "predicted_n": 68,
+    "gpu_wall_s": 0.45
+  },
+  "complaint_guard": []
+}

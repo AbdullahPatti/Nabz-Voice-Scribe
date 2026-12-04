@@ -1,0 +1,46 @@
+{
+  "transcript": "Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.",
+  "witness": null,
+  "raw": "P female 45\nC constipation|-\nC vomiting|-\nF BP 140/90\nM Ivermectin|1000|1 injection|as needed|1 week|when fever\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      },
+      {
+        "symptom": "vomiting",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ivermectin",
+        "strength": "1000",
+        "dose": "1 injection",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 126,
+    "predicted_n": 54,
+    "gpu_wall_s": 0.4
+  },
+  "complaint_guard": []
+}

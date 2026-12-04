@@ -1,0 +1,50 @@
+{
+  "transcript": "Khatoon, 55 saal. Acycline BP 167. Suwa hai. Sarbhabi raat raat hai. Chakkar nahi. Atencine mein dard nahi hai. Norvasc 5 raat ko. Ek goli sudo karni hai. Namak kam karna hai. Do hafte baad dikhayein. Cbc 12 check up.",
+  "witness": null,
+  "raw": "P female 55\nC swelling|-\nC headache|since last night\nN dizziness\nN chest pain\nF BP 167/99\nM Norvasc|5|1 tablet|at night|-|-\nD reduce salt\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": null
+      },
+      {
+        "symptom": "headache",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no dizziness",
+      "no chest pain"
+    ],
+    "findings": [
+      "BP 167/99"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Norvasc",
+        "strength": "5",
+        "dose": "1 tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "prompt_n": 152,
+    "predicted_n": 59,
+    "gpu_wall_s": 0.54
+  }
+}

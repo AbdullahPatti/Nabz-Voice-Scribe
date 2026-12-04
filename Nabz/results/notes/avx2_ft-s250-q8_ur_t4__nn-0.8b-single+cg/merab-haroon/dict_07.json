@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "witness": null,
+  "raw": "P male 45\nC sputum|1 week\nC shortness of breath|since yesterday\nC fever|-\nM Augmentin|625|2 puffs|twice daily|-|-\nM Cipro|20|2 teaspoons|three times daily|-|-\nI ultrasound\nD stop smoking\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": "since yesterday"
+      },
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "20",
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 162,
+    "predicted_n": 74,
+    "gpu_wall_s": 0.54
+  },
+  "complaint_guard": []
+}

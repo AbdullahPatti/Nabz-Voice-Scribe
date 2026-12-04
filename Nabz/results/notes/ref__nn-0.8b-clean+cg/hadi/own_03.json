@@ -1,0 +1,44 @@
+{
+  "transcript": "Aurat paintalees saal, shaam ka time headache ek hafte se. BP one forty aur ninety. Eyesight mein koi masla nahi aur no ulti. Panadol jab zaroorat pare, aur namak kam khayein. BP ek hafte baad phir check karwayein.",
+  "witness": null,
+  "raw": "P female 20\nC headache|1 week|at night\nN vomiting\nF BP 140/90\nM Panadol|as needed|-|-|when necessary\nU reduce salt\nU check BP after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 20
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week|at night"
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "as needed",
+        "dose": null,
+        "frequency": null,
+        "duration": "when necessary",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "check BP after 1 week"
+  },
+  "timings": {
+    "prompt_n": 129,
+    "predicted_n": 51,
+    "gpu_wall_s": 0.39
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,49 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "witness": null,
+  "raw": "P female 45\nC constipation|-\nC headache|2 weeks\nN swelling\nF BP 140/90\nM Penicillin|-|1 teaspoon|as needed|-|when fever\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      },
+      {
+        "symptom": "headache",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no swelling"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Penicillin",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 143,
+    "predicted_n": 55,
+    "gpu_wall_s": 0.41
+  }
+}

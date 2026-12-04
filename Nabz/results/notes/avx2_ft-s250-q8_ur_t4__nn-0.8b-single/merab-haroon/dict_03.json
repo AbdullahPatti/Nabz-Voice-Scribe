@@ -1,0 +1,48 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat se dast lagna hai. Atenol dava ho chukin hai. Dast mein khoon nahi hai. Jism mein torythrocin paani ke kami hai. HB 10 ke baad. ORS eklaz flagell 400 din mein teen baar, 5 din. Doodh Urtelewex cheezein band. Agar peshab karmoja to foran wapas aayein.\nMareeza.",
+  "witness": null,
+  "raw": "P male 44\nC loss of appetite|since last night\nC skin rash|-\nN bleeding\nN fever\nM ORS|400|10 ml|three times daily|5 days|-\nD avoid fried food\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "loss of appetite",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "skin rash",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "ORS",
+        "strength": "400",
+        "dose": "10 ml",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid fried food"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 171,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.41
+  }
+}

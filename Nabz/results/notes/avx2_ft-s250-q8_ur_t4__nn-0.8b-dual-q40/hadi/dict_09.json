@@ -1,0 +1,63 @@
+{
+  "transcript": "Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.",
+  "witness": "بیرد بائیش سال رات کو سانسی تکی فر سینے سے سیٹی کی یہ واضاتی ہے کہ بھر آٹ ہندی ہے وہ خار نہیں ونٹولی نے نحیلہ رضرورت پر دو پف دنے چار دمسی زیادہ نہیں رات کو زیٹیک ایک گولی دولوں دونے سے بچھیں",
+  "raw": "P male 22\nC chills|-\nC heartburn|-\nC cough|-\nN fever\nM Hydroxychloroquine|5|2 teaspoons|as needed|1 week|-\nM Zyrtec|-|1 tablet|in the morning|1 month|on an empty stomach",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "chills",
+        "duration": null
+      },
+      {
+        "symptom": "heartburn",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Hydroxychloroquine",
+        "strength": "5",
+        "dose": "2 teaspoons",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "in the morning",
+        "duration": "1 month",
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 254,
+    "prompt_ms": 383.715,
+    "prompt_per_token_ms": 1.5106889763779527,
+    "prompt_per_second": 661.9496240699477,
+    "predicted_n": 63,
+    "predicted_ms": 1084.349,
+    "predicted_per_token_ms": 17.4895,
+    "predicted_per_second": 57.177163440921696
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "transcript": "Khatoon, 38 saal, sirf follow up ke liye aayi hain. Pichhli dawai se koi rash nahi hua, koi side effect nahi. Bukhar nahi, khansi nahi. Penicillin se allergy hai, is liye Augmentin nahi deni. Zyrtec aadhi goli raat ko, das din. Ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 38\nC follow-up\nN cough\nN fever\nN rash\nA Penicillin\nM Zyrtec|-|half tablet|at night|12 days|-\nX Augmentin\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "follow-up",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no fever",
+      "no rash"
+    ],
+    "findings": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": "12 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 158,
+    "predicted_n": 51,
+    "gpu_wall_s": 0.39
+  },
+  "complaint_guard": []
+}

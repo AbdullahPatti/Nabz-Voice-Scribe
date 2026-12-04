@@ -1,0 +1,55 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": null,
+  "raw": "P male 50\nC numbness in feet|-\nC bleeding|-\nF blood sugar 111\nM Glucophage|200|5 ml|twice daily|1 week|-\nM Zestril|200|10 ml|once daily|-|-\nI blood sugar\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "numbness in feet",
+        "duration": null
+      },
+      {
+        "symptom": "bleeding",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "blood sugar 111"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "200",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Zestril",
+        "strength": "200",
+        "dose": "10 ml",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 168,
+    "predicted_n": 72,
+    "gpu_wall_s": 0.45
+  }
+}

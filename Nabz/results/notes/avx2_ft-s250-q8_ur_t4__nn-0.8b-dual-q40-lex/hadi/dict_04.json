@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.",
+  "witness": "خاتون پچپنسار آج بیپیکس ساتر سو آیا سار بھاری رہتا ہے چکر نہیں آتے سینی میں ترد نہیں ہے نورویس کپانچ رات کو ایک گلی شروع کر دی ہے نمکام کرنا ہے دوفت بات بیپی دوارہ چکھا ہے",
+  "raw": "P female 55\nC fever|since yesterday\nN chest pain\nN itching\nF blood sugar 70\nM Novorapid|5|1 tablet|as needed|-|when fever\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "since yesterday"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no itching"
+    ],
+    "findings": [
+      "blood sugar 70"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 240,
+    "prompt_ms": 380.035,
+    "prompt_per_token_ms": 1.5834791666666668,
+    "prompt_per_second": 631.5207809806991,
+    "predicted_n": 47,
+    "predicted_ms": 807.021,
+    "predicted_per_token_ms": 17.543934782608694,
+    "predicted_per_second": 56.99975589234977
+  }
+}

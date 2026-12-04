@@ -1,0 +1,62 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "witness": null,
+  "raw": "P male 23\nC fever|5 days\nC weakness|-\nN headache\nN diarrhoea\nM Azomax|-|5 ml|daily|-|-\nM Paracetamol|-|2 tablets|three times daily|3 days|-\nM Ceftriaxone|75|2 tablets|as needed|3 days|when fever\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no headache",
+      "no diarrhoea"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Azomax",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Paracetamol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": "3 days",
+        "instructions": null
+      },
+      {
+        "name": "Ceftriaxone",
+        "strength": "75",
+        "dose": "2 tablets",
+        "frequency": "as needed",
+        "duration": "3 days",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 177,
+    "predicted_n": 81,
+    "gpu_wall_s": 0.59
+  }
+}

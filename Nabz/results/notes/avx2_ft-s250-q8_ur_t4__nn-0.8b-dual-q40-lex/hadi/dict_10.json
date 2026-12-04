@@ -1,0 +1,55 @@
+{
+  "transcript": "Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "witness": "خاتون ارتیس سال، صرف فالو آپ کے لئے آئی ہیں، فیسلی دوائیسے کوئی راش نہیں ہوا کوئی سائیٹ افیک نہیں بخارڈ نہیں خانسی نہیں، پینے سرن سے لڑی ہے ایسلیوں کو منتن نہیں دینی، سیٹے گادی گولی رات کو دستن ایک مینے بعد دکھے۔",
+  "raw": "P female 68\nC fever|-\nN constipation\nN skin rash\nN cough\nF BP 116/76\nA Penicillin\nM Zyrtec|-|half tablet|at night|-|-\nX Augmentin\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no constipation",
+      "no skin rash",
+      "no cough"
+    ],
+    "findings": [
+      "BP 116/76"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 267,
+    "prompt_ms": 385.447,
+    "prompt_per_token_ms": 1.4436217228464419,
+    "prompt_per_second": 692.702239218362,
+    "predicted_n": 61,
+    "predicted_ms": 1057.979,
+    "predicted_per_token_ms": 17.632983333333335,
+    "predicted_per_second": 56.71190070880424
+  }
+}

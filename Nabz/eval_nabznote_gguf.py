@@ -46,6 +46,7 @@ def main():
     ap.add_argument("--single", action="store_true", help="A only (single/clean models)")
     ap.add_argument("--cpu", type=int, help="run on this many CPU threads instead of the GPU")
     ap.add_argument("--lex", action="store_true", help="'+lex' variant: M lines constrained to lexicon.txt (GBNF)")
+    ap.add_argument("--speakers", nargs="+", help="only these speakers (dev runs before the choice)")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
     grammar = lexicon_grammar(l.strip() for l in (ROOT / "lexicon.txt").read_text(encoding="utf-8").splitlines()
@@ -61,7 +62,7 @@ def main():
             time.sleep(1)
         n = 0
         for c in read_manifest():
-            if c["clip"].startswith("conv_"):
+            if c["clip"].startswith("conv_") or (args.speakers and c["speaker"] not in args.speakers):
                 continue
             a = text_of(args.source, c)
             if not a:

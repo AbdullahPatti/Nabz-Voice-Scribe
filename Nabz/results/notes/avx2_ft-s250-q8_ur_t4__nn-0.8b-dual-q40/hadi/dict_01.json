@@ -1,0 +1,65 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "witness": "مریز مرت اٹھائیس سال پہ اچن سے تیز وہ ہار ہے سردتر کمزوری بھی ہے کندہ راتن بوٹھانلک دیئے بھولٹی نہیں ہے دستوی نہیں ٹیفٹ کٹیس پوسٹے بایا ہے از میکس پانس رزانے گولی سات دن اور دولی دن میں تین بار جب وہ ہارو تین دن بات دبار آئے",
+  "raw": "P male 23\nC fever|5 days\nN headache\nN weakness\nN vomiting\nM Azomax|-|5 ml|daily|7 days|-\nM Paracetamol|-|2 tablets|three times daily|3 days|-\nM Ciproxin|-|10 ml|-|-|on an empty stomach\nU after 10 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no headache",
+      "no weakness",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Azomax",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "daily",
+        "duration": "7 days",
+        "instructions": null
+      },
+      {
+        "name": "Paracetamol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": "3 days",
+        "instructions": null
+      },
+      {
+        "name": "Ciproxin",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 10 days"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 297,
+    "prompt_ms": 435.531,
+    "prompt_per_token_ms": 1.4664343434343434,
+    "prompt_per_second": 681.9262004311978,
+    "predicted_n": 77,
+    "predicted_ms": 1251.1,
+    "predicted_per_token_ms": 16.461842105263155,
+    "predicted_per_second": 60.74654304212294
+  }
+}
