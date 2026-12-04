@@ -73,3 +73,23 @@ Details and commands: the "Rerun" sections of `results/RUN_NOTES.md`.
 
 **Left on this PC, not in git:** `models/*.gguf` (24 GB), `checkpoints/` (6 checkpoints), `data/synth/wav/` (3.1 GB),
 `phone_bundle/`, `llama.cpp/`, `whisper.cpp/`, `.venv/`, `dl/`. Free disk is 171 GB, so nothing was deleted.
+
+## Nabz-Note and the app (started 5 Dec 2026, unattended; user away until 6 Dec)
+
+Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` (log `dl/queue_nabznote.log`).
+
+| item | status |
+|---|---|
+| 4B Q4_0 note quality (`rerun_notes.py q40`) | done 5 Dec, 384d8e1: equal to IQ3_M, replaces it |
+| synthetic note corpus: 8,000 items (`synth_notes.py`), TTS (7,531 ≤ 28 s) | done |
+| degradation calibrated (sker ft 26% vs Hadi 29%), augmentation | done |
+| transcription of the corpus by both ASR models (PyTorch, GPU) | running |
+| train + eval nn-0.8b-clean, nn-0.8b-dual, nn-0.8b-single, nn-2b-dual | queued |
+| baselines: stock 0.8B / 2B on ft transcripts (`small-ft`), stock 4B with both transcripts (`pair`) | queued |
+| choose on Hadi; GGUF Q4_0; test once via llama-server (`eval_nabznote_gguf.py`) | todo |
+| on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | todo |
+| native Android APK | blocked: SDK licences must be accepted by the user |
+| paper draft (`paper/main.tex`, `paper/refs.bib`) | started |
+
+**For the user:** the GitHub repo is public and tracks the speakers' recordings (56 files under `recordings/` and
+`data/<speaker>/`), while the consent text says they will not be published. Make the repo private or purge them.

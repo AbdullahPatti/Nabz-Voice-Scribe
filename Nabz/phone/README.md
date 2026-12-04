@@ -55,3 +55,15 @@ reusing the llama.cpp build. Copy `termux_bench_llm.sh`, `Qwen_Qwen3.5-2B-Q4_K_M
 
 It benchmarks every `Qwen*.gguf` in the folder (or only the files named as arguments) and writes
 `Download/nabz/nabz-phone-results-llm.txt`. Keep the phone plugged in and cool, as in the first run.
+
+## Nabz Scribe app on the phone (added 5 Dec 2026)
+
+Runs the whole pipeline on the phone: record in Chrome, both Whisper models, the Nabz-Note note writer and the
+safety gate, offline. After `termux_bench.sh` has run once:
+
+1. Download the app bundle into `Download/nabz/` (the exact command is in `results/PROGRESS.md` once the model is
+   published; it contains `app/`, `nabzlib.py`, `nabznote.py`, `drug_check.py`, `negation_guard.py`, `lexicon.txt`,
+   `start_nabz.sh` and `nabz-note-0.8b-q4_0.gguf`).
+2. In Termux: `bash ~/storage/downloads/nabz/start_nabz.sh`. The first start builds `llama-server` (a few minutes).
+3. Chrome opens http://127.0.0.1:8765. Allow the microphone, tap Record, dictate, tap Stop. The page shows the
+   note, a status per medicine, and the seconds each stage took. Send those timings back.

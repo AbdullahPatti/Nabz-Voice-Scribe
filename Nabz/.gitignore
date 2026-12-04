@@ -15,3 +15,7 @@ dl/
 run-*.txt
 checkpoints/
 phone_bundle/
+# Nabz-Note synthetic corpus: texts, manifest and ASR transcripts tracked; audio not
+data/synth_notes/wav/
+data/synth_notes/aug/
+data/synth_notes/calib_*/

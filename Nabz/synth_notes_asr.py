@@ -14,8 +14,8 @@ trained on. Augmentation strength is checked on a calibration slice against the 
 
 whisper.cpp on the full corpus was too slow on this PC (~10 h): stock base loops on degraded audio and whisper.cpp's
 temperature fallback re-decodes every looping window. --gpu runs the same two checkpoints in PyTorch
-(checkpoints/synth-full-s250 and openai/whisper-base; beam 5, -l ur, no temperature fallback, at most 300 tokens per
-30 s window), batched on the GPU. The note writer is therefore trained on PyTorch-runtime transcripts and evaluated
+(checkpoints/synth-full-s250 with beam 5, openai/whisper-base greedy because it loops on degraded audio; -l ur, no
+temperature fallback, at most 300 tokens per 30 s window), batched on the GPU. The note writer is therefore trained on PyTorch-runtime transcripts and evaluated
 on whisper.cpp transcripts of the real clips: a runtime shift it has to survive.
 
 Writes data/synth_notes/aug/<id>.wav and data/synth_notes/asr/{ft,base}/<id>.txt.
@@ -158,7 +158,8 @@ def gpu_transcribe(man, bs=24):
             audio = [sf.read(D / "aug" / f"{m['id']}.wav", dtype="float32")[0][: SR * 30] for m in chunk]
             feats = proc.feature_extractor(audio, sampling_rate=SR, return_tensors="pt").input_features.cuda().half()
             with torch.no_grad():
-                ids = model.generate(feats, task="transcribe", language="ur", num_beams=5, max_new_tokens=300)
+                ids = model.generate(feats, task="transcribe", language="ur", num_beams=5 if tag == "ft" else 1,
+                                     max_new_tokens=300)
             for m, t in zip(chunk, proc.batch_decode(ids, skip_special_tokens=True)):
                 (D / "asr" / tag / f"{m['id']}.txt").write_text(t.strip(), encoding="utf-8")
             if i % (bs * 40) == 0:

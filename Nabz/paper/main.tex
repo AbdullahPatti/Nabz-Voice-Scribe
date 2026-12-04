@@ -1,0 +1,129 @@
+% Nabz paper draft. Numbers marked \todo{} are filled from results/RUN_NOTES.md when the runs finish.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,multirow,amsmath,graphicx,xcolor,hyperref}
+\usepackage[numbers]{natbib}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\nn}{\textsc{Nabz-Note}}
+
+\title{Nabz: An Offline Phone Scribe for Code-Switched Urdu--English Clinical Dictation,\\ Trained Without Real Clinical Speech}
+\author{Abdullah Haroon \and \todo{co-authors, affiliations}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Doctors in Pakistani public outpatient departments see around 100 patients a day and dictate, when they document at
+all, in a mix of Urdu, Punjabi and English with English drug brands. We build Nabz, a scribe that turns a 20--60\,s
+dictation into a structured note entirely on the doctor's Android phone, and we train every learned component without
+a single real clinical recording. A grammar of outpatient dictations, rendered with an open Urdu TTS voice, adapts
+Whisper-base to write Roman Urdu with Latin drug names; an unadapted Whisper-base serves as an independent witness
+whose transcript gates every medicine. We then introduce \nn{}, a sub-1B note writer fine-tuned on synthetic audio
+degraded to match a real speaker and transcribed by both recognisers, which reads the two hypotheses jointly and
+emits a compact line format instead of JSON. On 39 real dictations from three speakers (one for development, two held
+out), \todo{headline: medicines in note, safety errors, seconds per note on a Pixel 8 Pro vs stock Qwen3.5 4B}.
+Measured on a Pixel 8 Pro, quantisation format alone changes note-writer latency 3.6-fold (IQ3\_M vs Q4\_0 at 4B),
+a practical result for on-device clinical NLP. We release code, the synthetic corpus generator and models; the speech
+recordings stay private under the speakers' consent.
+\end{abstract}
+
+\section{Introduction}
+A government OPD doctor in Pakistan sees about four times the internationally recommended number of patients per
+day, and the clinical note is the first thing dropped \todo{cite APP, PJMS 2008 as in the preface}. Handwritten
+prescriptions are frequently illegible and erroneous \todo{cite PJMS 2014; PLoS ONE 2014}. A voice scribe could help,
+but four properties of this setting defeat off-the-shelf tools: (i) dictation is code-switched Urdu--Punjabi--English,
+where general ASR error rates roughly double \todo{cite UrduSpeech}; (ii) drug names are English brands that a
+multilingual recogniser writes in Urdu script or mishears, and a wrong brand is a wrong prescription; (iii) Urdu
+places negation at the end of the clause, so one dropped word turns ``\emph{bukhar nahi hai}'' (no fever) into
+fever; (iv) patient audio may not leave the room, and clinics have neither reliable internet nor GPUs.
+
+There is no public clinical speech corpus for this setting, and collecting one is slow and ethically heavy. We
+therefore ask: \emph{how far can a phone scribe get when every model is trained on synthetic data, and the real
+recordings are used only for evaluation?}
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item A synthetic-only adaptation of Whisper-base to Roman-Urdu clinical dictation (grammar $\rightarrow$ TTS
+$\rightarrow$ fine-tune), which raises the medicines reaching the note from 10\% to 50\% on held-out speakers.
+\item A \emph{witness} safety gate: an unadapted recogniser transcribes the same audio, and any medicine it did not
+hear is flagged. It catches every drug the adapted recogniser invented (10/10 on held-out speakers) without a model.
+\item \nn{}: a small note writer trained on synthetic audio that was degraded to match a real speaker's error rate and
+transcribed by \emph{both} recognisers. It reads the two hypotheses jointly and writes a compact line format,
+\todo{cutting generated tokens 3$\times$ and fitting the 30\,s phone budget}.
+\item On-phone measurements (Pixel 8 Pro, CPU only) of both recognisers and five note writers, including the finding
+that the i-quant format is the dominant cost on ARM.
+\item An on-device application (local web app on Android) that runs the whole pipeline offline.
+\end{enumerate}
+
+\section{Related work}
+\paragraph{Clinical note generation.} Ambient and dictation scribes are evaluated on English doctor--patient corpora
+such as ACI-Bench \citep{yim2023acibench} and MTS-Dialog \citep{benabacha2023mtsdialog}, with server-scale models.
+Medication extraction has a long history in clinical NLP \citep{henry2020n2c2}. We target code-switched speech, a
+phone, and safety errors (wrong, avoided or negated drugs) rather than summary quality.
+\paragraph{ASR adaptation with synthetic speech.} TTS-generated audio can train or adapt recognisers
+\citep{rossenbach2020synthetic}; contextual biasing towards entity lists is the other common route
+\citep{pundak2018deepcontext}. We use an open multilingual TTS \citep{pratap2024mms,kim2021vits} and Whisper
+\citep{radford2023whisper}, and report a negative result for lexicon biasing.
+\paragraph{Hallucination.} Whisper invents fluent text under noise and silence \citep{koenecke2024careless}. Our
+fine-tuned recogniser invents plausible drug names; the witness gate is our answer.
+\paragraph{LLMs over ASR hypotheses.} Generative error correction maps N-best lists to a corrected transcript
+\citep{chen2023hyporadise}, a learned descendant of ROVER \citep{fiscus1997rover}. \nn{} differs in three ways: the
+hypotheses come from two \emph{different} recognisers (one adapted, one not), the output is a structured note rather
+than a transcript, and the model is trained only on synthetic audio.
+\paragraph{Small models on device.} We fine-tune Qwen3.5 \citep{qwen35}, a hybrid Gated-DeltaNet/attention model
+\citep{yang2025gated}, with LoRA \citep{hu2022lora}, and deploy with llama.cpp \citep{llamacpp}.
+
+\section{Data}
+\paragraph{Real evaluation set.} Three speakers (aged 18--24; one female) each recorded ten scripted OPD dictations and
+three in their own words: 39 clips. One speaker (Hadi) is the development speaker; all choices are made on his 13
+clips, and the other two (26 clips) are run once. An answer key lists, per clip, the prescribed medicines and
+strengths, the drugs to avoid, and the negated findings. \todo{consent statement; recordings not released.}
+\paragraph{Synthetic dictations.} A grammar produces OPD dictations in Roman Urdu: patient, complaints with durations,
+negated symptoms, a reading, 1--4 prescriptions (drawn uniformly from a 318-entry drug list), a drug to avoid,
+allergies, tests, advice, follow-up, and occasional English sentences, fillers and self-corrections. Any item that
+shares a 5-word run with a reference transcript is dropped, so the test scripts never appear in training. Numbers are
+spoken as Urdu (or sometimes English) words. 6,000 items train the recogniser; a disjoint 8,000 (fresh seed) carry
+gold notes for \nn{}.
+
+\section{Method}
+\subsection{Recogniser pair}
+Whisper-base is fine-tuned (all weights, 250 steps) on 28.6\,h of MMS-TTS renderings of the first set, converted to
+whisper.cpp and quantised to q8\_0 (78\,MB). The stock Whisper-base q8\_0 transcribes the same audio as a witness.
+\subsection{Safety gate}
+A medicine in the note is accepted only if (a) its consonant skeleton exactly matches a lexicon entry, (b) a
+sound-alike occurs in the adapted transcript, and (c) a sound-alike occurs in the witness transcript; otherwise it is
+shown for confirmation. A negation word within four tokens after a medicine, in the same clause, moves it to ``do not
+give -- confirm''. The gate has no learned parameters.
+\subsection{\nn{}}
+\paragraph{Training inputs that look like deployment.} The 8,000 gold-note dictations are rendered with the TTS and
+degraded: speed $\times$0.85--1.2, synthetic room reverberation (RT60 0.15--0.6\,s), white, pink, mains-hum or
+babble noise (built from other dictations) at an SNR drawn per clip, a telephone band-pass, and random gain. The noise
+level range was set on 120 clips so that the adapted recogniser's skeleton error rate on the synthetic audio (26\%)
+matches the development speaker's (29\%). Both recognisers then transcribe every clip.
+\paragraph{Two hypotheses in, compact note out.} The prompt holds both transcripts (``A:'' adapted, ``B:'' witness).
+The target is a NabzNote: one fact per line with a one-letter tag (e.g.\ \texttt{M Panadol|-|2 tablets|three times
+daily|-|-}), which converts exactly to the JSON note schema (round trip verified on all 8,000 notes) and needs
+\todo{74 vs 246} tokens per note.
+\paragraph{Fine-tuning.} LoRA ($r{=}32$, $\alpha{=}64$) on every linear layer of Qwen3.5-0.8B or -2B, one epoch,
+learning rate $2\cdot10^{-4}$ with cosine decay, loss on the answer only.
+\paragraph{Ablations.} \emph{single}: adapted transcript only; \emph{clean}: trained on the gold dictation text
+instead of ASR output; model size 0.8B vs 2B.
+
+\section{Results}
+\todo{Tables from RUN_NOTES: (1) ASR; (2) end-to-end note quality, dev and test, stock 4B/2B/0.8B vs \nn{} variants;
+(3) safety errors after the gate; (4) phone latency and RAM.}
+
+\section{Discussion and limitations}
+Three young speakers reading partly scripted dictations are not an OPD. Every speaker read the same ten scripts; the
+own-words references are drafts; the drug list is a 318-entry placeholder for the 72,000-product DRAP registry, which
+will raise both coverage and false matches. The synthetic data comes from one TTS voice; the degradation was
+calibrated on the development speaker only. The phone numbers come from a single flagship device.
+
+\section{Ethics}
+\todo{Consent wording; recordings not released; doctor remains in control (nothing auto-accepted that the gate
+flags); on-device processing.}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}
