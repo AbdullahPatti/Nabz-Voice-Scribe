@@ -691,3 +691,31 @@ wrong, 1 avoid violation, neg_recall 47%, 5 flips; **Q4_0 42%, 15 / 19, 0 avoid 
 **Q4_0 is as good as IQ3_M.** Medicines differ by 3 clips on test and go the other way on dev; negatives are better
 with Q4_0 on every source. Together with the phone speed (60 s vs 218 s per note), **Q4_0 replaces IQ3_M as the
 phone 4B note writer.** On the phone its peak RAM (5.0 GB) is still unexplained (see the phone section).
+
+## Nabz-Note: a small note writer trained for the phone, protocol (written 5 December 2026, before any result)
+
+**Why.** On the Pixel 8 Pro no stock Qwen3.5 fits the 30 s note budget at usable quality (4B Q4_0 60 s; 2B 31 s
+with 9 negation flips on reference text). Almost all of that time is generation (~250 JSON tokens per note), and the
+stock models read only the fine-tuned ASR transcript, so the witness is used only after the fact. Three changes,
+each testable:
+
+1. **Compact output (NabzNote, `nabznote.py`).** One fact per line with a one-letter tag; converts exactly to the
+   capped JSON schema (round trip exact on 8,000 notes). The scorer is unchanged and reads the converted JSON.
+2. **Two-hypothesis input.** The note writer reads both ASR transcripts: A = fine-tuned base (good at drug names and
+   numbers, sometimes invents them), B = stock base (independent witness). The safety gate after it is unchanged.
+3. **Task fine-tuning on synthetic data only.** `synth_notes.py` (same grammar as the ASR fine-tune, fresh seed,
+   5-word filter against refs/, no ASR-training dictation reused) gives 8,000 dictations with gold notes;
+   `synth_audio.py` renders them (MMS-TTS); `synth_notes_asr.py` degrades the audio (speed, reverberation, noise
+   incl. babble, telephone band, gain; level calibrated on 120 clips so the fine-tuned ASR's sker is 26%, against
+   29% on the real dev speaker) and transcribes it with the two ASR checkpoints. LoRA r=32 on every linear layer
+   of Qwen3.5 0.8B / 2B (`train_nabznote.py`), 1 epoch, loss on the answer only. **No real clip is used in training.**
+
+Runs (tags `nn-<size>-<input>`): 0.8B dual, 0.8B single (A only), 0.8B clean (gold text as input, no ASR noise), 2B
+dual. Evaluated on the real clips' whisper.cpp transcripts (`avx2_ft-s250-q8_ur_t4`, witness `avx2_base-q8_ur_t4`)
+and on reference text, scored by the unchanged `score_note.py`, `drug_check.py`, `rerun_tables.py e2e`.
+
+**Choice rule, fixed now:** on Hadi (dev) only, with the phone-pair inputs: fewest avoid violations, then most
+medicines in the note, ties by fewer wrong medicines unflagged after the cross-check, then fewer negation flips.
+The chosen model is then converted to GGUF Q4_0 and run once on the test speakers through llama-server exactly as
+the app does (`eval_nabznote_gguf.py`); that is the result of record. Every variant is also reported on test, but
+none is chosen by it. Baseline: Qwen3.5 4B Q4_0, stock, capped JSON schema, same inputs (A only).
