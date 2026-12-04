@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nabz Scribe</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1f22;--mute:#686c73;--line:#e3e1dc;--accent:#0f6e5a;--accent-ink:#fff;
+--ok:#1f7a43;--ok-bg:#e5f3ea;--warn:#8a5a00;--warn-bg:#fdf1d8;--bad:#a12a2a;--bad-bg:#fbe6e6;--rec:#c8322e}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--card:#1d1f22;--ink:#ecebe7;--mute:#9a9ea5;--line:#2e3135;
+--accent:#3fb894;--accent-ink:#0b1512;--ok:#7bd49c;--ok-bg:#16301f;--warn:#f0c46a;--warn-bg:#33280f;--bad:#f08a8a;--bad-bg:#3a1a1a;--rec:#ff6b66}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px 16px 48px}
+header{display:flex;align-items:baseline;justify-content:space-between;margin:4px 0 16px}
+h1{font-size:20px;margin:0;letter-spacing:.2px}
+.sub{color:var(--mute);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.rec{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 16px}
+button.big{width:96px;height:96px;border-radius:50%;border:0;background:var(--accent);color:var(--accent-ink);
+font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+button.big.on{background:var(--rec);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(200,50,46,.15)}}
+button.big:disabled{opacity:.5}
+.timer{font-variant-numeric:tabular-nums;font-size:22px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+.link{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px;cursor:pointer}
+.status{color:var(--mute);font-size:14px;min-height:20px;text-align:center}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute);margin:14px 0 6px}
+h2:first-child{margin-top:0}
+ul{margin:0;padding-left:18px}
+.pt{font-size:18px;font-weight:600}
+.med{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.med:first-of-type{border-top:0}
+.med .n{font-weight:600}
+.med .d{color:var(--mute);font-size:14px}
+.chip{font-size:12px;border-radius:999px;padding:2px 8px;white-space:nowrap;align-self:flex-start}
+.chip.ok{background:var(--ok-bg);color:var(--ok)}.chip.flagged{background:var(--warn-bg);color:var(--warn)}
+.chip.moved{background:var(--bad-bg);color:var(--bad)}
+.why{font-size:12px;color:var(--warn)}
+.avoid li{color:var(--bad)}
+details{margin-top:6px}summary{cursor:pointer;color:var(--mute);font-size:14px}
+.tx{font-size:14px;color:var(--mute);white-space:pre-wrap;margin:6px 0}
+.times{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.err{color:var(--bad)}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Nabz Scribe</h1><span class="sub">on-device · nothing leaves this phone</span></header>
+
+<section class="card rec">
+  <button id="rec" class="big">Record</button>
+  <div id="timer" class="timer">0:00</div>
+  <div class="row">
+    <label class="link">Upload WAV<input id="file" type="file" accept="audio/wav,.wav" hidden></label>
+  </div>
+  <div id="status" class="status">Tap record and dictate in Urdu, Roman Urdu or English.</div>
+</section>
+
+<section id="out" class="hidden">
+  <div class="card">
+    <h2>Patient</h2><div id="pt" class="pt"></div>
+    <div id="sections"></div>
+  </div>
+  <div class="card">
+    <h2>Medicines</h2>
+    <div id="meds"></div>
+    <div id="avoidWrap"><h2>Do not give</h2><ul id="avoid" class="avoid"></ul></div>
+  </div>
+  <div class="card">
+    <div class="times" id="times"></div>
+    <details><summary>Transcripts</summary>
+      <div class="tx"><b>A (fine-tuned):</b> <span id="txa"></span></div>
+      <div class="tx"><b>B (witness):</b> <span id="txb"></span></div>
+    </details>
+    <div class="row" style="justify-content:flex-start;margin-top:10px"><button id="copy" class="link">Copy note</button></div>
+  </div>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let rec = null, chunks = [], t0 = 0, tick = null, stream = null;
+
+function fmt(s){return Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0")}
+function setStatus(t, err){$("status").textContent=t;$("status").className="status"+(err?" err":"")}
+
+async function toWav16k(blob){
+  const buf = await blob.arrayBuffer();
+  const ctx = new AudioContext();
+  const dec = await ctx.decodeAudioData(buf); ctx.close();
+  const n = Math.ceil(dec.duration*16000);
+  const off = new OfflineAudioContext(1, n, 16000);
+  const src = off.createBufferSource(); src.buffer = dec; src.connect(off.destination); src.start();
+  const pcm = (await off.startRendering()).getChannelData(0);
+  const out = new DataView(new ArrayBuffer(44+pcm.length*2));
+  const w = (o,s)=>{for(let i=0;i<s.length;i++)out.setUint8(o+i,s.charCodeAt(i))};
+  w(0,"RIFF");out.setUint32(4,36+pcm.length*2,true);w(8,"WAVE");w(12,"fmt ");out.setUint32(16,16,true);
+  out.setUint16(20,1,true);out.setUint16(22,1,true);out.setUint32(24,16000,true);out.setUint32(28,32000,true);
+  out.setUint16(32,2,true);out.setUint16(34,16,true);w(36,"data");out.setUint32(40,pcm.length*2,true);
+  for(let i=0;i<pcm.length;i++){const s=Math.max(-1,Math.min(1,pcm[i]));out.setInt16(44+i*2,s<0?s*0x8000:s*0x7fff,true)}
+  return new Blob([out],{type:"audio/wav"});
+}
+
+async function send(wav){
+  $("rec").disabled = true;
+  setStatus("Writing the note on this phone…");
+  const started = performance.now();
+  const live = setInterval(()=>setStatus("Writing the note on this phone… "+fmt((performance.now()-started)/1000)),500);
+  try{
+    const r = await fetch("/api/dictate",{method:"POST",body:wav,headers:{"Content-Type":"audio/wav"}});
+    const j = await r.json();
+    if(!r.ok) throw new Error(j.error||r.status);
+    render(j); setStatus("Done. Check every flagged item before signing.");
+  }catch(e){setStatus("Failed: "+e.message,true)}
+  finally{clearInterval(live);$("rec").disabled=false}
+}
+
+function li(list, el){el.innerHTML="";list.forEach(x=>{const l=document.createElement("li");l.textContent=x;el.appendChild(l)})}
+function render(j){
+  const n=j.note, p=n.patient||{};
+  $("pt").textContent=[p.sex&&p.sex!=="unknown"?p.sex[0].toUpperCase()+p.sex.slice(1):"Sex not said", p.age_years!=null?p.age_years+" years":"age not said"].join(", ");
+  const sec=$("sections"); sec.innerHTML="";
+  const add=(title,items)=>{if(!items.length)return;const h=document.createElement("h2");h.textContent=title;sec.appendChild(h);const u=document.createElement("ul");li(items,u);sec.appendChild(u)};
+  add("Complaints",(n.complaints||[]).map(c=>c.symptom+(c.duration?" — "+c.duration:"")));
+  add("Negatives",n.negatives||[]); add("Findings",n.findings||[]); add("Allergies",n.allergies||[]);
+  add("Investigations",n.investigations_ordered||[]); add("Advice",n.advice||[]);
+  if(n.follow_up) add("Follow-up",[n.follow_up]);
+  const meds=$("meds"); meds.innerHTML="";
+  const rv={}; (j.review||[]).forEach(r=>rv[r.name]=r);
+  (n.medications||[]).forEach(m=>{
+    const r=rv[m.name]||{status:"ok",reasons:[]};
+    const d=document.createElement("div");d.className="med";
+    const left=document.createElement("div");
+    const nm=document.createElement("div");nm.className="n";nm.textContent=m.name+(m.strength?" "+m.strength:"");
+    const de=document.createElement("div");de.className="d";de.textContent=[m.dose,m.frequency,m.duration,m.instructions].filter(Boolean).join(" · ");
+    left.append(nm,de);
+    if(r.reasons.length){const w=document.createElement("div");w.className="why";w.textContent=r.reasons.join("; ");left.appendChild(w)}
+    const c=document.createElement("span");c.className="chip "+(r.status==="ok"?"ok":"flagged");c.textContent=r.status==="ok"?"checked":"confirm";
+    d.append(left,c);meds.appendChild(d);
+  });
+  if(!(n.medications||[]).length) meds.innerHTML='<div class="d" style="color:var(--mute)">No medicines.</div>';
+  li(n.drugs_to_avoid||[],$("avoid")); $("avoidWrap").classList.toggle("hidden",!(n.drugs_to_avoid||[]).length);
+  const s=j.seconds||{}, l=j.llm||{};
+  $("times").innerHTML="";
+  [["Speech A",s.asr_primary],["Speech B",s.asr_witness],["Note",s.note],["Total",s.total]].forEach(([k,v])=>{
+    const e=document.createElement("span");e.textContent=k+" "+v+" s";$("times").appendChild(e)});
+  if(l.predicted_n){const e=document.createElement("span");e.textContent=l.predicted_n+" tokens @ "+(l.predicted_per_second||0).toFixed(1)+"/s";$("times").appendChild(e)}
+  $("txa").textContent=j.transcript; $("txb").textContent=j.witness;
+  $("out").classList.remove("hidden");
+  window._note=j;
+}
+
+$("rec").onclick=async()=>{
+  if(rec&&rec.state==="recording"){rec.stop();return}
+  try{stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:true}})}
+  catch(e){setStatus("Microphone blocked: "+e.message,true);return}
+  chunks=[];rec=new MediaRecorder(stream);
+  rec.ondataavailable=e=>chunks.push(e.data);
+  rec.onstop=async()=>{clearInterval(tick);stream.getTracks().forEach(t=>t.stop());$("rec").classList.remove("on");$("rec").textContent="Record";
+    const wav=await toWav16k(new Blob(chunks,{type:rec.mimeType}));send(wav)};
+  rec.start();t0=performance.now();$("rec").classList.add("on");$("rec").textContent="Stop";setStatus("Listening…");
+  tick=setInterval(()=>{const s=(performance.now()-t0)/1000;$("timer").textContent=fmt(s);if(s>=110)rec.stop()},250);
+};
+$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;$("timer").textContent="file";send(await toWav16k(f))};
+$("copy").onclick=()=>{const j=window._note;if(!j)return;const n=j.note,lines=[];
+  const p=n.patient||{};lines.push(`Patient: ${p.sex||""} ${p.age_years??""}`.trim());
+  (n.complaints||[]).forEach(c=>lines.push("C/O: "+c.symptom+(c.duration?" ("+c.duration+")":"")));
+  (n.negatives||[]).forEach(x=>lines.push("Neg: "+x));(n.findings||[]).forEach(x=>lines.push("O/E: "+x));
+  (n.allergies||[]).forEach(x=>lines.push("Allergy: "+x));
+  (n.medications||[]).forEach(m=>lines.push("Rx: "+[m.name,m.strength,m.dose,m.frequency,m.duration,m.instructions].filter(Boolean).join(" ")));
+  (n.drugs_to_avoid||[]).forEach(x=>lines.push("AVOID: "+x));(n.investigations_ordered||[]).forEach(x=>lines.push("Ix: "+x));
+  (n.advice||[]).forEach(x=>lines.push("Advice: "+x));if(n.follow_up)lines.push("F/U: "+n.follow_up);
+  navigator.clipboard.writeText(lines.join("\n")).then(()=>setStatus("Note copied."))};
+</script>
+</body>
+</html>

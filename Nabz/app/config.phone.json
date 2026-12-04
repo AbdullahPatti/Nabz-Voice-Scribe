@@ -1,0 +1,10 @@
+{
+  "_about": "Termux layout: the bundle lives in ~/storage/downloads/nabz, builds in ~/nabz-bench (phone/README.md).",
+  "root": "..",
+  "whisper_cli": "/data/data/com.termux/files/home/nabz-bench/whisper.cpp/build/bin/whisper-cli",
+  "asr_primary": "ggml-ft-s250-q8_0.bin",
+  "asr_witness": "ggml-base-q8_0.bin",
+  "lexicon": "lexicon.txt",
+  "llama_url": "http://127.0.0.1:8081",
+  "threads": 4
+}

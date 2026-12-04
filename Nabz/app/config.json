@@ -1,0 +1,10 @@
+{
+  "_about": "Paths are relative to the Nabz folder (root). The phone uses app/config.phone.json, copied over this file by phone/start_nabz.sh.",
+  "root": "..",
+  "whisper_cli": "whisper.cpp/build/bin/whisper-cli.exe",
+  "asr_primary": "models/ft-synth-full-s250/ggml-model-q8_0.bin",
+  "asr_witness": "whisper.cpp/models/ggml-base-q8_0.bin",
+  "lexicon": "lexicon.txt",
+  "llama_url": "http://127.0.0.1:8081",
+  "threads": 4
+}
