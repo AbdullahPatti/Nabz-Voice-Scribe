@@ -44,3 +44,14 @@ Optional: run it a second time right after the first, to see whether the phone s
   budget is 30 s. Peak RAM must leave room for Android and the app; on a 6 GB phone, much over ~3 GB is a risk.
 - If the 4B note writer is too slow, the fallbacks already measured are Qwen3.5 2B (1.4 GB, weaker: RUN_NOTES
   "Phone-tier note writers") or running the note writer only after the doctor stops recording.
+
+## Note writer only (smaller models)
+
+After `termux_bench.sh` has run once, `termux_bench_llm.sh` measures just the note writer with the same settings,
+reusing the llama.cpp build. Copy `termux_bench_llm.sh`, `Qwen_Qwen3.5-2B-Q4_K_M.gguf` (1.4 GB) and, optionally,
+`Qwen_Qwen3.5-0.8B-Q4_K_M.gguf` into `Download/nabz/`, then in Termux:
+
+    bash ~/storage/downloads/nabz/termux_bench_llm.sh
+
+It benchmarks every `Qwen*.gguf` in the folder (or only the files named as arguments) and writes
+`Download/nabz/nabz-phone-results-llm.txt`. Keep the phone plugged in and cool, as in the first run.
