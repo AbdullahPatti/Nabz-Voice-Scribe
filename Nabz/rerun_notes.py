@@ -9,6 +9,7 @@ yet is skipped.
     python rerun_notes.py phone         # phone-tier models: plain, -dry, -cap, -hints
     python rerun_notes.py e2e-dev       # phone note writer on every hf_* checkpoint's Hadi transcripts
     python rerun_notes.py e2e-test --sources hf_base_ur hf_synth-full-s250_ur   # test speakers, chosen checkpoint
+    python rerun_notes.py small-ft      # stock 0.8B and 2B (capped schema) on the fine-tuned whisper.cpp transcripts
     python rerun_notes.py q40           # 4B Q4_0, same runs as IQ3_M (phone stage + phone pair)
     python rerun_notes.py --list        # print the commands without running
 
@@ -82,6 +83,11 @@ def jobs_for(stage, sources):
     if stage == "q40":  # 4B Q4_0 on the same runs as IQ3_M: phone-tier sources, then the whisper.cpp phone pair
         return [(Q40, [], runs("qwen35-4b-q40-cap", [REF, BASE, SMALL, "avx2_ft-s250-q8_ur_t4"], CAP)
                  + runs("qwen35-4b-q40-hints", [REF, BASE, SMALL], HINTS))]
+    if stage == "small-ft":  # stock 0.8B / 2B on the phone pair's fine-tuned transcripts: baselines for Nabz-Note
+        return [(Q08B, [], runs("qwen35-0.8b-cap", ["avx2_ft-s250-q8_ur_t4"], CAP)),
+                (Q2B, [], runs("qwen35-2b-cap", ["avx2_ft-s250-q8_ur_t4"], CAP))]
+    if stage == "pair":  # stock 4B Q4_0 reading both transcripts (A: fine-tuned, B: base), new prompt; no fine-tuning
+        return [(Q40, [], runs("qwen35-4b-q40-pair", ["pair_ft-s250+base-q8"], CAP + ["--prompt", "note_system_pair.txt"]))]
     raise SystemExit(f"unknown stage {stage}")
 
 
