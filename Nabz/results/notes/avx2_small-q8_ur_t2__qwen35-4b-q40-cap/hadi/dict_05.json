@@ -1,0 +1,50 @@
+{
+  "transcript": "مرت 50 سار شگر کا پرانہ مریز نحار موش شگر 180 اور کھانےگا بعد 260 پہلے گلوکو فیج 500 دن میں دو بار لے رہا تھا بلوکو فیج ہزار دن میں دو بار کھانےگا تھا تین مہینے والا شگر ٹیست کروان ہے پیرو میں سون ہونا نہیں ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"diabetes\",\n      \"duration\": \"5 years\"\n    }\n  ],\n  \"negatives\": [\n    \"pregnancy\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"1000\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"for 3 months\",\"duration\": \"3 months\",\"instructions\": \"twice daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"glucose test\"\n  ],\n  \"advice\": [\n    \"diet control\"\n  ],\"follow_up\": \"glucose test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes",
+        "duration": "5 years"
+      }
+    ],
+    "negatives": [
+      "pregnancy"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "twice daily",
+        "frequency": "for 3 months",
+        "duration": "3 months",
+        "instructions": "twice daily"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "glucose test"
+    ],
+    "advice": [
+      "diet control"
+    ],
+    "follow_up": "glucose test"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 114,
+    "prompt_ms": 70.894,
+    "prompt_per_token_ms": 0.6218771929824561,
+    "prompt_per_second": 1608.034530425706,
+    "predicted_n": 231,
+    "predicted_ms": 2864.575,
+    "predicted_per_token_ms": 12.454673913043477,
+    "predicted_per_second": 80.2911426651423
+  }
+}

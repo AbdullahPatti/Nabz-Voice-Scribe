@@ -1,0 +1,54 @@
+{
+  "transcript": "ٹائفورد مرد ٹائی سار ٹائی دن سے ٹیز بحار ہے سر در در کمزوری بھی ہے کہندائی راتوں کو بہت ٹھنڈلگ دیئے اولٹی نہیں ہے دست بھی نہیں ہے ٹائفورد کا ٹس پوزگی بایا ہے ازو میکس ٹائی بھنڈ روزانہ ایک گولی ساتھ دن پنڈرڈول دو گولی دن میں ٹین بار جب بحاروں ٹین دن بعد دوبارہ آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    \t\t\t\n    ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [\n    \"headache\",\n    \"weakness\"\n  ],\n  \"allergies\": [\n    \"aspirin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet daily\",\"frequency\": \"once daily\",\"duration\": \"10 days\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"aspirin\"\n  ],\n  \"investigations_ordered\": [\n    \"repeat in 10 days\"\n  ],\n  \"advice\": [\n    \"follow medication instructions\",\n    \"return if symptoms recur\"\n  ],\"follow_up\": \"10 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [],
+    "negatives": [
+      "no vomiting",
+      "no diarrhea"
+    ],
+    "findings": [
+      "headache",
+      "weakness"
+    ],
+    "allergies": [
+      "aspirin"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet daily",
+        "frequency": "once daily",
+        "duration": "10 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "aspirin"
+    ],
+    "investigations_ordered": [
+      "repeat in 10 days"
+    ],
+    "advice": [
+      "follow medication instructions",
+      "return if symptoms recur"
+    ],
+    "follow_up": "10 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 123,
+    "prompt_ms": 74.56,
+    "prompt_per_token_ms": 0.6061788617886179,
+    "prompt_per_second": 1649.6781115879828,
+    "predicted_n": 253,
+    "predicted_ms": 3006.395,
+    "predicted_per_token_ms": 11.930138888888889,
+    "predicted_per_second": 83.82132088431494
+  }
+}

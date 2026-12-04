@@ -1,0 +1,61 @@
+{
+  "transcript": "اتون تیشال پیرڈ کے پر جلد ہوتی ہے کھانے کے بارسیا تھا کہاں دیئے کرٹے دگار ہون دے نے اولٹی نہیں وزن کم نہیں ہوا ریسیک بھی سبا خالی پیرڈ دو ہفتے رات کو گیوی سون کے دو چمچے چائے اور مجھ کم کریں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\"symptom\": \"itching\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"rash\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no weight loss\"\n  ],\n  \"findings\": [\n    \"rash on thighs\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Fucicort\",\n      \"strength\": null,\n      \"dose\": \"2 spoons\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"2 weeks\",\"instructions\": \"apply at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Diamicron\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink tea\",\n    \"limit tea consumption\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "rash",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no weight loss"
+    ],
+    "findings": [
+      "rash on thighs"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Fucicort",
+        "strength": null,
+        "dose": "2 spoons",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": "apply at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Diamicron"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "drink tea",
+      "limit tea consumption"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 184,
+    "prompt_ms": 91.214,
+    "prompt_per_token_ms": 0.49572826086956523,
+    "prompt_per_second": 2017.2341965049227,
+    "predicted_n": 269,
+    "predicted_ms": 3250.366,
+    "predicted_per_token_ms": 12.128231343283582,
+    "predicted_per_second": 82.45225306934665
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "transcript": "خاتون ارتیس سال، صرف فالو آپ کے لئے آئی ہیں، فیسلی دوائیسے کوئی راش نہیں ہوا کوئی سائیٹ افیک نہیں بخارڈ نہیں خانسی نہیں، پینے سرن سے لڑی ہے ایسلیوں کو منتن نہیں دینی، سیٹے گادی گولی رات کو دستن ایک مینے بعد دکھے۔",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 28\n  },\n  \"complaints\": [\n    {\"symptom\": \"pain\", \"duration\": \"1 day\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"1 day\",\"instructions\": \"take after dinner\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"follow-up\"\n  ],\"follow_up\": \"1 day\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 28
+    },
+    "complaints": [
+      {
+        "symptom": "pain",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "1 day",
+        "instructions": "take after dinner"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "follow-up"
+    ],
+    "follow_up": "1 day"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 193,
+    "prompt_ms": 91.231,
+    "prompt_per_token_ms": 0.47269948186528493,
+    "prompt_per_second": 2115.5089826922867,
+    "predicted_n": 228,
+    "predicted_ms": 2844.495,
+    "predicted_per_token_ms": 12.530814977973568,
+    "predicted_per_second": 79.80326912158398
+  }
+}

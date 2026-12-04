@@ -1,0 +1,57 @@
+{
+  "transcript": "مرد چالے سال کل راد سے دست لگی ہیں آتنو دفعہ ہو چکے ہیں دست میں ہون نہیں ہے جسہ میں تھوری تھوری پانی کی کمی ہے ہر دست کے بعد اور اس ایک گلاس فلیجل چارسو دن میں تین بار پانچ دن دود اور تلی ہوئی چیزیں بند اگر پشاب کم ہو جے تو فورن واپس آئیں\nایسا بہت سوچی ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"slight dehydration\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Fragile\",\n      \"strength\": \"1 glass\",\n      \"dose\": \"3 times a day\",\n      \"frequency\": \"for 4 days\",\"duration\": \"4 days\",\"instructions\": \"continue if diarrhea persists, otherwise return immediately\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"dairy products\",\n    \"fried foods\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid dairy products and fried foods\",\n    \"return immediately if diarrhea stops\"\n  ],\"follow_up\": \"return immediately if diarrhea stops\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "slight dehydration"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Fragile",
+        "strength": "1 glass",
+        "dose": "3 times a day",
+        "frequency": "for 4 days",
+        "duration": "4 days",
+        "instructions": "continue if diarrhea persists, otherwise return immediately"
+      }
+    ],
+    "drugs_to_avoid": [
+      "dairy products",
+      "fried foods"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid dairy products and fried foods",
+      "return immediately if diarrhea stops"
+    ],
+    "follow_up": "return immediately if diarrhea stops"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 119,
+    "prompt_ms": 77.528,
+    "prompt_per_token_ms": 0.6514957983193278,
+    "prompt_per_second": 1534.9293158600763,
+    "predicted_n": 272,
+    "predicted_ms": 3233.113,
+    "predicted_per_token_ms": 11.93030627306273,
+    "predicted_per_second": 83.82014485729388
+  }
+}

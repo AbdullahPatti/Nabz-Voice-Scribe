@@ -1,0 +1,59 @@
+{
+  "transcript": "ہاتن اتھتیس سال، سر فولوہ کی نیائنہ پچری دوائیسے کوئی رہشنی وا کوئی ساید افتنی، مخارنے کانتینی پینیسیلین سے ایلرجی ہے اسی اگوینٹن نیویںی، زرٹیک آدی گولی راٹ کو دستنگ، ایک محینے بعد دکھائیں،",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no chest pain\",\n    \"no cough\",\n    \"no shortness of breath\",\n    \"no dizziness\",\n    \"no palpitations\",\n    \"no chest tightness\",\n    \"no chest pain\",\n    \"no chest pain\"\n  ],\n  \"findings\": [],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"1 month\",\"instructions\": \"take after meals\"}\n    ],\"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"show up after 1 month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no chest pain",
+      "no cough",
+      "no shortness of breath",
+      "no dizziness",
+      "no palpitations",
+      "no chest tightness",
+      "no chest pain",
+      "no chest pain"
+    ],
+    "findings": [],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "1 month",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "show up after 1 month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 263,
+    "prompt_ms": 115.767,
+    "prompt_per_token_ms": 0.4401787072243346,
+    "prompt_per_second": 2271.804572978483,
+    "predicted_n": 278,
+    "predicted_ms": 3270.028,
+    "predicted_per_token_ms": 11.80515523465704,
+    "predicted_per_second": 84.70875478742079
+  }
+}

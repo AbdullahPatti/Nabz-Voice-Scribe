@@ -1,0 +1,54 @@
+{
+  "transcript": "مرد 45 سال 1 ہفتے سے خواہنسی پیلا بلگو مرحل کا بہار سان سے ہی پھولتا سینے کے دائی طرح پواد آرہی ہے اگر میں انڈن چیسو پچھس دن میں دو بار پانچ دن خواہنسی کا صرف دو چمجھ دن میں تین بار سیگرٹ بند کرنی ہے چیسٹ ٹیکسٹرے کروالیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"yellowish sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no chills\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"yellowish sputum\",\n    \"cough\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"smoking\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\n  \"advice\": [\n    \"stop smoking\",\n    \"smoking cessation for 5 days\",\n    \"smoking cessation for 2 days\"\n  ],\n  \"follow_up\": \"chest X-ray\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "yellowish sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no chills",
+      "no vomiting"
+    ],
+    "findings": [
+      "yellowish sputum",
+      "cough"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "smoking"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "stop smoking",
+      "smoking cessation for 5 days",
+      "smoking cessation for 2 days"
+    ],
+    "follow_up": "chest X-ray"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 72.697,
+    "prompt_per_token_ms": 0.6433362831858407,
+    "prompt_per_second": 1554.397017758642,
+    "predicted_n": 237,
+    "predicted_ms": 2727.428,
+    "predicted_per_token_ms": 11.556898305084745,
+    "predicted_per_second": 86.52840698269578
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "transcript": "Man, 35 years. Solu-Cortan fever for 2 days. No cough. No breathing problems. Panadolvan deres fever. Worms hot water goli golias, 3 times a day. Come back, if not better, in 3 days.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"breathing problems\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadolvan\",\n      \"strength\": null,\n      \"dose\": \"as needed\",\n      \"frequency\": \"not specified\",\"duration\": null,\n      \"instructions\": null\n    },\n    {\n      \"name\": \"Worms\",\n      \"strength\": null,\n      \"dose\": \"hot water goli golias\",\n      \"frequency\": \"3 times a day\",\n      \"duration\": null,\n      \"instructions\": null\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Come back in 3 days if not better\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "breathing problems"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolvan",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": "not specified",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Worms",
+        "strength": null,
+        "dose": "hot water goli golias",
+        "frequency": "3 times a day",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Come back in 3 days if not better"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 74,
+    "prompt_ms": 65.475,
+    "prompt_per_token_ms": 0.8847972972972972,
+    "prompt_per_second": 1130.2023673157696,
+    "predicted_n": 270,
+    "predicted_ms": 3101.723,
+    "predicted_per_token_ms": 11.5305687732342,
+    "predicted_per_second": 86.72599068324284
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "transcript": "45 ساتھ سکتے ہیں۔ ہیڈک میں ایک ساتھ سکتے ہیں۔ بیپی 140 اور 90 ساتھ سکتے ہیں۔ کائسرٹ کو پرسی نہیں ہے۔ پیانڈول جب نیدیت، ایوی کی لسی سالت، بیپی ایک چیک اگر بعد ایک ساتھ سکتے ہیں۔",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [],\n  \"negatives\": [\n    \"BP 140/90\",\n    \"chest pain\",\n    \"headache\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"check BP after 1 hour\",\n    \"can take both medications together\"\n  ],\n  \"follow_up\": \"check BP after 1 hour\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [],
+    "negatives": [
+      "BP 140/90",
+      "chest pain",
+      "headache"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "check BP after 1 hour",
+      "can take both medications together"
+    ],
+    "follow_up": "check BP after 1 hour"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 124,
+    "prompt_ms": 78.494,
+    "prompt_per_token_ms": 0.633016129032258,
+    "prompt_per_second": 1579.7385787448723,
+    "predicted_n": 161,
+    "predicted_ms": 1933.491,
+    "predicted_per_token_ms": 12.08431875,
+    "predicted_per_second": 82.75187213180718
+  }
+}

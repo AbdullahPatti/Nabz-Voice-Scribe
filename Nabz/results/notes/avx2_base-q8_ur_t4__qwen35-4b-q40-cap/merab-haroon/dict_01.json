@@ -1,0 +1,65 @@
+{
+  "transcript": "تیفورٹ مرد اٹھائی ساتھ پانچ دن سے تیس بہارے سر دردور کمزوری بھی ہے کندہی راتنوں بہت ہندہ لگ دیا ڈی نہیں ہے دست بھی نہیں ہے تیفورٹ کارٹی اس پوزگی بایا ہے ازو میکس 500 روزانہ ایک گولی ساتھیں پینے دول دولی دن میں تین بار جب ہارو تین دن بات دبار آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"5 days\"},\n    {\"symptom\": \"weakness\", \"duration\": \"5 days\"},\n    {\"symptom\": \"fever\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"diarrhea\",\n    \"cough\"\n  ],\n  \"findings\": [\n    \"fever\",\n    \"headache\",\n    \"weakness\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet daily\",\n      \"frequency\": \"once daily\",\"duration\": \"3 days\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"rest\",\n    \"fluids\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "diarrhea",
+      "cough"
+    ],
+    "findings": [
+      "fever",
+      "headache",
+      "weakness"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet daily",
+        "frequency": "once daily",
+        "duration": "3 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "rest",
+      "fluids"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 120,
+    "prompt_ms": 72.368,
+    "prompt_per_token_ms": 0.6030666666666666,
+    "prompt_per_second": 1658.1914658412559,
+    "predicted_n": 288,
+    "predicted_ms": 3330.486,
+    "predicted_per_token_ms": 11.604480836236933,
+    "predicted_per_second": 86.17360949723253
+  }
+}

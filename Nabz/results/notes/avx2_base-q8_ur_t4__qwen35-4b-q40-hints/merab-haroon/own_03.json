@@ -1,0 +1,55 @@
+{
+  "transcript": "حردیک انگی ایبین پر one week بیپی one forty over ninety no problem with kaisard no vomitingی ایگی لسولد بیپی چک again after one week",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"kaisard\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [\n    \"NSAIDs\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Sangobion\",\n      \"strength\": \"1\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"once daily\",\"duration\": \"1 week\",\"instructions\": \"take after food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"ECG\"\n  ],\n  \"advice\": [\n    \"repeat BP check after 1 week\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "kaisard"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [
+      "NSAIDs"
+    ],
+    "medications": [
+      {
+        "name": "Sangobion",
+        "strength": "1",
+        "dose": "1 tablet",
+        "frequency": "once daily",
+        "duration": "1 week",
+        "instructions": "take after food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ECG"
+    ],
+    "advice": [
+      "repeat BP check after 1 week"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 173,
+    "prompt_ms": 85.723,
+    "prompt_per_token_ms": 0.49550867052023123,
+    "prompt_per_second": 2018.128156970708,
+    "predicted_n": 248,
+    "predicted_ms": 2934.455,
+    "predicted_per_token_ms": 11.880384615384616,
+    "predicted_per_second": 84.17235909223349
+  }
+}

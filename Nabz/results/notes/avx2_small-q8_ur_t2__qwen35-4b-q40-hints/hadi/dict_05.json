@@ -1,0 +1,48 @@
+{
+  "transcript": "مرت 50 سار شگر کا پرانہ مریز نحار موش شگر 180 اور کھانےگا بعد 260 پہلے گلوکو فیج 500 دن میں دو بار لے رہا تھا بلوکو فیج ہزار دن میں دو بار کھانےگا تھا تین مہینے والا شگر ٹیست کروان ہے پیرو میں سون ہونا نہیں ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"diabetes\",\n      \"duration\": \"3 months\"\n    }\n  ],\n  \"negatives\": [\n    \"prednisolone\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"180\",\n      \"dose\": \"after meals\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"3 months\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"glucose test\"\n  ],\n  \"advice\": [],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes",
+        "duration": "3 months"
+      }
+    ],
+    "negatives": [
+      "prednisolone"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "180",
+        "dose": "after meals",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "glucose test"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 163,
+    "prompt_ms": 84.701,
+    "prompt_per_token_ms": 0.5196380368098159,
+    "prompt_per_second": 1924.4164767830368,
+    "predicted_n": 215,
+    "predicted_ms": 2627.888,
+    "predicted_per_token_ms": 12.27985046728972,
+    "predicted_per_second": 81.43421637451824
+  }
+}

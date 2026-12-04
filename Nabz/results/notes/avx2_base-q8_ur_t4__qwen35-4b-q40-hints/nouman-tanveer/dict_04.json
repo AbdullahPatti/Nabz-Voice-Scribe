@@ -1,0 +1,47 @@
+{
+  "transcript": "خاتون پچپل سال آج بیپی ایک سو ساتھ اور سو آیا ہے سر بھاری رہتا ہے چکل نہیں آتے سینے میں درد نہیں ہے نو رکھ فائف رات کو ایک گلی شروع کر دی ہے نمکم کرنا ہے دو ہفتے بات بیپی دبارا چکر میں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 36\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"chronic\"}\n  ],\n  \"negatives\": [\n    \"no nausea\",\n    \"no vomiting\",\n    \"no chest pain\"\n  ],\n  \"findings\": [\n    \"BP 100/60\",\n    \"BP 110/60\"\n  ],\n  \"allergies\": [\n    \"gluten\"\n  ],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take BP medication for 2 weeks\",\n    \"monitor BP\"\n  ],\n  \"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 36
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "no nausea",
+      "no vomiting",
+      "no chest pain"
+    ],
+    "findings": [
+      "BP 100/60",
+      "BP 110/60"
+    ],
+    "allergies": [
+      "gluten"
+    ],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take BP medication for 2 weeks",
+      "monitor BP"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 87,
+    "prompt_ms": 67.783,
+    "prompt_per_token_ms": 0.7791149425287357,
+    "prompt_per_second": 1283.5076641635808,
+    "predicted_n": 204,
+    "predicted_ms": 2426.591,
+    "predicted_per_token_ms": 11.953650246305418,
+    "predicted_per_second": 83.65645467241904
+  }
+}

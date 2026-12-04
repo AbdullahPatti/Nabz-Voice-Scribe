@@ -1,0 +1,75 @@
+{
+  "transcript": "مرت پنتالی سالے ایک ہفتے سے خانسی پیلہ بلگہ مرحل کا بہار سانس نہیں پھولتا سینے کے دائیتر پو آدہ رہی ہے اب مینڈن چھے سو پڑچش دین میں دو بار پانچ دین خانسی کا صرف دو چمجھ دین میں تین بار سیڑٹ بند کر نہیں ہے چیسٹ ایک سیڑٹ کرو آلیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"chest pain on right side\",\n    \"chest tightness\"\n  ],\n  \"allergies\": [\n    \"sulfa allergy\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"2 times/day\",\"duration\": \"7 days\",\"instructions\": \"take with food\"}\n    ],\"drugs_to_avoid\": [\n    \"antibiotics\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\n  \"advice\": [\n    \"avoid smoking\",\n    \"avoid spicy food\",\n    \"avoid fried food\",\n    \"avoid cold drinks\",\n    \"avoid cold water\",\n    \"avoid cold air\",\n    \"avoid cold wind\",\n    \"avoid cold dust\",\n    \"avoid cold smoke\",\n    \"avoid cold fumes\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "chest pain on right side",
+      "chest tightness"
+    ],
+    "allergies": [
+      "sulfa allergy"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "2 times/day",
+        "duration": "7 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "antibiotics"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "avoid smoking",
+      "avoid spicy food",
+      "avoid fried food",
+      "avoid cold drinks",
+      "avoid cold water",
+      "avoid cold air",
+      "avoid cold wind",
+      "avoid cold dust",
+      "avoid cold smoke",
+      "avoid cold fumes"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 115,
+    "prompt_ms": 71.321,
+    "prompt_per_token_ms": 0.6201826086956521,
+    "prompt_per_second": 1612.4283170454705,
+    "predicted_n": 356,
+    "predicted_ms": 4146.779,
+    "predicted_per_token_ms": 11.681067605633805,
+    "predicted_per_second": 85.60861333579628
+  }
+}

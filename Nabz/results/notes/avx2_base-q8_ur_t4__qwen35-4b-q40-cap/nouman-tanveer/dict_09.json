@@ -1,0 +1,54 @@
+{
+  "transcript": "مارض بائیس آل رات کو ساتھ کی تقلیف اور سیننے سے سیٹی کی آس آتی ہے کہ براہد ہون دیگے بخار نہیں ویلنٹولی انہیلر ضرورت پر دو پف دین میں چارد فاصر زیادہ نہیں رات کو رٹک ایک گولی دول ہور دوے سے بچے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"nightly\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"nightly\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"as needed\",\n      \"dose\": \"inhaler\",\n      \"frequency\": \"as needed\",\n      \"duration\": null,\n      \"instructions\": \"use inhaler as needed\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid smoking\",\n    \"avoid spicy food\"\n  ],\n  \"follow_up\": \"in 2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "nightly"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "as needed",
+        "dose": "inhaler",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "use inhaler as needed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid smoking",
+      "avoid spicy food"
+    ],
+    "follow_up": "in 2 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 96,
+    "prompt_ms": 66.953,
+    "prompt_per_token_ms": 0.6974270833333334,
+    "prompt_per_second": 1433.8416501127656,
+    "predicted_n": 245,
+    "predicted_ms": 2949.534,
+    "predicted_per_token_ms": 12.088254098360656,
+    "predicted_per_second": 82.72493214182307
+  }
+}

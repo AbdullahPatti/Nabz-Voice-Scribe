@@ -1,0 +1,41 @@
+{
+  "transcript": "خاتون تیس سال پیٹ کیوں پر جلن ہوتی ہے کھانے گواتھ زیادہ کندی یہ کھٹے دکھا ہر اندے نے اولٹی نہیں وزن کم نہیں ہوا ریسک بھی سبہ خری پیٹ دو تیر آت کو گیویس کون کے دو چھاہر میچ کم کریں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\"symptom\": \"burning in abdomen\", \"duration\": \"since 3 years\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no weight loss\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"reduce spicy food\",\n    \"reduce oil and fried food\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "burning in abdomen",
+        "duration": "since 3 years"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no weight loss"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce spicy food",
+      "reduce oil and fried food"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 181,
+    "prompt_ms": 91.213,
+    "prompt_per_token_ms": 0.503939226519337,
+    "prompt_per_second": 1984.3662635808491,
+    "predicted_n": 162,
+    "predicted_ms": 2023.704,
+    "predicted_per_token_ms": 12.569590062111802,
+    "predicted_per_second": 79.55708937670727
+  }
+}

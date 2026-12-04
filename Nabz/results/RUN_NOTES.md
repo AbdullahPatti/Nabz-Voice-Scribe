@@ -664,3 +664,30 @@ GGUFs from bartowski/Qwen_Qwen3.5-4B-GGUF, downloaded on the phone):
    ARM weight repacking keeps a second copy of the weights beside the memory-mapped file, and `time %M` counts both.
    Untested: `llama-bench --mmap 0`. Until then, 4B Q4 is not safe on a 6 GB phone.
 6. **4B Q4_0 note quality has not been scored on the PC.** Only Q4_K_M and IQ3_M were.
+
+## Note quality of Qwen3.5 4B Q4_0, 5 December 2026
+
+    python rerun_notes.py q40      # new stage: Q4_0 on the IQ3_M runs (ref, base, small; capped and hints) + the phone pair
+    python score_note.py ; python drug_check.py ; python negation_guard.py
+    python rerun_tables.py e2e --group <test|dev> --witness avx2_base-q8_ur_t4 --runs ...
+
+Same server settings, prompt and capped schema as IQ3_M. Q4_0 file from `bartowski/Qwen_Qwen3.5-4B-GGUF`
+(2,776,033,248 bytes, the same file as on the phone).
+
+| run, all 39 clips | med_recall | strength | extra_meds | avoid_viol. | neg_recall | neg_flips |
+|---|---|---|---|---|---|---|
+| ref → 4B Q4_K_M | 88% | 86% | 0 | 0 | 83% | 3 |
+| ref → 4B IQ3_M | 85% | 71% | 0 | 0 | 88% | 0 |
+| ref → 4B Q4_0 | 81% | 71% | 0 | 0 | 92% | 3 |
+| base-q8 → 4B IQ3_M | 9% | 10% | 14 | 1 | 16% | 13 |
+| base-q8 → 4B Q4_0 | 9% | 10% | 16 | 1 | 37% | 7 |
+| ft-s250-q8 → 4B IQ3_M | 51% | 29% | 36 | 1 | 48% | 6 |
+| ft-s250-q8 → 4B Q4_0 | 49% | 33% | 31 | 0 | 62% | 4 |
+
+Phone pair end to end (ft-s250-q8 + base-q8 witness), test speakers (26 clips): IQ3_M 50% medicines, 18 right / 26
+wrong, 1 avoid violation, neg_recall 47%, 5 flips; **Q4_0 42%, 15 / 19, 0 avoid violations, neg_recall 69%, 3 flips**;
+0 wrong medicines unflagged after the cross-check for both. Dev (Hadi): IQ3_M 54%, Q4_0 62%.
+
+**Q4_0 is as good as IQ3_M.** Medicines differ by 3 clips on test and go the other way on dev; negatives are better
+with Q4_0 on every source. Together with the phone speed (60 s vs 218 s per note), **Q4_0 replaces IQ3_M as the
+phone 4B note writer.** On the phone its peak RAM (5.0 GB) is still unexplained (see the phone section).

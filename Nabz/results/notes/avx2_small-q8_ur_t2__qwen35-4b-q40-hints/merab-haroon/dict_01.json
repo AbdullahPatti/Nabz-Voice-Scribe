@@ -1,0 +1,63 @@
+{
+  "transcript": "ٹائفورد مرد ٹائی سار ٹائی دن سے ٹیز بحار ہے سر در در کمزوری بھی ہے کہندائی راتوں کو بہت ٹھنڈلگ دیئے اولٹی نہیں ہے دست بھی نہیں ہے ٹائفورد کا ٹس پوزگی بایا ہے ازو میکس ٹائی بھنڈ روزانہ ایک گولی ساتھ دن پنڈرڈول دو گولی دن میں ٹین بار جب بحاروں ٹین دن بعد دوبارہ آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n   \n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [\n    \"headache\",\n    \"weakness\",\n    \"night sweats\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet daily\",\n      \"frequency\": \"once daily\",\"duration\": \"10 days\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Pantoprazole\",\n      \"strength\": \"40\",\n      \"dose\": \"2 tablets daily\",\n      \"frequency\": \"twice daily\",\"duration\": \"10 days\",\"instructions\": \"take in the morning\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"unknown\"\n  ],\n  \"investigations_ordered\": [\n    \"unknown\"\n  ],\n  \"advice\": [\n    \"return in 10 days if symptoms recur\"\n  ],\"follow_up\": \"10 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no diarrhea"
+    ],
+    "findings": [
+      "headache",
+      "weakness",
+      "night sweats"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet daily",
+        "frequency": "once daily",
+        "duration": "10 days",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Pantoprazole",
+        "strength": "40",
+        "dose": "2 tablets daily",
+        "frequency": "twice daily",
+        "duration": "10 days",
+        "instructions": "take in the morning"
+      }
+    ],
+    "drugs_to_avoid": [
+      "unknown"
+    ],
+    "investigations_ordered": [
+      "unknown"
+    ],
+    "advice": [
+      "return in 10 days if symptoms recur"
+    ],
+    "follow_up": "10 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 235,
+    "prompt_ms": 97.267,
+    "prompt_per_token_ms": 0.41390212765957446,
+    "prompt_per_second": 2416.030102706982,
+    "predicted_n": 320,
+    "predicted_ms": 3668.939,
+    "predicted_per_token_ms": 11.50137617554859,
+    "predicted_per_second": 86.94611711996302
+  }
+}

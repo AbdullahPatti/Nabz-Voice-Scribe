@@ -1,0 +1,46 @@
+{
+  "transcript": "او رہت پنتالیس سال شام کے ٹیم ایٹے کے کفتے سے بیپی 140/90 ایسیٹ میں کوئی مسرہ نہیں ہی او نو علٹی اینا دول جب ضرورت پڑے اور نمگ کام کائیں بیپی ایک کفتے بعد پھر چیک کرویں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"50 years\"\n    }\n  ],\n  \"negatives\": [\n    \"no headache\",\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"check BP again after 1 hour\"\n  ],\n  \"advice\": [\n    \"take medication if needed\",\n    \"check BP again after 1 hour\"\n  ],\n  \"follow_up\": \"check BP after 1 hour\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "50 years"
+      }
+    ],
+    "negatives": [
+      "no headache",
+      "no nausea",
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "check BP again after 1 hour"
+    ],
+    "advice": [
+      "take medication if needed",
+      "check BP again after 1 hour"
+    ],
+    "follow_up": "check BP after 1 hour"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 151,
+    "prompt_ms": 85.553,
+    "prompt_per_token_ms": 0.5665761589403974,
+    "prompt_per_second": 1764.9877853494327,
+    "predicted_n": 210,
+    "predicted_ms": 2458.247,
+    "predicted_per_token_ms": 11.761947368421051,
+    "predicted_per_second": 85.01993493737612
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "transcript": "مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"night\"}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Claritin\",\n    \"take Zyrtec\",\n    \"take Brufen\",\n    \"take Piriton\",\n    \"take Zantac\",\n    \"avoid Trazic\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "night"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Claritin",
+      "take Zyrtec",
+      "take Brufen",
+      "take Piriton",
+      "take Zantac",
+      "avoid Trazic"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 191,
+    "prompt_ms": 88.834,
+    "prompt_per_token_ms": 0.4650994764397906,
+    "prompt_per_second": 2150.0776729630547,
+    "predicted_n": 169,
+    "predicted_ms": 2101.403,
+    "predicted_per_token_ms": 12.508351190476189,
+    "predicted_per_second": 79.94658806521167
+  }
+}

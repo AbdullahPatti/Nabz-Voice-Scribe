@@ -1,0 +1,53 @@
+{
+  "transcript": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hyperglycemia\",\n      \"duration\": \"chronic\"\n    }\n  ],\n  \"negatives\": [\n    \"no peripheral neuropathy\"\n  ],\n  \"findings\": [\n    \"fasting glucose 180 mg/dL\",\n    \"postprandial glucose 260 mg/dL\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"1000\",\n      \"dose\": \"twice daily with meals\",\n      \"frequency\": \"twice daily\",\"duration\": \"3 months\",\"instructions\": \"monitor blood sugar levels\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood sugar monitoring for 3 months\"\n  ],\"advice\": [\n    \"monitor blood sugar levels for 3 months\"\n  ],\"follow_up\": \"3 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "hyperglycemia",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "no peripheral neuropathy"
+    ],
+    "findings": [
+      "fasting glucose 180 mg/dL",
+      "postprandial glucose 260 mg/dL"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "twice daily with meals",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": "monitor blood sugar levels"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar monitoring for 3 months"
+    ],
+    "advice": [
+      "monitor blood sugar levels for 3 months"
+    ],
+    "follow_up": "3 months"
+  },
+  "timings": {
+    "cache_n": 339,
+    "prompt_n": 4,
+    "prompt_ms": 34.259,
+    "prompt_per_token_ms": 8.56475,
+    "prompt_per_second": 116.75764032808897,
+    "predicted_n": 274,
+    "predicted_ms": 3248.072,
+    "predicted_per_token_ms": 11.897699633699634,
+    "predicted_per_second": 84.04986096367321
+  }
+}

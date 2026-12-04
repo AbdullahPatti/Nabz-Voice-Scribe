@@ -1,0 +1,46 @@
+{
+  "transcript": "مر چارے سال کل راتلے دست لگے ہیں، 8 نون دفعہ ہو چکے ہیں دست میں ہون نہیں ہے جیسے میں تھوڑے پانی کی کمی ہے ہر دست کے بعد ہوا رہا ہے اس کا ایک گلاس فلیجل چارس دن میں تین بار پانچ دن دوس اور تلیوی چیزیں بند اگر بشاہب کم ہو جاتا تو فوراً واپس نائیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"4 days\"},\n    {\"symptom\": \"dehydration\", \"duration\": \"after each episode\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"increase fluid intake\",\n    \"avoid milk products\",\n    \"return immediately if symptoms improve\"\n  ],\n  \"follow_up\": \"return if symptoms improve\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "4 days"
+      },
+      {
+        "symptom": "dehydration",
+        "duration": "after each episode"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "increase fluid intake",
+      "avoid milk products",
+      "return immediately if symptoms improve"
+    ],
+    "follow_up": "return if symptoms improve"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 178,
+    "prompt_ms": 94.029,
+    "prompt_per_token_ms": 0.528252808988764,
+    "prompt_per_second": 1893.0330004573057,
+    "predicted_n": 189,
+    "predicted_ms": 2314.058,
+    "predicted_per_token_ms": 12.30881914893617,
+    "predicted_per_second": 81.24256176811471
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "transcript": "ہاتون چونٹی سالت تین دن سے بہار جسم میں درد اور آنکھوں کے پیچھے درد پلیٹ لیڈز 95000 ہے کہیں سے ہم نہیں آرہا صرف پیناڈول دو گولی دن میں تین بار بروفن نے لینے دیسپرن بھی نہیں پانی زادہ پی ہیں کل ہم کا تیس دوبارہ کروانا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 95000\n  },\n  \"complaints\": [\n    {\"symptom\": \"joint pain\", \"duration\": \"3 days\"},\n    {\"symptom\": \"headache\", \"duration\": \"3 days\"},\n    {\"symptom\": \"pain behind eyes\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"625\",\n      \"dose\": \"3 times daily\",\"frequency\": \"twice daily\",\"duration\": \"2 days\",\"instructions\": \"take with water\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Ibuprofen\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC\"\n  ],\n  \"advice\": [\n    \"repeat CBC in 2 days\"\n  ],\"follow_up\": \"2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 95000
+    },
+    "complaints": [
+      {
+        "symptom": "joint pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain behind eyes",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "625",
+        "dose": "3 times daily",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take with water"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Ibuprofen"
+    ],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "repeat CBC in 2 days"
+    ],
+    "follow_up": "2 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 105,
+    "prompt_ms": 72.445,
+    "prompt_per_token_ms": 0.6899523809523809,
+    "prompt_per_second": 1449.3753882255508,
+    "predicted_n": 268,
+    "predicted_ms": 3139.851,
+    "predicted_per_token_ms": 11.759741573033708,
+    "predicted_per_second": 85.03588227594238
+  }
+}

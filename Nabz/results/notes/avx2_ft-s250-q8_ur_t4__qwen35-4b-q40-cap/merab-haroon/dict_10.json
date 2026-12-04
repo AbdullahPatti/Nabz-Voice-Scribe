@@ -1,0 +1,51 @@
+{
+  "transcript": "Khatoon, 68 saal. Serafolov ke nahi hai. Pucrex twice koi raat sun waqt. Koi sargapak nahi. Bukhar nahi khansi nahi. Penicillin se allergy hai. Is liye augmentant nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 68\n  },\n  \"complaints\": [],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"chest pain\",\n    \"Serafolov\",\n    \"Pucerex\"\n  ],\n  \"findings\": [],\n  \"allergies\": [\n    \"Penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"half tablet\",\n      \"dose\": \"night\",\n      \"frequency\": \"twice\",\n      \"duration\": \"one month\",\"instructions\": \"show in one month\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Augmentin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"show in one month\"\n  ],\"follow_up\": \"one month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [],
+    "negatives": [
+      "fever",
+      "cough",
+      "chest pain",
+      "Serafolov",
+      "Pucerex"
+    ],
+    "findings": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": "half tablet",
+        "dose": "night",
+        "frequency": "twice",
+        "duration": "one month",
+        "instructions": "show in one month"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "show in one month"
+    ],
+    "follow_up": "one month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 104,
+    "prompt_ms": 74.966,
+    "prompt_per_token_ms": 0.720826923076923,
+    "prompt_per_second": 1387.2955739935437,
+    "predicted_n": 236,
+    "predicted_ms": 2754.772,
+    "predicted_per_token_ms": 11.722434042553191,
+    "predicted_per_second": 85.3065153849393
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "transcript": "مرد بائسان رات کو سانس کی تقریب اور سینے سے سیٹی کی اہواز آتی ہے گبرار ٹوندی ہے وہ حار نہیں مینٹونین انہیلر ضرورت پر دو پاف دن میں چار دفعہ سے زاد آنے رات کو زرٹک ایک گولی دوڑ اور دومے سے بچیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"wheezing from chest\", \"duration\": \"night\"},\n    {\"symptom\": \"cough\", \"duration\": \"night\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no chest pain\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Montevan\",\n      \"strength\": null,\n      \"dose\": \"2 puffs\",\n      \"frequency\": \"4 times a day\",\n      \"duration\": \"as needed\",\"instructions\": \"take Montevan 2 puffs 4 times a day as needed\"}\n    ],\"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Zantac 1 tablet after meals to prevent heartburn\"\n  ],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "wheezing from chest",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no chest pain"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Montevan",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "4 times a day",
+        "duration": "as needed",
+        "instructions": "take Montevan 2 puffs 4 times a day as needed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Zantac 1 tablet after meals to prevent heartburn"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 96,
+    "prompt_ms": 71.169,
+    "prompt_per_token_ms": 0.74134375,
+    "prompt_per_second": 1348.9019095392657,
+    "predicted_n": 244,
+    "predicted_ms": 2953.766,
+    "predicted_per_token_ms": 12.155415637860083,
+    "predicted_per_second": 82.26785737258808
+  }
+}

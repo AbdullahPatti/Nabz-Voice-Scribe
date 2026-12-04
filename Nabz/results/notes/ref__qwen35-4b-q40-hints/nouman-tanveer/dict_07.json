@@ -1,0 +1,80 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi, peela balgham, aur halka bukhar. Saans nahi phoolta. Seene ki daayin taraf awaaz aa rahi hai. Augmentin 625 din mein do baar, paanch din. Khansi ka syrup do chamach din mein teen baar. Cigarette band karni hai. Chest X-ray karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"low grade fever\", \"duration\": \"1 week\"},\n    {\"symptom\": \"no wheezing\", \"duration\": \"1 week\"},\n    {\"symptom\": \"crackles on right side of chest\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no wheezing\"\n  ],\n  \"findings\": [\n    \"crackles on right side of chest\"\n  ],\n  \"allergies\": [\n    \"tobacco\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take for 5 days\"},\n    {\n      \"name\": \"cough syrup\",\n      \"strength\": \"2 teaspoons\",\n      \"dose\": \"three times daily\",\n      \"frequency\": \"3 times daily\",\"duration\": \"as needed\",\"instructions\": \"take 2 teaspoons three times daily\"}\n  ],\n  \"drugs_to_avoid\": [\n    \"tobacco\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\"advice\": [\n    \"stop smoking\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "low grade fever",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no wheezing",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "crackles on right side of chest",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no wheezing"
+    ],
+    "findings": [
+      "crackles on right side of chest"
+    ],
+    "allergies": [
+      "tobacco"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take for 5 days"
+      },
+      {
+        "name": "cough syrup",
+        "strength": "2 teaspoons",
+        "dose": "three times daily",
+        "frequency": "3 times daily",
+        "duration": "as needed",
+        "instructions": "take 2 teaspoons three times daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "tobacco"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 483,
+    "prompt_n": 4,
+    "prompt_ms": 38.494,
+    "prompt_per_token_ms": 9.6235,
+    "prompt_per_second": 103.91229802047073,
+    "predicted_n": 385,
+    "predicted_ms": 4487.179,
+    "predicted_per_token_ms": 11.685361979166666,
+    "predicted_per_second": 85.57715214837651
+  }
+}

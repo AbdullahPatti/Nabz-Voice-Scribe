@@ -1,0 +1,42 @@
+{
+  "transcript": "اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Lasix\",\n    \"take Panadol\",\n    \"take Fucidin\",\n    \"take Insulin\",\n    \"take Rosuvastatin\",\n    \"take Rivotril\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Lasix",
+      "take Panadol",
+      "take Fucidin",
+      "take Insulin",
+      "take Rosuvastatin",
+      "take Rivotril"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 182,
+    "prompt_ms": 86.593,
+    "prompt_per_token_ms": 0.4757857142857143,
+    "prompt_per_second": 2101.7865185407595,
+    "predicted_n": 174,
+    "predicted_ms": 2144.819,
+    "predicted_per_token_ms": 12.39779768786127,
+    "predicted_per_second": 80.65948688444107
+  }
+}

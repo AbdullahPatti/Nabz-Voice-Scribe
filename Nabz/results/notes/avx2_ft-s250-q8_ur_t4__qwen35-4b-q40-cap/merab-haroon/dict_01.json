@@ -1,0 +1,83 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"5 days\"},\n    {\"symptom\": \"headache\", \"duration\": \"2 days\"},\n    {\"symptom\": \"weakness\", \"duration\": \"2 days\"},\n    {\"symptom\": \"night sweats\", \"duration\": \"5 days\"},\n    {\"symptom\": \"sore throat\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [\n    \"fever\",\n    \"headache\",\n    \"weakness\",\n    \"night sweats\",\n    \"sore throat\"\n  ],\n  \"allergies\": [\n    \"typhoid\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Cefixime\",\n      \"strength\": \"500\",\n      \"dose\": \"1 tablet daily\",\n      \"frequency\": \"7 days\",\"duration\": \"7 days\",\"instructions\": \"Take for 7 days. If fever persists, take Panadol 3 times daily for 3 days. Return if symptoms recur.\"\n    },\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"500\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"3 times daily\",\n      \"duration\": \"3 days\",\n      \"instructions\": \"Take only when fever is present.\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Typhoid\"\n  ],\"investigations_ordered\": [],\n  \"advice\": [\n    \"Return if symptoms recur.\"\n  ],\"follow_up\": \"Return if symptoms recur.\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "night sweats",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "sore throat",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [
+      "fever",
+      "headache",
+      "weakness",
+      "night sweats",
+      "sore throat"
+    ],
+    "allergies": [
+      "typhoid"
+    ],
+    "medications": [
+      {
+        "name": "Cefixime",
+        "strength": "500",
+        "dose": "1 tablet daily",
+        "frequency": "7 days",
+        "duration": "7 days",
+        "instructions": "Take for 7 days. If fever persists, take Panadol 3 times daily for 3 days. Return if symptoms recur."
+      },
+      {
+        "name": "Panadol",
+        "strength": "500",
+        "dose": "2 tablets",
+        "frequency": "3 times daily",
+        "duration": "3 days",
+        "instructions": "Take only when fever is present."
+      }
+    ],
+    "drugs_to_avoid": [
+      "Typhoid"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Return if symptoms recur."
+    ],
+    "follow_up": "Return if symptoms recur."
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 134,
+    "prompt_ms": 88.619,
+    "prompt_per_token_ms": 0.6613358208955223,
+    "prompt_per_second": 1512.0910865615726,
+    "predicted_n": 428,
+    "predicted_ms": 4887.352,
+    "predicted_per_token_ms": 11.445789227166276,
+    "predicted_per_second": 87.36837453082978
+  }
+}

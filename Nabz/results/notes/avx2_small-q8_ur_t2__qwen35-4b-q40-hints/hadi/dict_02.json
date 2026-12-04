@@ -1,0 +1,75 @@
+{
+  "transcript": "خاتون چونٹس سال تھی دن سے بخار جس میں دیرد اور رانکوں کے پیچھے درد پلیٹلٹس پچانوے حزار ہیں کہی سے خون نہیں آرہا صرف پر اڑال دوگوڑی دن میں تین بار پروفن بلکل نہیں لینی دیسپنین بھی نہیں پانی زادہ پیئے کل خون کا تیز تبارہ کروانا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"1 day\"},\n    {\"symptom\": \"joint pain\", \"duration\": \"1 day\"},\n    {\"symptom\": \"back pain\", \"duration\": \"1 day\"},\n    {\"symptom\": \"platelet count\", \"duration\": \"1 day\"},\n    {\"symptom\": \"thrombocytopenia\", \"duration\": \"1 day\"},\n    {\"symptom\": \"bleeding\", \"duration\": \"1 day\"}\n  ],\n  \"negatives\": [\n    \"no bleeding from gums\",\n    \"no bleeding from nose\",\n    \"no bleeding from mouth\",\n    \"no bleeding from eyes\",\n    \"no bleeding from ears\",\n    \"no bleeding from nose\",\n    \"no bleeding from vagina\",\n    \"no bleeding from anus\",\n    \"no bleeding from rectum\",\n    \"no bleeding from skin\"\n  ],\n  \"findings\": [\n    \"thrombocytopenia\",\n    \"bleeding\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"aspirin\"\n  ],\n  \"investigations_ordered\": [\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"take paracetamol 3 times a day\"\n  ],\"follow_up\": \"blood test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "joint pain",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "back pain",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "platelet count",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "thrombocytopenia",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "bleeding",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "no bleeding from gums",
+      "no bleeding from nose",
+      "no bleeding from mouth",
+      "no bleeding from eyes",
+      "no bleeding from ears",
+      "no bleeding from nose",
+      "no bleeding from vagina",
+      "no bleeding from anus",
+      "no bleeding from rectum",
+      "no bleeding from skin"
+    ],
+    "findings": [
+      "thrombocytopenia",
+      "bleeding"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "aspirin"
+    ],
+    "investigations_ordered": [
+      "blood test"
+    ],
+    "advice": [
+      "take paracetamol 3 times a day"
+    ],
+    "follow_up": "blood test"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 255,
+    "prompt_ms": 102.319,
+    "prompt_per_token_ms": 0.4012509803921569,
+    "prompt_per_second": 2492.205748687927,
+    "predicted_n": 349,
+    "predicted_ms": 4037.866,
+    "predicted_per_token_ms": 11.603063218390805,
+    "predicted_per_second": 86.18413785895817
+  }
+}

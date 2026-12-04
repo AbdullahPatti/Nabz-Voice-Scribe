@@ -1,0 +1,53 @@
+{
+  "transcript": "خاتون چونتے سال تین دن سے بہار جس میں دیار درانکھوں کے پیچے درد پلےٹلٹس پچانوے عزار ہے کہ ہی سے خون نہیں آرہ صرف پر ادال دو بھڑی دن میں تین بار پروفین بلکل نہیں لینی دیسپنین بھی نہیں پانی زیادہ پیئے کل خون کا تیز دبارہ پر آہ کروانا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"abdominal pain\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no dysuria\",\n    \"no hematuria\",\n    \"no flank pain\",\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"urine output decreased\",\n    \"urine color dark\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"Ibuprofen\",\n    \"Disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"urine analysis\"\n  ],\n  \"advice\": [\n    \"drink more water\"\n  ],\"follow_up\": \"consultation in 2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no dysuria",
+      "no hematuria",
+      "no flank pain",
+      "no nausea",
+      "no vomiting"
+    ],
+    "findings": [
+      "urine output decreased",
+      "urine color dark"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "Ibuprofen",
+      "Disprin"
+    ],
+    "investigations_ordered": [
+      "urine analysis"
+    ],
+    "advice": [
+      "drink more water"
+    ],
+    "follow_up": "consultation in 2 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 245,
+    "prompt_ms": 102.236,
+    "prompt_per_token_ms": 0.41728979591836735,
+    "prompt_per_second": 2396.416135216558,
+    "predicted_n": 235,
+    "predicted_ms": 2847.679,
+    "predicted_per_token_ms": 12.169568376068376,
+    "predicted_per_second": 82.17218303046094
+  }
+}

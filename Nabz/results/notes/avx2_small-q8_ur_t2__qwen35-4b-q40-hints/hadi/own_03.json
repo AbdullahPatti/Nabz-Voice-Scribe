@@ -1,0 +1,57 @@
+{
+  "transcript": "اورت 45 سال شام کا طائم ہیٹیک اک ہفتے سے بیپی 140 over 90 آئیسرٹ میں کوئی مسئلہ نہیں اور نو اولٹی پیناڈال جب ضرورت پڑے اور نمک کام کھائیں بیپی ایک ہفتے بعد پھر چیک کروائے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"no chest pain\",\n    \"no palpitations\",\n    \"no dizziness\",\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Trilipix\",\n      \"strength\": \"45\",\n      \"dose\": \"once daily\",\n      \"frequency\": \"daily\",\"duration\": \"1 week\",\"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"check BP again in 1 week\"\n  ],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"take Panadol only if needed\"\n  ],\"follow_up\": \"check BP in 1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no palpitations",
+      "no dizziness",
+      "no nausea",
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Trilipix",
+        "strength": "45",
+        "dose": "once daily",
+        "frequency": "daily",
+        "duration": "1 week",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "check BP again in 1 week"
+    ],
+    "advice": [
+      "reduce salt intake",
+      "take Panadol only if needed"
+    ],
+    "follow_up": "check BP in 1 week"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 152,
+    "prompt_ms": 83.773,
+    "prompt_per_token_ms": 0.5511381578947369,
+    "prompt_per_second": 1814.4270827116138,
+    "predicted_n": 283,
+    "predicted_ms": 3307.598,
+    "predicted_per_token_ms": 11.729070921985816,
+    "predicted_per_second": 85.25824480484026
+  }
+}

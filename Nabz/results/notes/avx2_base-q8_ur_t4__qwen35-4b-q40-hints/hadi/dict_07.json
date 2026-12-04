@@ -1,0 +1,73 @@
+{
+  "transcript": "مرت پنتالی سالے ایک ہفتے سے خانسی پیلہ بلگہ مرحل کا بہار سانس نہیں پھولتا سینے کے دائیتر پو آدہ رہی ہے اب مینڈن چھے سو پڑچش دین میں دو بار پانچ دین خانسی کا صرف دو چمجھ دین میں تین بار سیڑٹ بند کر نہیں ہے چیسٹ ایک سیڑٹ کرو آلیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"chest pain on right side\",\n    \"chest tightness\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"2 times/day\",\"duration\": \"1 week\",\"instructions\": \"take after meals\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"Sertraline\",\n      \"Deltasone\",\n      \"Epanutin\",\n      \"Zentel\",\n      \"Hydryllin\"\n    ],\n    \"investigations_ordered\": [\n      \"chest X-ray\"\n    ],\n    \"advice\": [\n      \"avoid Sertraline\",\n      \"avoid Deltasone\",\n      \"avoid Epanutin\",\n      \"avoid Zentel\",\n      \"avoid Hydryllin\",\n      \"get chest X-ray\"\n    ],\"follow_up\": \"1 week\"\n  }",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "chest pain on right side",
+      "chest tightness"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "2 times/day",
+        "duration": "1 week",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Sertraline",
+      "Deltasone",
+      "Epanutin",
+      "Zentel",
+      "Hydryllin"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "avoid Sertraline",
+      "avoid Deltasone",
+      "avoid Epanutin",
+      "avoid Zentel",
+      "avoid Hydryllin",
+      "get chest X-ray"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 216,
+    "prompt_ms": 94.608,
+    "prompt_per_token_ms": 0.438,
+    "prompt_per_second": 2283.10502283105,
+    "predicted_n": 353,
+    "predicted_ms": 4111.339,
+    "predicted_per_token_ms": 11.679940340909091,
+    "predicted_per_second": 85.61687566994597
+  }
+}

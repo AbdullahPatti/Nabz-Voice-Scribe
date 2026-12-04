@@ -1,0 +1,60 @@
+{
+  "transcript": "مر چارے سال کل رات لی دست لگے ہیں اٹھنوں دفع ہو چکے ہیں دست میں ہون نہیں ہے جس میں پانی کی قمی ہے ہر دست کے بعد ویرس کے اگلاس رجل چار سدین میں 3 بار 5 دن دور طلیوی چیزیں بان دگر بشاب کام ہو جی تو فورا نواپیز ہیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"itching\", \"duration\": \"4 years\"},\n    {\"symptom\": \"rash\", \"duration\": \"4 years\"},\n    {\"symptom\": \"itching\", \"duration\": \"4 years\"},\n    {\"symptom\": \"rash\", \"duration\": \"4 years\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"itching present\",\n    \"rash present\",\n    \"itching present\",\n    \"rash present\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take 3 times daily for 5 days\",\n    \"apply cream after each itch\",\n    \"wash with water\",\n    \"avoid scratching\"\n  ],\"follow_up\": \"5 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "4 years"
+      },
+      {
+        "symptom": "rash",
+        "duration": "4 years"
+      },
+      {
+        "symptom": "itching",
+        "duration": "4 years"
+      },
+      {
+        "symptom": "rash",
+        "duration": "4 years"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "itching present",
+      "rash present",
+      "itching present",
+      "rash present"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take 3 times daily for 5 days",
+      "apply cream after each itch",
+      "wash with water",
+      "avoid scratching"
+    ],
+    "follow_up": "5 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 102,
+    "prompt_ms": 68.73,
+    "prompt_per_token_ms": 0.6738235294117647,
+    "prompt_per_second": 1484.0680925360102,
+    "predicted_n": 253,
+    "predicted_ms": 2855.502,
+    "predicted_per_token_ms": 11.331357142857142,
+    "predicted_per_second": 88.2506823668833
+  }
+}

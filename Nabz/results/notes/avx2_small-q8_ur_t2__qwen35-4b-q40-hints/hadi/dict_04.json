@@ -1,0 +1,53 @@
+{
+  "transcript": "خاتون پچھپن سار آج وی پی 160 اور سو آیا سار بھری رہتا ہے چکر نہیں آتے سینے میں درد نہیں ہے نور ویس پانچ رات کو ایک گولی شروع کر دی ہے نمہ کام کرنا ہے دو افتبات بی پی دوارہ چکر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"hypertension\", \"duration\": \"16 years\"}\n  ],\n  \"negatives\": [\n    \"dizziness\",\n    \"chest pain\"\n  ],\n  \"findings\": [\n    \"BP 160/90\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Nuroves\",\n      \"strength\": \"5\",\n      \"dose\": \"1 tablet at night\",\n      \"frequency\": \"once\",\"duration\": \"2 months\",\"instructions\": \"monitor BP\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"monitor blood pressure\"\n  ],\"follow_up\": \"2 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "16 years"
+      }
+    ],
+    "negatives": [
+      "dizziness",
+      "chest pain"
+    ],
+    "findings": [
+      "BP 160/90"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Nuroves",
+        "strength": "5",
+        "dose": "1 tablet at night",
+        "frequency": "once",
+        "duration": "2 months",
+        "instructions": "monitor BP"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "monitor blood pressure"
+    ],
+    "follow_up": "2 months"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 122,
+    "prompt_ms": 72.919,
+    "prompt_per_token_ms": 0.5976967213114753,
+    "prompt_per_second": 1673.0893182846721,
+    "predicted_n": 233,
+    "predicted_ms": 2876.874,
+    "predicted_per_token_ms": 12.40031896551724,
+    "predicted_per_second": 80.64308690613493
+  }
+}

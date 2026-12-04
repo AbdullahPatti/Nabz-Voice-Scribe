@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 30 saal. Pait ke upar jalan hoti hai, khane ke baad zyada. Kehndi ae khatte dakaar aunde ne. Ulti nahi, wazan kam nahi hua. Risek 20 subah khali pait, do hafte. Raat ko Gaviscon ke do chamach. Chai aur mirch kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"burning above stomach\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no weight loss\"\n  ],\n  \"findings\": [\n    \"burning above stomach after eating\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Gaviscon\",\n      \"strength\": \"2\",\n      \"dose\": \"2 spoons\",\n      \"frequency\": \"night\",\"duration\": \"2 weeks\",\"instructions\": \"take with tea and less chili\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"reduce tea and chili\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning above stomach",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no weight loss"
+    ],
+    "findings": [
+      "burning above stomach after eating"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": "2",
+        "dose": "2 spoons",
+        "frequency": "night",
+        "duration": "2 weeks",
+        "instructions": "take with tea and less chili"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce tea and chili"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 188,
+    "prompt_ms": 96.377,
+    "prompt_per_token_ms": 0.5126436170212766,
+    "prompt_per_second": 1950.6728783838469,
+    "predicted_n": 237,
+    "predicted_ms": 2940.276,
+    "predicted_per_token_ms": 12.458796610169491,
+    "predicted_per_second": 80.2645738019152
+  }
+}

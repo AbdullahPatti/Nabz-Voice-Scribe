@@ -1,0 +1,104 @@
+{
+  "transcript": "خاتون 38 سال صرف فالوہ آپ کے لیے آئی ہے پرشلی دوائی سے کوئی راش نہیں ہوا کوئی سائٹ افیکٹ نہیں بخار نہیں خانسی نہیں پہنے سرن سے ڈرجی ہے اس لئے اکمنٹن نہیں دینی سرٹے قادری گولی رات کو 10 دن ایک وینے بعد دکھائے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": null},\n    {\"symptom\": \"cough\", \"duration\": null},\n    {\"symptom\": \"sore throat\", \"duration\": null},\n    {\"symptom\": \"headache\", \"duration\": null},\n    {\"symptom\": \"joint pain\", \"duration\": null},\n    {\"symptom\": \"rash\", \"duration\": null},\n    {\"symptom\": \"nausea\", \"duration\": null},\n    {\"symptom\": \"vomiting\", \"duration\": null},\n    {\"symptom\": \"diarrhea\", \"duration\": null},\n    {\"symptom\": \"fatigue\", \"duration\": null}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"sore throat\",\n    \"headache\",\n    \"joint pain\",\n    \"rash\",\n    \"nausea\",\n    \"vomiting\",\n    \"diarrhea\",\n    \"fatigue\"\n  ],\n  \"findings\": [\n    \"fever\",\n    \"cough\",\n    \"sore throat\",\n    \"headache\",\n    \"joint pain\",\n    \"rash\",\n    \"nausea\",\n    \"vomiting\",\n    \"diarrhea\",\n    \"fatigue\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"10 days\",\"instructions\": \"Take after dinner, show in 1 week\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Take Augmentin 625 mg 1 tablet twice daily after dinner, show in 1 week\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": null
+      },
+      {
+        "symptom": "sore throat",
+        "duration": null
+      },
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "joint pain",
+        "duration": null
+      },
+      {
+        "symptom": "rash",
+        "duration": null
+      },
+      {
+        "symptom": "nausea",
+        "duration": null
+      },
+      {
+        "symptom": "vomiting",
+        "duration": null
+      },
+      {
+        "symptom": "diarrhea",
+        "duration": null
+      },
+      {
+        "symptom": "fatigue",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "sore throat",
+      "headache",
+      "joint pain",
+      "rash",
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "fatigue"
+    ],
+    "findings": [
+      "fever",
+      "cough",
+      "sore throat",
+      "headache",
+      "joint pain",
+      "rash",
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "fatigue"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "10 days",
+        "instructions": "Take after dinner, show in 1 week"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Take Augmentin 625 mg 1 tablet twice daily after dinner, show in 1 week"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 102,
+    "prompt_ms": 72.327,
+    "prompt_per_token_ms": 0.7090882352941176,
+    "prompt_per_second": 1410.2617279853996,
+    "predicted_n": 490,
+    "predicted_ms": 5263.998,
+    "predicted_per_token_ms": 10.76482208588957,
+    "predicted_per_second": 92.89517207263377
+  }
+}

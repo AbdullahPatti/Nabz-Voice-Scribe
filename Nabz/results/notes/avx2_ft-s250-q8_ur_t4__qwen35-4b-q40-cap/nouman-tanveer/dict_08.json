@@ -1,0 +1,54 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\"symptom\": \"dysuria\", \"duration\": \"2 days\"},\n    {\"symptom\": \"frequency\", \"duration\": \"12 times\"},\n    {\"symptom\": \"atony\", \"duration\": \"present\"},\n    {\"symptom\": \"flank pain\", \"duration\": \"present\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"pregnancy\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"increase fluid intake\",\n    \"take evening\",\n    \"return in 3 days if no improvement\"\n  ],\n  \"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "dysuria",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "frequency",
+        "duration": "12 times"
+      },
+      {
+        "symptom": "atony",
+        "duration": "present"
+      },
+      {
+        "symptom": "flank pain",
+        "duration": "present"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "pregnancy"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "increase fluid intake",
+      "take evening",
+      "return in 3 days if no improvement"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 78.568,
+    "prompt_per_token_ms": 0.69529203539823,
+    "prompt_per_second": 1438.2445779452196,
+    "predicted_n": 219,
+    "predicted_ms": 2514.324,
+    "predicted_per_token_ms": 11.53359633027523,
+    "predicted_per_second": 86.70322520088898
+  }
+}
