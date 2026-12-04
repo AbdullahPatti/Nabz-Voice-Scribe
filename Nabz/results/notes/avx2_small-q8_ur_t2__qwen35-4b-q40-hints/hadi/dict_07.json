@@ -1,0 +1,46 @@
+{
+  "transcript": "مرد 45 سال 1 ہفتے سے خواہنسی پیلا بلگو مرحل کا بہار سان سے ہی پھولتا سینے کے دائی طرح پواد آرہی ہے اگر میں انڈن چیسو پچھس دن میں دو بار پانچ دن خواہنسی کا صرف دو چمجھ دن میں تین بار سیگرٹ بند کرنی ہے چیسٹ ٹیکسٹرے کروالیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"yellowish sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"smoking cessation attempted for 2 days\",\n    \"smoking cessation attempted for 3 days\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\n  \"advice\": [\n    \"stop smoking\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "yellowish sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "smoking cessation attempted for 2 days",
+      "smoking cessation attempted for 3 days"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 205,
+    "prompt_ms": 91.084,
+    "prompt_per_token_ms": 0.44431219512195125,
+    "prompt_per_second": 2250.669711475122,
+    "predicted_n": 190,
+    "predicted_ms": 2294.56,
+    "predicted_per_token_ms": 12.1405291005291,
+    "predicted_per_second": 82.36873300327731
+  }
+}

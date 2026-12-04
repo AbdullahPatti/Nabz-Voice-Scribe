@@ -1,0 +1,67 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"greenish sputum\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"dyspnea\"\n  ],\n  \"findings\": [\n    \"chest tenderness\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Teraflex\",\n      \"strength\": \"half dose\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take at night, 2 teaspoons 3 times daily\"\n    },\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"daily\",\"duration\": \"5 days\",\"instructions\": \"take at night, 2 teaspoons 3 times daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"cigarettes\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC test\"\n  ],\"advice\": [\n    \"stop smoking\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "greenish sputum",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "dyspnea"
+    ],
+    "findings": [
+      "chest tenderness"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Teraflex",
+        "strength": "half dose",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take at night, 2 teaspoons 3 times daily"
+      },
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "daily",
+        "duration": "5 days",
+        "instructions": "take at night, 2 teaspoons 3 times daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "cigarettes"
+    ],
+    "investigations_ordered": [
+      "CBC test"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 78.905,
+    "prompt_per_token_ms": 0.7108558558558559,
+    "prompt_per_second": 1406.754958494392,
+    "predicted_n": 330,
+    "predicted_ms": 3888.99,
+    "predicted_per_token_ms": 11.820638297872339,
+    "predicted_per_second": 84.59780045718811
+  }
+}

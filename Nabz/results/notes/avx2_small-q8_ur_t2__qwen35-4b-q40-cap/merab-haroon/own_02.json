@@ -1,0 +1,30 @@
+{
+  "transcript": "امام 35 سال میں ایسا دیکھتا ہوں اور ایسا سال میں دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور ایسا دیکھتا ہوں اور",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 115,
+    "prompt_ms": 74.426,
+    "prompt_per_token_ms": 0.6471826086956521,
+    "prompt_per_second": 1545.1589498293606,
+    "predicted_n": 103,
+    "predicted_ms": 1385.987,
+    "predicted_per_token_ms": 13.588107843137255,
+    "predicted_per_second": 73.59376386647206
+  }
+}

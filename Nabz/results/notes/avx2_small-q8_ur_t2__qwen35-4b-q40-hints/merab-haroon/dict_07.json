@@ -1,0 +1,75 @@
+{
+  "transcript": "مرت 45 ساتھ ایک ہفتے سے خانسی پیلا بلگم اور حلکہ بحار سانس نہیں بھولتا سینی کی دیان کی دائیں طرف حواز آ رہی ہے اگمینٹن 625 دن میں دو بات پانچ دیں خانسی کا سیرب دو چمش دن میں تین بار سیگرٹ بند کرنی ہے چیسٹ xy کروالیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"1 week\"},\n    {\"symptom\": \"difficulty breathing\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"crackles on right side of chest\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"2 times/day\",\"duration\": \"5 days\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Chest syrup\",\n      \"strength\": \"\",\n      \"dose\": \"three times daily\",\n      \"frequency\": \"3 times/day\",\"duration\": \"2 days\",\"instructions\": \"take as prescribed\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"smoking\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\n  \"advice\": [\n    \"stop smoking\"\n  ],\"follow_up\": \"chest X-ray results to be reviewed\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "difficulty breathing",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "crackles on right side of chest"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "2 times/day",
+        "duration": "5 days",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Chest syrup",
+        "strength": "",
+        "dose": "three times daily",
+        "frequency": "3 times/day",
+        "duration": "2 days",
+        "instructions": "take as prescribed"
+      }
+    ],
+    "drugs_to_avoid": [
+      "smoking"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": "chest X-ray results to be reviewed"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 169,
+    "prompt_ms": 88.692,
+    "prompt_per_token_ms": 0.5248047337278106,
+    "prompt_per_second": 1905.4706174175801,
+    "predicted_n": 360,
+    "predicted_ms": 4305.812,
+    "predicted_per_token_ms": 11.99390529247911,
+    "predicted_per_second": 83.37567919825575
+  }
+}

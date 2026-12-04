@@ -1,0 +1,55 @@
+{
+  "transcript": "مریز مرد اٹھائی شال پانچ دین سے تیس بخور ہے سر درد اور کمزوری بھی ہے کہندہ ایران پورٹ ٹھانٹ لاغ دیئے اولٹی نہیں ہے دست نہیں ہے ٹیفٹ کا ٹس پورٹی بایا ہے ایکزو میکس ٹھائی پھر حنڈ روزانہ ایک گولی سات دین پینڈول دو گولی دین میں تین بھر جب بخور ہو تین دین بعد دوبارہ آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"5 days\"},\n    {\"symptom\": \"weakness\", \"duration\": \"5 days\"},\n    {\"symptom\": \"fever\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Azomax\",\n      \"strength\": \"125\",\n      \"dose\": \"1 tablet daily\",\n      \"frequency\": \"daily\",\"duration\": \"5 days\",\"instructions\": \"take after fever subsides for 3 days, then repeat if fever returns\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\"follow_up\": \"return if fever recurs after 3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no diarrhea"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Azomax",
+        "strength": "125",
+        "dose": "1 tablet daily",
+        "frequency": "daily",
+        "duration": "5 days",
+        "instructions": "take after fever subsides for 3 days, then repeat if fever returns"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "return if fever recurs after 3 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 233,
+    "prompt_ms": 102.455,
+    "prompt_per_token_ms": 0.43972103004291846,
+    "prompt_per_second": 2274.169147430579,
+    "predicted_n": 251,
+    "predicted_ms": 2992.449,
+    "predicted_per_token_ms": 11.969796,
+    "predicted_per_second": 83.5436126062633
+  }
+}

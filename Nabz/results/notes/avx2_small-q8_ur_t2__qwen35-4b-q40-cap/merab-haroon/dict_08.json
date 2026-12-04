@@ -1,0 +1,42 @@
+{
+  "transcript": "ہاتون چھبکسار دو دن سے پیشاب میں جرن ہے اور بار بار آتا ہے بوحار نہیں کمر میں درد نہیں پرگرن نہیں ہے سپرو 500 دن میں دو بار تین دن پانی زادہ پی ہیں پیشاب کا تیس کروالیں تین دن میں فرق نہ پڑے تو دو بارا آئیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"frequency of urination\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"back pain\",\n    \"pain in groin\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Drink 500 ml of water 2 times a day\",\n    \"If no improvement in 3 days, return for repeat examination\"\n  ],\n  \"follow_up\": \"Return in 3 days if no improvement\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "frequency of urination",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "back pain",
+      "pain in groin"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Drink 500 ml of water 2 times a day",
+      "If no improvement in 3 days, return for repeat examination"
+    ],
+    "follow_up": "Return in 3 days if no improvement"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 66.351,
+    "prompt_per_token_ms": 0.6840309278350515,
+    "prompt_per_second": 1461.922201624693,
+    "predicted_n": 192,
+    "predicted_ms": 2243.653,
+    "predicted_per_token_ms": 11.746874345549736,
+    "predicted_per_second": 85.12902841927874
+  }
+}

@@ -9,6 +9,7 @@ yet is skipped.
     python rerun_notes.py phone         # phone-tier models: plain, -dry, -cap, -hints
     python rerun_notes.py e2e-dev       # phone note writer on every hf_* checkpoint's Hadi transcripts
     python rerun_notes.py e2e-test --sources hf_base_ur hf_synth-full-s250_ur   # test speakers, chosen checkpoint
+    python rerun_notes.py q40           # 4B Q4_0, same runs as IQ3_M (phone stage + phone pair)
     python rerun_notes.py --list        # print the commands without running
 
 Server:  llama.cpp/build/bin/llama-server -m models/<file> -ngl 99 -c 4096 --jinja --port 8080 [--dry-multiplier 0.8]
@@ -36,6 +37,7 @@ Q4B = "Qwen_Qwen3.5-4B-Q4_K_M.gguf"
 Q2B = "Qwen_Qwen3.5-2B-Q4_K_M.gguf"
 Q08B = "Qwen_Qwen3.5-0.8B-Q4_K_M.gguf"
 IQ3M = "Qwen_Qwen3.5-4B-IQ3_M.gguf"
+Q40 = "Qwen_Qwen3.5-4B-Q4_0.gguf"  # fastest 4B on the Pixel 8 Pro (5 Dec 2026)
 ALIF3 = "Alif-1.0-3B-Instruct-Q4_K_M.gguf"
 DRY = ["--dry-multiplier", "0.8"]
 
@@ -77,6 +79,9 @@ def jobs_for(stage, sources):
     if stage == "phone-pair":  # whisper.cpp transcripts of the converted checkpoint, all three speakers
         src = sources or sorted(p.name for p in (RESULTS / "asr").iterdir() if p.name.startswith("avx2_ft-"))
         return [(IQ3M, [], runs("qwen35-4b-iq3m-cap", src, CAP))]
+    if stage == "q40":  # 4B Q4_0 on the same runs as IQ3_M: phone-tier sources, then the whisper.cpp phone pair
+        return [(Q40, [], runs("qwen35-4b-q40-cap", [REF, BASE, SMALL, "avx2_ft-s250-q8_ur_t4"], CAP)
+                 + runs("qwen35-4b-q40-hints", [REF, BASE, SMALL], HINTS))]
     raise SystemExit(f"unknown stage {stage}")
 
 

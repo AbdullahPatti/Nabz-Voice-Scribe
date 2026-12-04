@@ -1,0 +1,73 @@
+{
+  "transcript": "مرت 45 ساہ ایک افتے سے کھانسی پیلا بلگم اور حلکہ بھار سامس میں خورتا سینی کی دیان کی دائیں تلاف حواظ آڈی ہے اگو مینتن چیسو پچیس دین میں دو بات پانچ دین کھانسی کا سیڈف دو چھامش دین میں تین بار سیگریٹ بنگرنیای چیکس چیسٹ ایک سیڈ کروالے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"45 days\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"45 days\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"45 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"chest X-ray ordered\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Cetirizine\",\n      \"strength\": \"10\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"2 times/day\",\"duration\": \"5 days\",\"instructions\": \"take at night\"\n    },\n    {\n      \"name\": \"Cetirizine\",\n      \"strength\": \"10\",\n      \"dose\": \"three times daily\",\n      \"frequency\": \"3 times/day\",\"duration\": \"5 days\",\"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"smoking\"\n  ],\n  \"investigations_ordered\": [\n    \"chest X-ray\"\n  ],\"advice\": [\n    \"avoid smoking\"\n  ],\"follow_up\": \"chest X-ray results pending\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "45 days"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "45 days"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "45 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "chest X-ray ordered"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Cetirizine",
+        "strength": "10",
+        "dose": "twice daily",
+        "frequency": "2 times/day",
+        "duration": "5 days",
+        "instructions": "take at night"
+      },
+      {
+        "name": "Cetirizine",
+        "strength": "10",
+        "dose": "three times daily",
+        "frequency": "3 times/day",
+        "duration": "5 days",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "smoking"
+    ],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "avoid smoking"
+    ],
+    "follow_up": "chest X-ray results pending"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 181,
+    "prompt_ms": 90.251,
+    "prompt_per_token_ms": 0.4986243093922652,
+    "prompt_per_second": 2005.517944399508,
+    "predicted_n": 354,
+    "predicted_ms": 4253.777,
+    "predicted_per_token_ms": 12.050359773371104,
+    "predicted_per_second": 82.98507420581755
+  }
+}

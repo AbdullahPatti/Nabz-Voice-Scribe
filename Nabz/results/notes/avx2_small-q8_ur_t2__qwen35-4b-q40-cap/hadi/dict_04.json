@@ -1,0 +1,56 @@
+{
+  "transcript": "خاتون پچھپن سار آج وی پی 160 اور سو آیا سار بھری رہتا ہے چکر نہیں آتے سینے میں درد نہیں ہے نور ویس پانچ رات کو ایک گولی شروع کر دی ہے نمہ کام کرنا ہے دو افتبات بی پی دوارہ چکر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"chest pain\", \"duration\": \"5 years\"}\n  ],\n  \"negatives\": [\n    \"dizziness\",\n    \"fainting\"\n  ],\n  \"findings\": [\n    \"BP 160/90\"\n  ],\n  \"allergies\": [\n    \"sulfa\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Nurofen\",\n      \"strength\": \"500\",\n      \"dose\": \"1 tablet at night\",\n      \"frequency\": \"once\",\"duration\": \"5 years\",\"instructions\": \"take for pain relief\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"sulfa\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"monitor BP\",\n    \"avoid sulfa drugs\"\n  ],\"follow_up\": \"as needed\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "chest pain",
+        "duration": "5 years"
+      }
+    ],
+    "negatives": [
+      "dizziness",
+      "fainting"
+    ],
+    "findings": [
+      "BP 160/90"
+    ],
+    "allergies": [
+      "sulfa"
+    ],
+    "medications": [
+      {
+        "name": "Nurofen",
+        "strength": "500",
+        "dose": "1 tablet at night",
+        "frequency": "once",
+        "duration": "5 years",
+        "instructions": "take for pain relief"
+      }
+    ],
+    "drugs_to_avoid": [
+      "sulfa"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "monitor BP",
+      "avoid sulfa drugs"
+    ],
+    "follow_up": "as needed"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 89,
+    "prompt_ms": 68.813,
+    "prompt_per_token_ms": 0.7731797752808989,
+    "prompt_per_second": 1293.3602662287649,
+    "predicted_n": 251,
+    "predicted_ms": 2998.311,
+    "predicted_per_token_ms": 11.993244,
+    "predicted_per_second": 83.38027642896284
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "transcript": "ہا تو ان تیس ساتھ پیٹ کے اوپر جلال ہوتی ہے کھانے کے بعد جادا کہ ان دیے کھٹڑی کار ہوں دے لے اولٹی نہیں وزن کم نہیں ہوا رائزک پیٹ سبھا حالی پیٹ دو ہفتے رات کو گیبس کو ان کے دو چمچ شایر میرچ کم کریں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 23\n  },\n  \"complaints\": [\n    {\"symptom\": \"abdominal pain\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"pain after eating\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no weight loss\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take 2 teaspoons of Gaviscon at night\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "pain after eating",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no weight loss"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take 2 teaspoons of Gaviscon at night"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 222,
+    "prompt_ms": 94.687,
+    "prompt_per_token_ms": 0.42651801801801803,
+    "prompt_per_second": 2344.566835996494,
+    "predicted_n": 175,
+    "predicted_ms": 2150.035,
+    "predicted_per_token_ms": 12.356522988505747,
+    "predicted_per_second": 80.92891511068424
+  }
+}

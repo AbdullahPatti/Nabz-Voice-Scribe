@@ -1,0 +1,101 @@
+{
+  "transcript": "بیرد بائیش سال رات کو سانسی تکی فر سینے سے سیٹی کی یہ واضاتی ہے کہ بھر آٹ ہندی ہے وہ خار نہیں ونٹولی نے نحیلہ رضرورت پر دو پف دنے چار دمسی زیادہ نہیں رات کو زیٹیک ایک گولی دولوں دونے سے بچھیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 year\"},\n    {\"symptom\": \"night sweats\", \"duration\": \"1 year\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 year\"},\n    {\"symptom\": \"shortness of breath\", \"duration\": \"1 year\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"1 year\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"1 year\"},\n    {\"symptom\": \"fatigue\", \"duration\": \"1 year\"},\n    {\"symptom\": \"night sweats\", \"duration\": \"1 year\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 year\"},\n    {\"symptom\": \"shortness of breath\", \"duration\": \"1 year\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no chest pain\"\n  ],\n  \"findings\": [\n    \"chest tightness\",\n    \"shortness of breath\",\n    \"wheezing\",\n    \"fatigue\",\n    \"night sweats\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take 2 puffs twice a day\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid spicy food\",\n    \"avoid smoking\",\n    \"avoid alcohol\",\n    \"avoid caffeine\",\n    \"avoid stress\",\n    \"avoid cold air\",\n    \"avoid dust\",\n    \"avoid pollution\",\n    \"avoid chemicals\",\n    \"avoid pesticides\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "night sweats",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "fatigue",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "night sweats",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 year"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": "1 year"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no chest pain"
+    ],
+    "findings": [
+      "chest tightness",
+      "shortness of breath",
+      "wheezing",
+      "fatigue",
+      "night sweats"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take 2 puffs twice a day"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid spicy food",
+      "avoid smoking",
+      "avoid alcohol",
+      "avoid caffeine",
+      "avoid stress",
+      "avoid cold air",
+      "avoid dust",
+      "avoid pollution",
+      "avoid chemicals",
+      "avoid pesticides"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 137,
+    "prompt_ms": 82.851,
+    "prompt_per_token_ms": 0.6047518248175182,
+    "prompt_per_second": 1653.5708681850551,
+    "predicted_n": 475,
+    "predicted_ms": 5380.836,
+    "predicted_per_token_ms": 11.351974683544304,
+    "predicted_per_second": 88.09040082247442
+  }
+}

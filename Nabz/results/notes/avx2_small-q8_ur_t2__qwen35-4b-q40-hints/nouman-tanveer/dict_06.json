@@ -1,0 +1,62 @@
+{
+  "transcript": "حطون تی سال پیٹ کے اوپر جلن ہوتی ہے کھانے کے بعد سیاتا کہن دیئے کھٹٹکار ہوں دے نے اوٹی نہیں وزن کم نہیں ہوا رائیسٹیک بھی صبا خالی پیٹ دو ہفتے رات کو گیویس ہون کے دو چمچے چائے اور میٹچ کم کڑیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"burning in epigastric region\", \"duration\": \"2 years\"},\n    {\"symptom\": \"heartburn\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"no weight loss\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"no weight loss\"\n  ],\n  \"allergies\": [\n    \"rice\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Rice\",\n      \"strength\": null,\n      \"dose\": \"2 teaspoons\",\n      \"frequency\": \"night\",\n      \"duration\": \"2 weeks\",\"instructions\": \"on empty stomach\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid rice\",\n    \"avoid empty stomach consumption of rice\"\n  ],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "burning in epigastric region",
+        "duration": "2 years"
+      },
+      {
+        "symptom": "heartburn",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "no weight loss",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no nausea",
+      "no vomiting"
+    ],
+    "findings": [
+      "no weight loss"
+    ],
+    "allergies": [
+      "rice"
+    ],
+    "medications": [
+      {
+        "name": "Rice",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "night",
+        "duration": "2 weeks",
+        "instructions": "on empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid rice",
+      "avoid empty stomach consumption of rice"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 233,
+    "prompt_ms": 101.799,
+    "prompt_per_token_ms": 0.43690557939914165,
+    "prompt_per_second": 2288.824055246122,
+    "predicted_n": 270,
+    "predicted_ms": 3200.531,
+    "predicted_per_token_ms": 11.897884758364311,
+    "predicted_per_second": 84.0485531932045
+  }
+}

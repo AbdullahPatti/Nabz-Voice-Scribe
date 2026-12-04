@@ -1,0 +1,55 @@
+{
+  "transcript": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"diabetes mellitus\",\n      \"duration\": \"chronic\"\n    }\n  ],\n  \"negatives\": [\n    \"no leg pain\"\n  ],\n  \"findings\": [\n    \"fasting blood sugar 180 mg/dL\",\n    \"postprandial blood sugar 260 mg/dL\"\n  ],\n  \"allergies\": [\n    \"unknown\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"1000\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"with meals\",\"duration\": \"3 months\",\"instructions\": \"blood sugar test required\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood sugar test\"\n  ],\"advice\": [\n    \"monitor blood sugar levels\"\n  ],\"follow_up\": \"3 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes mellitus",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "no leg pain"
+    ],
+    "findings": [
+      "fasting blood sugar 180 mg/dL",
+      "postprandial blood sugar 260 mg/dL"
+    ],
+    "allergies": [
+      "unknown"
+    ],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "twice daily",
+        "frequency": "with meals",
+        "duration": "3 months",
+        "instructions": "blood sugar test required"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar test"
+    ],
+    "advice": [
+      "monitor blood sugar levels"
+    ],
+    "follow_up": "3 months"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 168,
+    "prompt_ms": 92.46,
+    "prompt_per_token_ms": 0.5503571428571428,
+    "prompt_per_second": 1817.0019467878003,
+    "predicted_n": 272,
+    "predicted_ms": 3345.162,
+    "predicted_per_token_ms": 12.343771217712176,
+    "predicted_per_second": 81.01251897516472
+  }
+}

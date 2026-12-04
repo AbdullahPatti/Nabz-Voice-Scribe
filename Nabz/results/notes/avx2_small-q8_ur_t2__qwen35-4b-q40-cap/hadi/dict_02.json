@@ -1,0 +1,66 @@
+{
+  "transcript": "خاتون چونٹس سال تھی دن سے بخار جس میں دیرد اور رانکوں کے پیچھے درد پلیٹلٹس پچانوے حزار ہیں کہی سے خون نہیں آرہا صرف پر اڑال دوگوڑی دن میں تین بار پروفن بلکل نہیں لینی دیسپنین بھی نہیں پانی زادہ پیئے کل خون کا تیز تبارہ کروانا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"1 day\"},\n    {\"symptom\": \"joint pain\", \"duration\": \"1 day\"},\n    {\"symptom\": \"back pain\", \"duration\": \"1 day\"},\n    {\"symptom\": \"thrombocytopenia\", \"duration\": \"1 day\"}\n  ],\n  \"negatives\": [\n    \"aspirin\",\n    \"disprin\",\n    \"water\"\n  ],\n  \"findings\": [\n    \"low platelet count\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"profen\",\n      \"strength\": \"3\",\n      \"dose\": \"3 times daily\",\n      \"frequency\": \"3 times daily\",\"duration\": null,\"instructions\": \"not effective\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"blood test required\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "joint pain",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "back pain",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "thrombocytopenia",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "aspirin",
+      "disprin",
+      "water"
+    ],
+    "findings": [
+      "low platelet count"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "profen",
+        "strength": "3",
+        "dose": "3 times daily",
+        "frequency": "3 times daily",
+        "duration": null,
+        "instructions": "not effective"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood test"
+    ],
+    "advice": [
+      "blood test required"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 109,
+    "prompt_ms": 72.455,
+    "prompt_per_token_ms": 0.6647247706422018,
+    "prompt_per_second": 1504.3820302256574,
+    "predicted_n": 282,
+    "predicted_ms": 3326.046,
+    "predicted_per_token_ms": 11.836462633451957,
+    "predicted_per_second": 84.48470045212845
+  }
+}

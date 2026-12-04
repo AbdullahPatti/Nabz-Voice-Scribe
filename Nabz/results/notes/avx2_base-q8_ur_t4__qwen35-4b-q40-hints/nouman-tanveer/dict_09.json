@@ -1,0 +1,62 @@
+{
+  "transcript": "مارض بائیس آل رات کو ساتھ کی تقلیف اور سیننے سے سیٹی کی آس آتی ہے کہ براہد ہون دیگے بخار نہیں ویلنٹولی انہیلر ضرورت پر دو پف دین میں چارد فاصر زیادہ نہیں رات کو رٹک ایک گولی دول ہور دوے سے بچے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"all night\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"all night\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"100\",\n      \"dose\": \"as needed\",\n      \"frequency\": \"inhaler\",\"duration\": \"not specified\",\"instructions\": \"take as needed\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid smoking\",\n    \"avoid spicy food\",\n    \"avoid fried food\",\n    \"avoid cold drinks\",\n    \"avoid cold food\",\n    \"avoid cold water\",\n    \"avoid cold air\",\n    \"avoid cold wind\",\n    \"avoid cold rain\",\n    \"avoid cold snow\"\n  ],\n  \"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "all night"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "all night"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "100",
+        "dose": "as needed",
+        "frequency": "inhaler",
+        "duration": "not specified",
+        "instructions": "take as needed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid smoking",
+      "avoid spicy food",
+      "avoid fried food",
+      "avoid cold drinks",
+      "avoid cold food",
+      "avoid cold water",
+      "avoid cold air",
+      "avoid cold wind",
+      "avoid cold rain",
+      "avoid cold snow"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 168,
+    "prompt_ms": 86.192,
+    "prompt_per_token_ms": 0.513047619047619,
+    "prompt_per_second": 1949.1368108409133,
+    "predicted_n": 292,
+    "predicted_ms": 3508.843,
+    "predicted_per_token_ms": 12.05787972508591,
+    "predicted_per_second": 82.93332018559964
+  }
+}

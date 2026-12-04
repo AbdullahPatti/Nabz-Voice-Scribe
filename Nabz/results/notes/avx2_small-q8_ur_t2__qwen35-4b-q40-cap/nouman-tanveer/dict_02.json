@@ -1,0 +1,61 @@
+{
+  "transcript": "خطون 34 سال تین دن سے بخوا ہے جس ہم میں درد اور آنکھوں کے پیچھے درد پلیٹلاس پچانوے ہزار ہیں کہی سے خون نہیں آرہا صرف پناڈول دو گولی دن میں تین بار بروفن بلکل نہیں لینا دسپرین بھی نہیں پانی زیادہ پیئے کل خون کا ٹیس دوبارہ کرونا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"3 days\"},\n    {\"symptom\": \"pain behind eyes\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no fever\",\n    \"no bleeding\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Paracetamol\",\n      \"strength\": \"650\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"3 days\",\"instructions\": \"take with food\"}\n    ],\"drugs_to_avoid\": [\n      \"Ibuprofen\",\n      \"Diclofenac\"\n    ],\n  \"investigations_ordered\": [\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"drink plenty of water\",\n    \"avoid driving\",\n    \"avoid strenuous activity\"\n  ],\"follow_up\": \"return in 2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain behind eyes",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no fever",
+      "no bleeding"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "strength": "650",
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Ibuprofen",
+      "Diclofenac"
+    ],
+    "investigations_ordered": [
+      "blood test"
+    ],
+    "advice": [
+      "drink plenty of water",
+      "avoid driving",
+      "avoid strenuous activity"
+    ],
+    "follow_up": "return in 2 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 104,
+    "prompt_ms": 72.586,
+    "prompt_per_token_ms": 0.6979423076923077,
+    "prompt_per_second": 1432.783181329733,
+    "predicted_n": 279,
+    "predicted_ms": 3257.351,
+    "predicted_per_token_ms": 11.717089928057554,
+    "predicted_per_second": 85.34542332097462
+  }
+}

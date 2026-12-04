@@ -1,0 +1,61 @@
+{
+  "transcript": "Mard, 55 saal. Sugar Kaan. Kuranah Mareez. Nexum harnon. Sugar eksofasil aur khane ke baad, 200 saal. Penicillin glycofez paanch ml din mein paanch ml din mein do baar, lena hai. Agar glycofec 1000 din mein do baar, khane ke saad. 3 mahine wala subah nahi.\nGorkas karwana hai. Pairon mein sun khoonna nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\"symptom\": \"diabetes mellitus\", \"duration\": \"3 months\"}\n  ],\n  \"negatives\": [\n    \"no cough\",\n    \"no chest pain\",\n    \"no dyspnea\",\n    \"no leg swelling\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Nexum\",\n      \"strength\": \"200\",\n      \"dose\": \"once daily after meals\",\"frequency\": \"daily\",\"duration\": \"3 months\",\"instructions\": \"take in the morning\"\n    },\n    {\n      \"name\": \"Penicillin\",\n      \"strength\": \"500\",\n      \"dose\": \"5 ml twice daily\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"3 months\",\n      \"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Glycofez 1000\"\n  ],\n  \"investigations_ordered\": [\n    \"X-ray\"\n  ],\n  \"advice\": [],\"follow_up\": \"3 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes mellitus",
+        "duration": "3 months"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no chest pain",
+      "no dyspnea",
+      "no leg swelling"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Nexum",
+        "strength": "200",
+        "dose": "once daily after meals",
+        "frequency": "daily",
+        "duration": "3 months",
+        "instructions": "take in the morning"
+      },
+      {
+        "name": "Penicillin",
+        "strength": "500",
+        "dose": "5 ml twice daily",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Glycofez 1000"
+    ],
+    "investigations_ordered": [
+      "X-ray"
+    ],
+    "advice": [],
+    "follow_up": "3 months"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 135,
+    "prompt_ms": 83.56,
+    "prompt_per_token_ms": 0.6189629629629629,
+    "prompt_per_second": 1615.6055528961224,
+    "predicted_n": 311,
+    "predicted_ms": 3535.418,
+    "predicted_per_token_ms": 11.404574193548388,
+    "predicted_per_second": 87.68411542850096
+  }
+}

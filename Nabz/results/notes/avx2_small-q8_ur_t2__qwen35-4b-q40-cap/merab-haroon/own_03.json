@@ -1,0 +1,63 @@
+{
+  "transcript": "45 ساتھ سکتے ہیں۔ ہیڈک میں ایک ساتھ سکتے ہیں۔ بیپی 140 اور 90 ساتھ سکتے ہیں۔ کائسرٹ کو پرسی نہیں ہے۔ پیانڈول جب نیدیت، ایوی کی لسی سالت، بیپی ایک چیک اگر بعد ایک ساتھ سکتے ہیں۔",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"14 days\"},\n    {\"symptom\": \"BP 140/90\", \"duration\": \"14 days\"}\n  ],\n  \"negatives\": [\n    \"nausea\",\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [\n    \"BP 140/90\",\n    \"headache\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\"name\": \"Perindopril\", \"strength\": \"4 mg\", \"dose\": \"once daily\", \"frequency\": \"morning\", \"duration\": \"14 days\", \"instructions\": \"take with food\"}\n  ],\n  \"drugs_to_avoid\": [\n    \"aspirin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"check BP again after 14 days\",\n    \"take Perindopril 4 mg once daily in the morning with food\",\n    \"avoid aspirin\"\n  ],\"follow_up\": \"14 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "14 days"
+      },
+      {
+        "symptom": "BP 140/90",
+        "duration": "14 days"
+      }
+    ],
+    "negatives": [
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [
+      "BP 140/90",
+      "headache"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Perindopril",
+        "strength": "4 mg",
+        "dose": "once daily",
+        "frequency": "morning",
+        "duration": "14 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "aspirin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "check BP again after 14 days",
+      "take Perindopril 4 mg once daily in the morning with food",
+      "avoid aspirin"
+    ],
+    "follow_up": "14 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 92,
+    "prompt_ms": 69.978,
+    "prompt_per_token_ms": 0.7606304347826086,
+    "prompt_per_second": 1314.6989053702594,
+    "predicted_n": 308,
+    "predicted_ms": 3679.147,
+    "predicted_per_token_ms": 11.984192182410423,
+    "predicted_per_second": 83.44325464571
+  }
+}

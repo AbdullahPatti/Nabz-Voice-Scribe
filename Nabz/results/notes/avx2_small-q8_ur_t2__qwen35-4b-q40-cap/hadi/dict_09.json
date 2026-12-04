@@ -1,0 +1,60 @@
+{
+  "transcript": "امبرد 22 سال رادکو سانسی تقریف اور سینیس سیٹی کی اواز آتی ہے کبرات ہندی ہے وہ خار نہیں وینٹولین انہلہ رضورت پر دو پف دن میں چار دوہ سی جاتا نہیں رادکو زیٹک ایک گولی دول اور دویں سے بچھیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"shortness of breath\", \"duration\": \"2 days\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"wheezing heard in chest\",\n    \"respiratory rate 22\"\n  ],\n  \"allergies\": [\n    \"no aspirin allergy\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"not specified\",\n      \"dose\": \"2 puffs\",\n      \"frequency\": \"twice daily\",\"duration\": \"2 days\",\"instructions\": \"take as needed\"}\n    ],\"drugs_to_avoid\": [\n    ],\n  \"investigations_ordered\": [\n    ],\n  \"advice\": [\n    \"avoid cold air\",\n    \"avoid dust\"\n  ],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no vomiting"
+    ],
+    "findings": [
+      "wheezing heard in chest",
+      "respiratory rate 22"
+    ],
+    "allergies": [
+      "no aspirin allergy"
+    ],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "not specified",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take as needed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid cold air",
+      "avoid dust"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 93,
+    "prompt_ms": 68.859,
+    "prompt_per_token_ms": 0.7404193548387096,
+    "prompt_per_second": 1350.5859800461815,
+    "predicted_n": 284,
+    "predicted_ms": 3565.855,
+    "predicted_per_token_ms": 12.600194346289753,
+    "predicted_per_second": 79.3638552324758
+  }
+}

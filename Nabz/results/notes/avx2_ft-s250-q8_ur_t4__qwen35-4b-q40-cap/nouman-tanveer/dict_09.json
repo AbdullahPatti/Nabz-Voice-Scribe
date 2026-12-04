@@ -1,0 +1,64 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"shortness of breath\", \"duration\": \"nighttime\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"nighttime\"}\n  ],\n  \"negatives\": [\n    \"fever\"\n  ],\n  \"findings\": [\n    \"CBC done at night\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Valantolix\",\n      \"strength\": \"4 puff\",\n      \"dose\": \"4 times daily\",\n      \"frequency\": \"nighttime\",\n      \"duration\": \"as needed\",\"instructions\": \"take 2 puffs\"\n    },\n    {\n      \"name\": \"Dolorodium\",\n      \"strength\": \"1\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"as needed\",\"instructions\": \"take 1 tablet\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"acyclovir\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC\"\n  ],\n  \"advice\": [],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "nighttime"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "nighttime"
+      }
+    ],
+    "negatives": [
+      "fever"
+    ],
+    "findings": [
+      "CBC done at night"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Valantolix",
+        "strength": "4 puff",
+        "dose": "4 times daily",
+        "frequency": "nighttime",
+        "duration": "as needed",
+        "instructions": "take 2 puffs"
+      },
+      {
+        "name": "Dolorodium",
+        "strength": "1",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "as needed",
+        "instructions": "take 1 tablet"
+      }
+    ],
+    "drugs_to_avoid": [
+      "acyclovir"
+    ],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 102,
+    "prompt_ms": 70.71,
+    "prompt_per_token_ms": 0.693235294117647,
+    "prompt_per_second": 1442.5116673737805,
+    "predicted_n": 306,
+    "predicted_ms": 3491.608,
+    "predicted_per_token_ms": 11.447895081967214,
+    "predicted_per_second": 87.35230300766868
+  }
+}

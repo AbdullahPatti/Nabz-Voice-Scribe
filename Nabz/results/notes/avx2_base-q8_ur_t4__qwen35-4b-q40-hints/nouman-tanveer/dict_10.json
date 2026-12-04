@@ -1,0 +1,42 @@
+{
+  "transcript": "خاتور آٹھتی سال، صرف فولو اپ کے لئے آئی ہے پیشلی دفا سے کوئی جیش نہیں ہوا کوئی سیڈیفک نہیں بخور نہیں کنسی نہیں پینس لیلی سے ایلڈ جی ہے اس لیے اقتھا مٹین نہیں دینی زرٹیک آدیگولی رات کو دست دین ایک مہین نے بات دکھائیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 8\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"fever\",\n    \"cough\",\n    \"pain\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Augmentin 625 at night for one month\"\n  ],\n  \"follow_up\": \"show in one month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 8
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "fever",
+      "cough",
+      "pain"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Augmentin 625 at night for one month"
+    ],
+    "follow_up": "show in one month"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 185,
+    "prompt_ms": 96.865,
+    "prompt_per_token_ms": 0.5235945945945946,
+    "prompt_per_second": 1909.8745676973108,
+    "predicted_n": 174,
+    "predicted_ms": 2135.146,
+    "predicted_per_token_ms": 12.341884393063586,
+    "predicted_per_second": 81.02490415175355
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "transcript": "خاتون پچپنسار آج بیپیکس ساتر سو آیا سار بھاری رہتا ہے چکر نہیں آتے سینی میں ترد نہیں ہے نورویس کپانچ رات کو ایک گلی شروع کر دی ہے نمکام کرنا ہے دوفت بات بیپی دوارہ چکھا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 day\"}\n  ],\n  \"negatives\": [\n    \"no dizziness\",\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"headache present\",\n    \"no dizziness\",\n    \"no nausea\",\n    \"no vomiting\"\n  ],\n  \"allergies\": [\n    \"sulfa\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Vastarel\",\n      \"strength\": \"625\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"1 day\",\"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid sulfa-containing medications\"\n  ],\"follow_up\": \"as needed\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "no dizziness",
+      "no nausea",
+      "no vomiting"
+    ],
+    "findings": [
+      "headache present",
+      "no dizziness",
+      "no nausea",
+      "no vomiting"
+    ],
+    "allergies": [
+      "sulfa"
+    ],
+    "medications": [
+      {
+        "name": "Vastarel",
+        "strength": "625",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "1 day",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid sulfa-containing medications"
+    ],
+    "follow_up": "as needed"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 123,
+    "prompt_ms": 79.013,
+    "prompt_per_token_ms": 0.6423821138211383,
+    "prompt_per_second": 1556.705858529609,
+    "predicted_n": 263,
+    "predicted_ms": 3207.51,
+    "predicted_per_token_ms": 12.242404580152673,
+    "predicted_per_second": 81.68329950647075
+  }
+}

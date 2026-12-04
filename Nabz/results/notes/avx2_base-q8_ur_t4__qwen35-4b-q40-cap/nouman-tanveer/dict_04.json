@@ -1,0 +1,49 @@
+{
+  "transcript": "خاتون پچپل سال آج بیپی ایک سو ساتھ اور سو آیا ہے سر بھاری رہتا ہے چکل نہیں آتے سینے میں درد نہیں ہے نو رکھ فائف رات کو ایک گلی شروع کر دی ہے نمکم کرنا ہے دو ہفتے بات بیپی دبارا چکر میں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"chronic\"}\n  ],\n  \"negatives\": [\n    \"no nausea\",\n    \"no vomiting\",\n    \"no chest pain\"\n  ],\n  \"findings\": [\n    \"headache present\",\n    \"nausea absent\",\n    \"vomiting absent\",\n    \"chest pain absent\"\n  ],\n  \"allergies\": [\n    \"gluten allergy\"\n  ],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take BP medication twice daily\",\n    \"monitor blood pressure\"\n  ],\"follow_up\": \"in 2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "no nausea",
+      "no vomiting",
+      "no chest pain"
+    ],
+    "findings": [
+      "headache present",
+      "nausea absent",
+      "vomiting absent",
+      "chest pain absent"
+    ],
+    "allergies": [
+      "gluten allergy"
+    ],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take BP medication twice daily",
+      "monitor blood pressure"
+    ],
+    "follow_up": "in 2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 87,
+    "prompt_ms": 68.318,
+    "prompt_per_token_ms": 0.7852643678160919,
+    "prompt_per_second": 1273.4564829181181,
+    "predicted_n": 208,
+    "predicted_ms": 2406.41,
+    "predicted_per_token_ms": 11.625169082125604,
+    "predicted_per_second": 86.0202542376403
+  }
+}

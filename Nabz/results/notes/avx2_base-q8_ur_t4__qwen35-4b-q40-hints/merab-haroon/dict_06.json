@@ -1,0 +1,64 @@
+{
+  "transcript": "ہاتھون تیسہ پیٹھوں پڑھ جلے نوطیاں کھانے کے بات زیادہ کندی ہے کھٹے دی کاروں دے نے ڈکی نہیں وزن کم نہیں ہوا حرائیزک بی سبہ حالی پیٹھ دوبتے رات کو گیبز کون کے دوچھ مجھ شائر میں شکم کریں گے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"itching\", \"duration\": \"more than 3 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no weight loss\"\n  ],\n  \"findings\": [\n    \"itchy hands and feet\",\n    \"itchy back\",\n    \"itchy abdomen\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"Augmentin\",\n    \"Daktarin\",\n    \"Decadron\",\n    \"Diamicron\",\n    \"Lantus\",\n    \"Zinacef\",\n    \"Zincat\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid spicy food\",\n    \"avoid alcohol\",\n    \"avoid smoking\",\n    \"avoid tea\",\n    \"avoid coffee\",\n    \"avoid cold drinks\",\n    \"avoid fried food\",\n    \"avoid oily food\",\n    \"avoid processed food\",\n    \"avoid junk food\"\n  ],\n  \"follow_up\": \"in 3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "more than 3 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no weight loss"
+    ],
+    "findings": [
+      "itchy hands and feet",
+      "itchy back",
+      "itchy abdomen"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [],
+    "drugs_to_avoid": [
+      "Augmentin",
+      "Daktarin",
+      "Decadron",
+      "Diamicron",
+      "Lantus",
+      "Zinacef",
+      "Zincat"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid spicy food",
+      "avoid alcohol",
+      "avoid smoking",
+      "avoid tea",
+      "avoid coffee",
+      "avoid cold drinks",
+      "avoid fried food",
+      "avoid oily food",
+      "avoid processed food",
+      "avoid junk food"
+    ],
+    "follow_up": "in 3 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 216,
+    "prompt_ms": 95.985,
+    "prompt_per_token_ms": 0.444375,
+    "prompt_per_second": 2250.351617440225,
+    "predicted_n": 311,
+    "predicted_ms": 3625.268,
+    "predicted_per_token_ms": 11.694412903225807,
+    "predicted_per_second": 85.51091946857446
+  }
+}

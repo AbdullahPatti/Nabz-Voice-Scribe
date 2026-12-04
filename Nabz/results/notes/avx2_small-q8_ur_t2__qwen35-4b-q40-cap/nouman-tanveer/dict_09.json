@@ -1,0 +1,52 @@
+{
+  "transcript": "مرد بائیسہ رات کو سانچ کی تقریف اور سینے سے سیٹی کی آتی ہے گبراد ہوندی یہ بخار نہیں ویلنٹولی انہلر ضرورت پر دو پف دین میں چار دفاسے زیادہ نہیں رات کو رٹک ایک گولی دول اور دوے سے بچے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 58\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 night\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 night\"}\n  ],\n  \"negatives\": [\n    \"no fever\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"100 mcg\",\n      \"dose\": \"2 puffs\",\n      \"frequency\": \"as needed\",\"duration\": \"4 days\",\"instructions\": \"do not exceed\"}\n    ],\"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take 1 tablet of Dolo and 2 tablets of Dowe at night\"\n  ],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 58
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 night"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 night"
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "100 mcg",
+        "dose": "2 puffs",
+        "frequency": "as needed",
+        "duration": "4 days",
+        "instructions": "do not exceed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take 1 tablet of Dolo and 2 tablets of Dowe at night"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 93,
+    "prompt_ms": 68.173,
+    "prompt_per_token_ms": 0.7330430107526882,
+    "prompt_per_second": 1364.1764334853974,
+    "predicted_n": 233,
+    "predicted_ms": 2889.949,
+    "predicted_per_token_ms": 12.456676724137932,
+    "predicted_per_second": 80.27823328370155
+  }
+}

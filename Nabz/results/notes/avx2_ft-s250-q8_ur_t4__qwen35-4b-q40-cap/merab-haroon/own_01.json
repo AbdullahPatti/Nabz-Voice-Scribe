@@ -1,0 +1,50 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months. Warsons years. No swelling. No fever. Panadolol 2 tablets twice a day. Larki exercises daily. Come back in one month.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"knee pain\",\n      \"duration\": \"2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"swelling\",\n    \"fever\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadolol\",\n      \"strength\": \"2 tablets\",\n      \"dose\": \"twice a day\",\"frequency\": \"daily\",\"duration\": \"2 months\",\"instructions\": \"continue\"}\n    ],\"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"exercise daily\",\n    \"return in one month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "swelling",
+      "fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolol",
+        "strength": "2 tablets",
+        "dose": "twice a day",
+        "frequency": "daily",
+        "duration": "2 months",
+        "instructions": "continue"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "exercise daily",
+      "return in one month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 60,
+    "prompt_ms": 63.556,
+    "prompt_per_token_ms": 1.0592666666666666,
+    "prompt_per_second": 944.0493423122915,
+    "predicted_n": 216,
+    "predicted_ms": 2615.014,
+    "predicted_per_token_ms": 12.162855813953488,
+    "predicted_per_second": 82.21753306100845
+  }
+}

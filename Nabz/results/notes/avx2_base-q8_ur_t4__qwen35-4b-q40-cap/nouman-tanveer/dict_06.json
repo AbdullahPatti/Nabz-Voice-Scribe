@@ -1,0 +1,66 @@
+{
+  "transcript": "اتون تیشال پیرڈ کے پر جلد ہوتی ہے کھانے کے بارسیا تھا کہاں دیئے کرٹے دگار ہون دے نے اولٹی نہیں وزن کم نہیں ہوا ریسیک بھی سبا خالی پیرڈ دو ہفتے رات کو گیوی سون کے دو چمچے چائے اور مجھ کم کریں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"itching\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"weight loss\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"rash on thighs\"\n  ],\n  \"allergies\": [\n    \"no known drug allergies\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Rasik\",\n      \"strength\": \"2 spoons\",\n      \"dose\": \"2 spoons at night\",\n      \"frequency\": \"twice daily\",\"duration\": \"2 weeks\",\"instructions\": \"take with tea\"}\n    ],\"drugs_to_avoid\": [],\"investigations_ordered\": [],\"advice\": [\"avoid spicy food\", \"avoid fried food\", \"avoid salty food\", \"avoid cold food\", \"avoid sweet food\", \"avoid sour food\", \"avoid bitter food\", \"avoid pungent food\", \"avoid dry food\", \"avoid moist food\"],\n  \"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "weight loss",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "rash on thighs"
+    ],
+    "allergies": [
+      "no known drug allergies"
+    ],
+    "medications": [
+      {
+        "name": "Rasik",
+        "strength": "2 spoons",
+        "dose": "2 spoons at night",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": "take with tea"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid spicy food",
+      "avoid fried food",
+      "avoid salty food",
+      "avoid cold food",
+      "avoid sweet food",
+      "avoid sour food",
+      "avoid bitter food",
+      "avoid pungent food",
+      "avoid dry food",
+      "avoid moist food"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 99,
+    "prompt_ms": 66.667,
+    "prompt_per_token_ms": 0.6734040404040404,
+    "prompt_per_second": 1484.9925750371247,
+    "predicted_n": 287,
+    "predicted_ms": 3492.774,
+    "predicted_per_token_ms": 12.212496503496503,
+    "predicted_per_second": 81.88333971794339
+  }
+}

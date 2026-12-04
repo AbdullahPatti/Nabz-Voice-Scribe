@@ -1,0 +1,97 @@
+{
+  "transcript": "Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"dyspnea\", \"duration\": \"acute\"},\n    {\"symptom\": \"cough\", \"duration\": \"acute\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"acute\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Fucinec\",\n      \"strength\": null,\n      \"dose\": \"as needed\",\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take during cough\"\n    },\n    {\n      \"name\": \"Caprax\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take when cold\"\n    },\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take as needed\"\n    },\n    {\n      \"name\": \"Hydroxychlorothiaxin\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take 4 times daily\"\n    },\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take morning and noon\"\n    },\n    {\n      \"name\": \"Doloxin\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take morning and noon\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid taking Hydroxychlorothiaxin more than 4 times daily\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "dyspnea",
+        "duration": "acute"
+      },
+      {
+        "symptom": "cough",
+        "duration": "acute"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "acute"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Fucinec",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": "take during cough"
+      },
+      {
+        "name": "Caprax",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take when cold"
+      },
+      {
+        "name": "Ventolin",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take as needed"
+      },
+      {
+        "name": "Hydroxychlorothiaxin",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take 4 times daily"
+      },
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take morning and noon"
+      },
+      {
+        "name": "Doloxin",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take morning and noon"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid taking Hydroxychlorothiaxin more than 4 times daily"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 109,
+    "prompt_ms": 70.946,
+    "prompt_per_token_ms": 0.6508807339449542,
+    "prompt_per_second": 1536.3797818058806,
+    "predicted_n": 534,
+    "predicted_ms": 5878.383,
+    "predicted_per_token_ms": 11.028861163227017,
+    "predicted_per_second": 90.67119308149877
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "transcript": "مرد چالیسال قل رہد سے دست لگی ہیں آتنو دفا ہو چکیں ہیں دست میں ہون نہیں ہیں جس میں تھوری تھوری پانی کی کمی ہے ہر دست کے بعد اوارس ایک گلس فلیجل چارسو دین میں تین بار پانچ دین دوڑ اور تلیوی چیزیں بند اگر پیشاب کامو جی تو فورن وفیسن\nایسا",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"dry mouth\", \"duration\": \"chronic\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"mild dehydration\"\n  ],\n  \"allergies\": [\n    \"no known drug allergies\"\n  ],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid salty foods\",\n    \"avoid spicy foods\",\n    \"avoid fried foods\",\n    \"drink water after each meal\",\n    \"take one glass of Flagyl after each meal\",\n    \"take Augmentin 625 three times a day\",\n    \"take Metformin 500 twice a day\",\n    \"take Teliwi (Telmisartan) as prescribed\"\n  ],\"follow_up\": \"if urine output decreases, seek immediate care\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "dry mouth",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "mild dehydration"
+    ],
+    "allergies": [
+      "no known drug allergies"
+    ],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid salty foods",
+      "avoid spicy foods",
+      "avoid fried foods",
+      "drink water after each meal",
+      "take one glass of Flagyl after each meal",
+      "take Augmentin 625 three times a day",
+      "take Metformin 500 twice a day",
+      "take Teliwi (Telmisartan) as prescribed"
+    ],
+    "follow_up": "if urine output decreases, seek immediate care"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 208,
+    "prompt_ms": 102.673,
+    "prompt_per_token_ms": 0.49362019230769233,
+    "prompt_per_second": 2025.849054766102,
+    "predicted_n": 260,
+    "predicted_ms": 2915.658,
+    "predicted_per_token_ms": 11.257366795366796,
+    "predicted_per_second": 88.8307202010661
+  }
+}

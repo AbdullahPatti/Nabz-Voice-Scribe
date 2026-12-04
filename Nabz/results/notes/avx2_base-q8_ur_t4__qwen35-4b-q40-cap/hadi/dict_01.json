@@ -1,0 +1,72 @@
+{
+  "transcript": "مریز مرت اٹھائیس سال پہ اچن سے تیز وہ ہار ہے سردتر کمزوری بھی ہے کندہ راتن بوٹھانلک دیئے بھولٹی نہیں ہے دستوی نہیں ٹیفٹ کٹیس پوسٹے بایا ہے از میکس پانس رزانے گولی سات دن اور دولی دن میں تین بار جب وہ ہارو تین دن بات دبار آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 15\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"3 days\"},\n    {\"symptom\": \"chills\", \"duration\": \"3 days\"},\n    {\"symptom\": \"weakness\", \"duration\": \"3 days\"},\n    {\"symptom\": \"headache\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"diarrhea\",\n    \"cough\",\n    \"sore throat\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"7 days\",\"duration\": \"7 days\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"rest\",\n    \"fluids\",\n    \"avoid spicy food\",\n    \"avoid cold drinks\",\n    \"avoid fried food\",\n    \"avoid sugary food\",\n    \"avoid salty food\",\n    \"avoid oily food\",\n    \"avoid processed food\",\n    \"avoid fast food\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 15
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "chills",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "diarrhea",
+      "cough",
+      "sore throat"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "7 days",
+        "duration": "7 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "rest",
+      "fluids",
+      "avoid spicy food",
+      "avoid cold drinks",
+      "avoid fried food",
+      "avoid sugary food",
+      "avoid salty food",
+      "avoid oily food",
+      "avoid processed food",
+      "avoid fast food"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 112,
+    "prompt_ms": 71.578,
+    "prompt_per_token_ms": 0.6390892857142857,
+    "prompt_per_second": 1564.7265919695994,
+    "predicted_n": 338,
+    "predicted_ms": 3857.574,
+    "predicted_per_token_ms": 11.44680712166172,
+    "predicted_per_second": 87.36060539603389
+  }
+}

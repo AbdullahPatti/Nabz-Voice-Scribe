@@ -1,0 +1,68 @@
+{
+  "transcript": "Mard, 22 saal. Raat ko saans ki takleef aur seene se seeti ki awaaz aati hai, ghabrahat hundi ae. Bukhar nahi. Ventolin inhaler, zaroorat par do puff, din mein chaar dafa se zyada nahi. Raat ko Zyrtec ek goli. Dhool aur dhuen se bachein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"shortness of breath\", \"duration\": \"nighttime\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"nighttime\"},\n    {\"symptom\": \"anxiety\", \"duration\": \"nighttime\"}\n  ],\n  \"negatives\": [\n    \"fever\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"200 mcg\",\n      \"dose\": \"2 puffs\",\n      \"frequency\": \"as needed\",\n      \"duration\": null,\n      \"instructions\": \"do not exceed 4 times daily\"\n    },\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": null,\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"nighttime\",\n      \"duration\": null,\n      \"instructions\": null\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"dust\",\n    \"smoke\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid dust\",\n    \"avoid smoke\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "nighttime"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "nighttime"
+      },
+      {
+        "symptom": "anxiety",
+        "duration": "nighttime"
+      }
+    ],
+    "negatives": [
+      "fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "200 mcg",
+        "dose": "2 puffs",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "do not exceed 4 times daily"
+      },
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "nighttime",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "dust",
+      "smoke"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid dust",
+      "avoid smoke"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 179,
+    "prompt_ms": 85.382,
+    "prompt_per_token_ms": 0.4769944134078213,
+    "prompt_per_second": 2096.4606123070434,
+    "predicted_n": 324,
+    "predicted_ms": 3681.196,
+    "predicted_per_token_ms": 11.396891640866873,
+    "predicted_per_second": 87.74322258309527
+  }
+}

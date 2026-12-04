@@ -1,0 +1,69 @@
+{
+  "transcript": "Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein.\nGah, Gah.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"since last night\"},\n    {\"symptom\": \"dehydration\", \"duration\": \"mild\"},\n    {\"symptom\": \"dizziness\", \"duration\": \"after hard diarrhea\"}\n  ],\n  \"negatives\": [\n    \"no blood in stool\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"mild dehydration\",\n    \"dizziness following hard diarrhea\"\n  ],\n  \"allergies\": [\n    \"dairy products\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Flagyl\",\n      \"strength\": \"400\",\n      \"dose\": \"three times daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take with milk\"}\n    ],\"drugs_to_avoid\": [\n    \"dairy products\"\n  ],\n  \"investigations_ordered\": [\n    \"urine test\"\n  ],\n  \"advice\": [\n    \"take Acyclovir\",\n    \"take ORAS\",\n    \"avoid dairy products\",\n    \"return immediately if urine output decreases\"\n  ],\"follow_up\": \"return if urine output decreases\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "dehydration",
+        "duration": "mild"
+      },
+      {
+        "symptom": "dizziness",
+        "duration": "after hard diarrhea"
+      }
+    ],
+    "negatives": [
+      "no blood in stool",
+      "no vomiting"
+    ],
+    "findings": [
+      "mild dehydration",
+      "dizziness following hard diarrhea"
+    ],
+    "allergies": [
+      "dairy products"
+    ],
+    "medications": [
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "three times daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take with milk"
+      }
+    ],
+    "drugs_to_avoid": [
+      "dairy products"
+    ],
+    "investigations_ordered": [
+      "urine test"
+    ],
+    "advice": [
+      "take Acyclovir",
+      "take ORAS",
+      "avoid dairy products",
+      "return immediately if urine output decreases"
+    ],
+    "follow_up": "return if urine output decreases"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 142,
+    "prompt_ms": 83.181,
+    "prompt_per_token_ms": 0.585781690140845,
+    "prompt_per_second": 1707.1206164869382,
+    "predicted_n": 322,
+    "predicted_ms": 3682.36,
+    "predicted_per_token_ms": 11.471526479750779,
+    "predicted_per_second": 87.17235685810186
+  }
+}

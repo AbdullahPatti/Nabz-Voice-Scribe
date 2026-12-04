@@ -1,0 +1,47 @@
+{
+  "transcript": "مر چارے سال کل راتلے دست لگے ہیں، 8 نون دفعہ ہو چکے ہیں دست میں ہون نہیں ہے جیسے میں تھوڑے پانی کی کمی ہے ہر دست کے بعد ہوا رہا ہے اس کا ایک گلاس فلیجل چارس دن میں تین بار پانچ دن دوس اور تلیوی چیزیں بند اگر بشاہب کم ہو جاتا تو فوراً واپس نائیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"4 days\"},\n    {\"symptom\": \"dehydration\", \"duration\": \"4 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink 1 glass of oral rehydration solution (ORS) 3 times daily\",\n    \"continue ORS for 5 days\",\n    \"avoid milk and other foods\",\n    \"return immediately if symptoms improve\"\n  ],\n  \"follow_up\": \"return if symptoms improve\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "4 days"
+      },
+      {
+        "symptom": "dehydration",
+        "duration": "4 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink 1 glass of oral rehydration solution (ORS) 3 times daily",
+      "continue ORS for 5 days",
+      "avoid milk and other foods",
+      "return immediately if symptoms improve"
+    ],
+    "follow_up": "return if symptoms improve"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 118,
+    "prompt_ms": 78.991,
+    "prompt_per_token_ms": 0.6694152542372881,
+    "prompt_per_second": 1493.841070501703,
+    "predicted_n": 213,
+    "predicted_ms": 2518.868,
+    "predicted_per_token_ms": 11.881452830188678,
+    "predicted_per_second": 84.16479148569914
+  }
+}

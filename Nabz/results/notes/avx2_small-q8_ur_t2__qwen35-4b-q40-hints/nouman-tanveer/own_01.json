@@ -1,0 +1,30 @@
+{
+  "transcript": "سیارہ سیارہ سیارہ نیپنے لیے لیکن ایک دلی لیکن ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 83,
+    "prompt_ms": 66.718,
+    "prompt_per_token_ms": 0.8038313253012048,
+    "prompt_per_second": 1244.0420875925538,
+    "predicted_n": 102,
+    "predicted_ms": 1411.438,
+    "predicted_per_token_ms": 13.974633663366337,
+    "predicted_per_second": 71.55822643290034
+  }
+}

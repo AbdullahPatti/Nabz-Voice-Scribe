@@ -1,0 +1,58 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"3 days\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"10-12 nights\"}\n  ],\n  \"negatives\": [\n    \"profen\",\n    \"disprin\",\n    \"excessive water intake\"\n  ],\n  \"findings\": [\n    \"platelets 95,000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Serc\",\n      \"strength\": \"paradol\",\n      \"dose\": \"3 times daily\",\"frequency\": \"twice daily\",\"duration\": \"not specified\",\"instructions\": \"take with food\"}\n    ],\"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood test for fever\"\n  ],\n  \"advice\": [\n    \"avoid excessive water intake\"\n  ],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "10-12 nights"
+      }
+    ],
+    "negatives": [
+      "profen",
+      "disprin",
+      "excessive water intake"
+    ],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Serc",
+        "strength": "paradol",
+        "dose": "3 times daily",
+        "frequency": "twice daily",
+        "duration": "not specified",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood test for fever"
+    ],
+    "advice": [
+      "avoid excessive water intake"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 114,
+    "prompt_ms": 78.886,
+    "prompt_per_token_ms": 0.6919824561403508,
+    "prompt_per_second": 1445.1233425449384,
+    "predicted_n": 260,
+    "predicted_ms": 3064.165,
+    "predicted_per_token_ms": 11.830752895752896,
+    "predicted_per_second": 84.52547431355687
+  }
+}

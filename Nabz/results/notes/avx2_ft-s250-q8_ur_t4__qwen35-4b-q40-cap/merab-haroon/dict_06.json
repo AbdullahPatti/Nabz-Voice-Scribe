@@ -1,0 +1,61 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"abdominal pain\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"fever\"\n  ],\n  \"findings\": [\n    \"weight loss\"\n  ],\n  \"allergies\": [\n    \"Percopad\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Gaviscon\",\n      \"strength\": \"2 spoons\",\n      \"dose\": \"twice daily at night\",\"frequency\": \"twice daily\",\"duration\": \"2 weeks\",\"instructions\": \"take after Percopad\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Ivermectin\"\n  ],\n  \"investigations_ordered\": [\n    \"HB 2\"\n  ],\n  \"advice\": [\n    \"reduce Ivermectin\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "abdominal pain",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "fever"
+    ],
+    "findings": [
+      "weight loss"
+    ],
+    "allergies": [
+      "Percopad"
+    ],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": "2 spoons",
+        "dose": "twice daily at night",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": "take after Percopad"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Ivermectin"
+    ],
+    "investigations_ordered": [
+      "HB 2"
+    ],
+    "advice": [
+      "reduce Ivermectin"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 105,
+    "prompt_ms": 71.104,
+    "prompt_per_token_ms": 0.6771809523809523,
+    "prompt_per_second": 1476.7101710171016,
+    "predicted_n": 279,
+    "predicted_ms": 3283.248,
+    "predicted_per_token_ms": 11.810244604316546,
+    "predicted_per_second": 84.67225138034044
+  }
+}

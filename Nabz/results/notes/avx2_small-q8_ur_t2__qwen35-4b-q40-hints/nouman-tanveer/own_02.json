@@ -1,0 +1,40 @@
+{
+  "transcript": "مانا 35 سوٹر اپنے دنانا اور اپنے دنانا لیکن مانا کاف نہیں ہے پرکنے پرکنے پرکنے پرکنے دنانا جب وہ مانا کاف ہے گرلے گرلس 3 سوٹر دنانا لیکن اپنے دنانا لیکن 3 دنانا لیکن",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no headache\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take medicine for 3 days\"\n  ],\n  \"follow_up\": \"in 3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no headache"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take medicine for 3 days"
+    ],
+    "follow_up": "in 3 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 214,
+    "prompt_ms": 97.158,
+    "prompt_per_token_ms": 0.4540093457943925,
+    "prompt_per_second": 2202.5978303382117,
+    "predicted_n": 155,
+    "predicted_ms": 1940.01,
+    "predicted_per_token_ms": 12.597467532467533,
+    "predicted_per_second": 79.38103411838084
+  }
+}

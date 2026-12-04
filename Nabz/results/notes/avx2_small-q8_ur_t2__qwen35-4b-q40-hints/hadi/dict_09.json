@@ -1,0 +1,56 @@
+{
+  "transcript": "امبرد 22 سال رادکو سانسی تقریف اور سینیس سیٹی کی اواز آتی ہے کبرات ہندی ہے وہ خار نہیں وینٹولین انہلہ رضورت پر دو پف دن میں چار دوہ سی جاتا نہیں رادکو زیٹک ایک گولی دول اور دویں سے بچھیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"2 days\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"wheezing heard in chest\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Mebeverine\",\n      \"strength\": \"135\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"twice daily\",\"duration\": \"2 days\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid cold air\",\n    \"avoid spicy food\"\n  ],\"follow_up\": \"2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "wheezing heard in chest"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Mebeverine",
+        "strength": "135",
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid cold air",
+      "avoid spicy food"
+    ],
+    "follow_up": "2 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 151,
+    "prompt_ms": 82.414,
+    "prompt_per_token_ms": 0.5457880794701987,
+    "prompt_per_second": 1832.212973523916,
+    "predicted_n": 252,
+    "predicted_ms": 3045.273,
+    "predicted_per_token_ms": 12.132561752988048,
+    "predicted_per_second": 82.4228238322147
+  }
+}

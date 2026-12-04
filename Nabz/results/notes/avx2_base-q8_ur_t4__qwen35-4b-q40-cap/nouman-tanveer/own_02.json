@@ -1,0 +1,46 @@
+{
+  "transcript": "اپنے اپنے اپنے پڑھے سوڑھا اور اپنے اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": null\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"sore throat\",\n    \"chest pain\",\n    \"shortness of breath\",\n    \"diarrhea\",\n    \"vomiting\",\n    \"nausea\",\n    \"headache\",\n    \"joint pain\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "sore throat",
+      "chest pain",
+      "shortness of breath",
+      "diarrhea",
+      "vomiting",
+      "nausea",
+      "headache",
+      "joint pain"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 72.669,
+    "prompt_per_token_ms": 0.6791495327102803,
+    "prompt_per_second": 1472.4297843647223,
+    "predicted_n": 193,
+    "predicted_ms": 2292.214,
+    "predicted_per_token_ms": 11.938614583333333,
+    "predicted_per_second": 83.76181281503386
+  }
+}

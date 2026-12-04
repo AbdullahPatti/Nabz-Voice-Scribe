@@ -1,0 +1,109 @@
+{
+  "transcript": "مرد پنطالی سال ایک افتے سے کنسی پیلا بلگم اور خلقہ بخار سا سنحی پھولتا سینن کی دائی طرف اواز آر ہی ہے اوثا مٹین چیسو پنجی دین میں دو بار پانچ دین کنسی کا سی رب دو چھمچ دین میں تین بار سیگر ادھا کرنی ہے چیسٹ ایک سرے کرو آیا کرو آلے\nاگر اگر اگر اگر اگر اگر اگر اگر اگر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"yellowish discharge from penis\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile swelling\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile itching\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile pain\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile redness\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile rash\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile ulcer\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile bleeding\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile discharge\", \"duration\": \"2 days\"},\n    {\"symptom\": \"penile swelling\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [\n    \"penile yellowish discharge\",\n    \"penile swelling\",\n    \"penile itching\",\n    \"penile pain\",\n    \"penile redness\",\n    \"penile rash\",\n    \"penile ulcer\",\n    \"penile bleeding\",\n    \"penile discharge\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"2 days\",\"instructions\": \"take with food\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"Deltasone\",\n      \"Simvastatin\",\n      \"Daktarin\",\n      \"Decadron\",\n      \"Diamicron\",\n      \"Epanutin\",\n      \"Panadol\",\n      \"Zentel\",\n      \"Softin\",\n      \"Concor\"\n    ],\"investigations_ordered\": [],\n  \"advice\": [\n    \"consult a doctor\",\n    \"follow prescribed treatment\",\n    \"avoid sexual contact until cleared by doctor\"\n  ],\"follow_up\": \"2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "yellowish discharge from penis",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile swelling",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile itching",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile pain",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile redness",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile rash",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile ulcer",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile bleeding",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile discharge",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "penile swelling",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [
+      "penile yellowish discharge",
+      "penile swelling",
+      "penile itching",
+      "penile pain",
+      "penile redness",
+      "penile rash",
+      "penile ulcer",
+      "penile bleeding",
+      "penile discharge"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Deltasone",
+      "Simvastatin",
+      "Daktarin",
+      "Decadron",
+      "Diamicron",
+      "Epanutin",
+      "Panadol",
+      "Zentel",
+      "Softin",
+      "Concor"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "consult a doctor",
+      "follow prescribed treatment",
+      "avoid sexual contact until cleared by doctor"
+    ],
+    "follow_up": "2 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 276,
+    "prompt_ms": 112.187,
+    "prompt_per_token_ms": 0.40647463768115943,
+    "prompt_per_second": 2460.178095501261,
+    "predicted_n": 539,
+    "predicted_ms": 6032.716,
+    "predicted_per_token_ms": 11.213226765799257,
+    "predicted_per_second": 89.18039569573638
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "transcript": "سیارہ سیارہ سیارہ نیپنے لیے لیکن ایک دلی لیکن ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": null}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take paracetamol\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take paracetamol"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 37,
+    "prompt_ms": 62.489,
+    "prompt_per_token_ms": 1.6888918918918918,
+    "prompt_per_second": 592.10421034102,
+    "predicted_n": 130,
+    "predicted_ms": 1691.282,
+    "predicted_per_token_ms": 13.110713178294573,
+    "predicted_per_second": 76.27350140307767
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "transcript": "خطون 34 سال تین دن سے بخوا ہے جس ہم میں درد اور آنکھوں کے پیچھے درد پلیٹلاس پچانوے ہزار ہیں کہی سے خون نہیں آرہا صرف پناڈول دو گولی دن میں تین بار بروفن بلکل نہیں لینا دسپرین بھی نہیں پانی زیادہ پیئے کل خون کا ٹیس دوبارہ کرونا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"3 days\"},\n    {\"symptom\": \"pain behind eyes\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no fever\",\n    \"no bleeding\"\n  ],\n  \"findings\": [\n    \"no bleeding\"\n  ],\n  \"allergies\": [\n    \"no aspirin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Paracetamol\",\n      \"strength\": \"625\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"3 times daily\",\"duration\": \"3 days\",\"instructions\": \"take with water\"}\n    ],\"drugs_to_avoid\": [\n      \"aspirin\",\n      \"ibuprofen\"\n    ],\n  \"investigations_ordered\": [\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"drink plenty of water\",\n    \"avoid driving\"\n  ],\"follow_up\": \"return in 3 days\"}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain behind eyes",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no fever",
+      "no bleeding"
+    ],
+    "findings": [
+      "no bleeding"
+    ],
+    "allergies": [
+      "no aspirin"
+    ],
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "strength": "625",
+        "dose": "2 tablets",
+        "frequency": "3 times daily",
+        "duration": "3 days",
+        "instructions": "take with water"
+      }
+    ],
+    "drugs_to_avoid": [
+      "aspirin",
+      "ibuprofen"
+    ],
+    "investigations_ordered": [
+      "blood test"
+    ],
+    "advice": [
+      "drink plenty of water",
+      "avoid driving"
+    ],
+    "follow_up": "return in 3 days"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 250,
+    "prompt_ms": 103.396,
+    "prompt_per_token_ms": 0.413584,
+    "prompt_per_second": 2417.8885063251964,
+    "predicted_n": 283,
+    "predicted_ms": 3429.327,
+    "predicted_per_token_ms": 12.160734042553193,
+    "predicted_per_second": 82.23187814985272
+  }
+}

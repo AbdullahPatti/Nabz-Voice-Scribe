@@ -1,0 +1,48 @@
+{
+  "transcript": "مدر چاری سال کال رات سے دست لگے ہیں اٹھنو دفعہ ہو چکے ہیں دست میں خون نہیں ہیں جس میں تھوڑی پانی کی کمی ہیں ہر دست کے بعد اور اس کا ایک گلاست فلیجل چار سو دن میں تین بار پانچ دین دود ہور تلی ہوئی چیزیں بند اگر پیشاب کم ہو جائے تو فرن واپس آن\nآگے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"4 days\"},\n    {\"symptom\": \"bloody diarrhea\", \"duration\": \"4 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"dehydration\",\n    \"decreased urine output\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"increase fluid intake\",\n    \"avoid foods that cause loose stools\"\n  ],\n  \"follow_up\": \"return if urine output decreases\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "4 days"
+      },
+      {
+        "symptom": "bloody diarrhea",
+        "duration": "4 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "dehydration",
+      "decreased urine output"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "increase fluid intake",
+      "avoid foods that cause loose stools"
+    ],
+    "follow_up": "return if urine output decreases"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 161,
+    "prompt_ms": 86.929,
+    "prompt_per_token_ms": 0.5399316770186335,
+    "prompt_per_second": 1852.0861852776404,
+    "predicted_n": 201,
+    "predicted_ms": 2408.865,
+    "predicted_per_token_ms": 12.044324999999999,
+    "predicted_per_second": 83.02665363148205
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "transcript": "مرد 45 سال ایک افتے سے کانسی پیلا بلگم اور حلکہ بخار سانس نہیں پھولتا سیننگ کی دانی طرف اواز آر ہی ہے اوثر میٹن چیسو پنجی دن میں دو بار پانچ دن کانسی کا سیرب دو چمچ دن میں تین بار سیگرٹ بھنٹ کرنی ہے چشٹ ایک سرے کروالے\nبھائی",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"5 days\"},\n    {\"symptom\": \"yellowish sputum\", \"duration\": \"5 days\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"5 days\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"5 days\"},\n    {\"symptom\": \"difficulty breathing\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"wheezing heard on auscultation\",\n    \"crackles heard on auscultation\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Cefixime\",\n      \"strength\": \"100\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"5 days\",\"instructions\": \"take with food\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"smoking\"\n    ],\"investigations_ordered\": [],\n    \"advice\": [\n      \"avoid smoking\"\n    ],\"follow_up\": \"not specified\"\n  }",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "yellowish sputum",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "difficulty breathing",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "wheezing heard on auscultation",
+      "crackles heard on auscultation"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Cefixime",
+        "strength": "100",
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "smoking"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid smoking"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 328,
+    "prompt_n": 112,
+    "prompt_ms": 73.016,
+    "prompt_per_token_ms": 0.6519285714285715,
+    "prompt_per_second": 1533.9103758080419,
+    "predicted_n": 330,
+    "predicted_ms": 3810.052,
+    "predicted_per_token_ms": 11.580705167173253,
+    "predicted_per_second": 86.35052749936222
+  }
+}

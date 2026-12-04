@@ -1,0 +1,58 @@
+{
+  "transcript": "مرد پنیا سال شوگر کا پر آنہ مریز نہار مو شوگر ایک سی اور کانے گئی بعد دو سو خط پہلے گلکو فیز پنسو دین میں دو بار لی رہا تھا اب لکو فیز ہزار دین میں دو بار کانے کے ساتھ تین میں ہی نی وال لیے شوگر ٹیشٹ کروائی ہے پیروں میں سن ہونا نہیں ہے\nاُس اُس اُس اُس اُس اُس",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\"symptom\": \"diabetes\", \"duration\": \"5 years\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"vomiting\",\n    \"leg pain\"\n  ],\n  \"findings\": [\n    \"diabetes test done\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Gliclazide\",\n      \"strength\": \"100\",\n      \"dose\": \"twice daily\",\"frequency\": \"twice daily\",\"duration\": \"5 years\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"penicillin\"\n  ],\n  \"investigations_ordered\": [\n    \"diabetes test\"\n  ],\n  \"advice\": [\n    \"take medication with food\"\n  ],\"follow_up\": \"diabetes test results\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes",
+        "duration": "5 years"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "vomiting",
+      "leg pain"
+    ],
+    "findings": [
+      "diabetes test done"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Gliclazide",
+        "strength": "100",
+        "dose": "twice daily",
+        "frequency": "twice daily",
+        "duration": "5 years",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "penicillin"
+    ],
+    "investigations_ordered": [
+      "diabetes test"
+    ],
+    "advice": [
+      "take medication with food"
+    ],
+    "follow_up": "diabetes test results"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 117,
+    "prompt_ms": 76.505,
+    "prompt_per_token_ms": 0.6538888888888889,
+    "prompt_per_second": 1529.3118096856417,
+    "predicted_n": 262,
+    "predicted_ms": 3085.606,
+    "predicted_per_token_ms": 11.82224521072797,
+    "predicted_per_second": 84.58630168595731
+  }
+}
