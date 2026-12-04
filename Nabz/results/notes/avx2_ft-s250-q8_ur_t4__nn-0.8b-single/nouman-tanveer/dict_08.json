@@ -1,0 +1,54 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.",
+  "witness": null,
+  "raw": "P female 26\nC back pain|-\nC burning urination|2 days\nC diarrhoea|-\nN fever\nN constipation\nF Hb 12\nM Cipro|500|2 puffs|twice daily|3 days|-\nD drink plenty of water\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "back pain",
+        "duration": null
+      },
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "diarrhoea",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no constipation"
+    ],
+    "findings": [
+      "Hb 12"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cipro",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 159,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.53
+  }
+}

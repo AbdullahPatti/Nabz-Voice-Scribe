@@ -1,0 +1,47 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": null,
+  "raw": "P female 60\nC swelling|2 months\nM Ceftriaxone|-|1 tablet|as needed|1 month|when fever\nM Dexamethasone|-|2 tablets|as needed|-|-\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ceftriaxone",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": "1 month",
+        "instructions": "when fever"
+      },
+      {
+        "name": "Dexamethasone",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 125,
+    "predicted_n": 53,
+    "gpu_wall_s": 0.48
+  }
+}

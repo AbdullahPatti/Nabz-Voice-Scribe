@@ -94,7 +94,13 @@ whisper.cpp and quantised to q8\_0 (78\,MB). The stock Whisper-base q8\_0 transc
 A medicine in the note is accepted only if (a) its consonant skeleton exactly matches a lexicon entry, (b) a
 sound-alike occurs in the adapted transcript, and (c) a sound-alike occurs in the witness transcript; otherwise it is
 shown for confirmation. A negation word within four tokens after a medicine, in the same clause, moves it to ``do not
-give -- confirm''. The gate has no learned parameters.
+give -- confirm''. The same rule protects findings: a complaint whose Roman-Urdu words (taken from the synthetic
+grammar's symptom table, not from the evaluation key) occur in the transcript only ever followed by a negation is
+moved to the negatives. The gate has no learned parameters and is applied identically to every note writer we
+compare.
+\paragraph{Lexicon-constrained decoding (+lex).} Optionally, a llama.cpp GBNF grammar restricts the drug-name field of
+every medicine line to the lexicon. This turns garbled names into real ones (``Azamlac'' $\rightarrow$ Azomax) but can
+also turn noise into a real, wrong drug, which the gate's lexicon check then cannot catch; we test it as a variant.
 \subsection{\nn{}}
 \paragraph{Training inputs that look like deployment.} The 8,000 gold-note dictations are rendered with the TTS and
 degraded: speed $\times$0.85--1.2, synthetic room reverberation (RT60 0.15--0.6\,s), white, pink, mains-hum or
@@ -111,8 +117,40 @@ learning rate $2\cdot10^{-4}$ with cosine decay, loss on the answer only.
 instead of ASR output; model size 0.8B vs 2B.
 
 \section{Results}
-\todo{Tables from RUN_NOTES: (1) ASR; (2) end-to-end note quality, dev and test, stock 4B/2B/0.8B vs \nn{} variants;
-(3) safety errors after the gate; (4) phone latency and RAM.}
+\subsection{Recogniser}
+Table~\ref{tab:asr} compares the stock and adapted Whisper-base in the phone runtime (whisper.cpp q8\_0, 4 threads,
+\texttt{-l ur}). Recall columns are lenient to script: a drug counts if a sound-alike appears in Urdu or Latin
+script. Skeleton error rate (sker) is the edit distance between consonant skeletons, which makes Urdu-script and
+Roman-Urdu output comparable.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{Dev (Hadi, 13)} & \multicolumn{4}{c}{Test (Merab + Nouman, 26)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+Recogniser & sker & numbers & drugs & numbers & negations kept & sker\\
+\midrule
+Whisper-base (stock) & 27\% & 32\% & 68\% & 29\% & 52\% & 35\%\\
+Whisper-base, synthetic fine-tune & 29\% & 71\% & 80\% & 80\% & 86\% & \textbf{23\%}\\
+\bottomrule
+\end{tabular}
+\caption{ASR in the phone runtime. The fine-tune writes Roman Urdu with Latin drug names; the stock model writes
+Urdu script, which a note writer cannot use (8--12\% of medicines reach the note).}
+\label{tab:asr}
+\end{table}
+
+\subsection{Note writers}
+\todo{Table: dev and test, stock Qwen3.5 4B Q4\_0 (JSON, A only; and A+B), stock 0.8B/2B, \nn{} clean / single /
+dual 0.8B / dual 2B, with and without +lex; columns medicines, strength, negations, flips, avoid violations, extra
+medicines, wrong unflagged after the gate, generated tokens, phone seconds.}
+
+\subsection{Safety gate}
+\todo{wrong medicines reaching the note unflagged, before and after the witness; right medicines flagged (the cost).}
+
+\subsection{On the phone}
+\todo{Pixel 8 Pro: ASR 24.2\,s worst case for both recognisers; note writers measured (0.8B 13.4\,s, 2B 31.4\,s,
+4B IQ3\_M 218\,s, Q4\_0 60\,s, Q4\_K\_M 87\,s per 360-token JSON note); \nn{} estimated from tokens.}
 
 \section{Discussion and limitations}
 Three young speakers reading partly scripted dictations are not an OPD. Every speaker read the same ten scripts; the

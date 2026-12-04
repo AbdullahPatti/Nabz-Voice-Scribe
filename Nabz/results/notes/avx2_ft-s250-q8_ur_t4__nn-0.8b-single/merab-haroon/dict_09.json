@@ -1,0 +1,71 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "witness": null,
+  "raw": "P male 22\nC common cold|-\nC constipation|since yesterday\nF Hb 8\nM Zetro|20|1 tablet|as needed|1 week|when fever\nM Zentel|20|1 puff|twice daily|-|-\nM Zentel|20|1 puff|as needed|1 week|when fever\nM Zentel|20|1 puff|once daily|-|-\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "common cold",
+        "duration": null
+      },
+      {
+        "symptom": "constipation",
+        "duration": "since yesterday"
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zetro",
+        "strength": "20",
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "when fever"
+      },
+      {
+        "name": "Zentel",
+        "strength": "20",
+        "dose": "1 puff",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Zentel",
+        "strength": "20",
+        "dose": "1 puff",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "when fever"
+      },
+      {
+        "name": "Zentel",
+        "strength": "20",
+        "dose": "1 puff",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 154,
+    "predicted_n": 99,
+    "gpu_wall_s": 0.61
+  }
+}

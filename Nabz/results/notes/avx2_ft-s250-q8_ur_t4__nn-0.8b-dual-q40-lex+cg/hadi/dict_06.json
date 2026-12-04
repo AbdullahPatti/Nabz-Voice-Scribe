@@ -1,0 +1,51 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": "خاتون تیس سال پیٹ کیوں پر جلن ہوتی ہے کھانے گواتھ زیادہ کندی یہ کھٹے دکھا ہر اندے نے اولٹی نہیں وزن کم نہیں ہوا ریسک بھی سبہ خری پیٹ دو تیر آت کو گیویس کون کے دو چھاہر میچ کم کریں",
+  "raw": "P female 30\nC burning urination|-\nN ear pain\nN vomiting\nM Risperdal|20|2 puffs|-|2 weeks|on an empty stomach\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no ear pain",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risperdal",
+        "strength": "20",
+        "dose": "2 puffs",
+        "frequency": null,
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 250,
+    "prompt_ms": 376.261,
+    "prompt_per_token_ms": 1.505044,
+    "prompt_per_second": 664.4324019762877,
+    "predicted_n": 45,
+    "predicted_ms": 829.376,
+    "predicted_per_token_ms": 18.849454545454545,
+    "predicted_per_second": 53.05193301952311
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,45 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months. Warsons years. No swelling. No fever. Panadolol 2 tablets twice a day. Larki exercises daily. Come back in one month.",
+  "witness": null,
+  "raw": "P female 60\nC knee pain|2 months\nN swelling\nN fever\nM Panadol|-|2 tablets|twice daily|-|-\nD light daily exercise\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "light daily exercise"
+    ],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 106,
+    "predicted_n": 43,
+    "gpu_wall_s": 0.61
+  },
+  "complaint_guard": []
+}

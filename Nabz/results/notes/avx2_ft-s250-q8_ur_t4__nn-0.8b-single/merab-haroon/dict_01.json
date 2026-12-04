@@ -1,0 +1,58 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "witness": null,
+  "raw": "P male 25\nC fever|5 days\nC headache|-\nC weakness|-\nN diarrhoea\nN vomiting\nM Panadol|-|2 tablets|three times daily|3 days|-\nM Eziday|500|1 tablet|daily|7 days|-\nU after 10 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "weakness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no diarrhoea",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": "3 days",
+        "instructions": null
+      },
+      {
+        "name": "Eziday",
+        "strength": "500",
+        "dose": "1 tablet",
+        "frequency": "daily",
+        "duration": "7 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 10 days"
+  },
+  "timings": {
+    "prompt_n": 180,
+    "predicted_n": 67,
+    "gpu_wall_s": 0.41
+  }
+}

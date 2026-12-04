@@ -1,0 +1,68 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi, peela balgham, aur halka bukhar. Saans nahi phoolta. Seene ki daayin taraf awaaz aa rahi hai. Augmentin 625 din mein do baar, paanch din. Khansi ka syrup do chamach din mein teen baar. Cigarette band karni hai. Chest X-ray karwa lein.",
+  "witness": null,
+  "raw": "P male 45\nC cough|1 week\nC sputum|-\nC fever|light\nN shortness of breath\nM Augmentin|625|twice daily|5 days|-\nM Chest X-ray\nM cough syrup|-|2 teaspoons|three times daily|-|-\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": "light"
+      }
+    ],
+    "negatives": [
+      "no shortness of breath"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Chest X-ray",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "cough syrup",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 160,
+    "predicted_n": 68,
+    "gpu_wall_s": 0.51
+  },
+  "complaint_guard": []
+}

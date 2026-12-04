@@ -1,0 +1,48 @@
+{
+  "transcript": "Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "witness": null,
+  "raw": "P female 68\nC runny nose|since last night\nN fever\nN cough\nF BP 119/76\nA Penicillin\nM Zyrtec|-|half tablet|at night|-|-\nX Augmentin\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "runny nose",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough"
+    ],
+    "findings": [
+      "BP 119/76"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 157,
+    "predicted_n": 60,
+    "gpu_wall_s": 0.48
+  }
+}

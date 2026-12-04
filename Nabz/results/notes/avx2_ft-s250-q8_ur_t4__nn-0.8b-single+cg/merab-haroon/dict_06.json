@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.",
+  "witness": null,
+  "raw": "P female 30\nC runny nose|-\nN vomiting\nM Gaviscon|-|2 teaspoons|at night|2 weeks|-\nM Ondansetron|20|1 puff|as needed|2 weeks|-\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "runny nose",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "at night",
+        "duration": "2 weeks",
+        "instructions": null
+      },
+      {
+        "name": "Ondansetron",
+        "strength": "20",
+        "dose": "1 puff",
+        "frequency": "as needed",
+        "duration": "2 weeks",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 151,
+    "predicted_n": 53,
+    "gpu_wall_s": 0.54
+  },
+  "complaint_guard": []
+}

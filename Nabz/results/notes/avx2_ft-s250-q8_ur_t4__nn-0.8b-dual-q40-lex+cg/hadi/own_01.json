@@ -1,0 +1,48 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": "اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "P female 60\nC swelling|-\nN fever\nM Paracetamol|-|2 tablets|once daily|-|-\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 214,
+    "prompt_ms": 383.025,
+    "prompt_per_token_ms": 1.7898364485981306,
+    "prompt_per_second": 558.7102669538542,
+    "predicted_n": 33,
+    "predicted_ms": 555.813,
+    "predicted_per_token_ms": 17.36915625,
+    "predicted_per_second": 57.573320523269516
+  },
+  "complaint_guard": []
+}

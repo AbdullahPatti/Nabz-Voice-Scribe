@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 22 saal. Raat ko saans ki takleef aur seene se seeti ki awaaz aati hai, ghabrahat hundi ae. Bukhar nahi. Ventolin inhaler, zaroorat par do puff, din mein chaar dafa se zyada nahi. Raat ko Zyrtec ek goli. Dhool aur dhuen se bachein.",
+  "witness": "Mard, 22 saal. Raat ko saans ki takleef aur seene se seeti ki awaaz aati hai, ghabrahat hundi ae. Bukhar nahi. Ventolin inhaler, zaroorat par do puff, din mein chaar dafa se zyada nahi. Raat ko Zyrtec ek goli. Dhool aur dhuen se bachein.",
+  "raw": "P male 22\nC shortness of breath|since last night\nC anxiety|-\nC chest pain|since yesterday\nN fever\nM Ventolin|-|2 puffs|twice daily|1 week|-\nM Zyrtec|-|1 tablet|at night|-|-\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "anxiety",
+        "duration": null
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "since yesterday"
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 261,
+    "predicted_n": 64,
+    "gpu_wall_s": 0.44
+  },
+  "complaint_guard": []
+}

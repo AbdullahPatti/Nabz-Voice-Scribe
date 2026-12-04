@@ -1,0 +1,61 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi, peela balgham, aur halka bukhar. Saans nahi phoolta. Seene ki daayin taraf awaaz aa rahi hai. Augmentin 625 din mein do baar, paanch din. Khansi ka syrup do chamach din mein teen baar. Cigarette band karni hai. Chest X-ray karwa lein.",
+  "witness": null,
+  "raw": "P male 45\nC cough|1 week\nC sputum|-\nC shortness of breath|-\nN fever\nM Augmentin|625|2 puffs|twice daily|5 days|-\nM Ceftriaxone|-|2 teaspoons|three times daily|-|-\nI chest X-ray\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Ceftriaxone",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "chest X-ray"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 160,
+    "predicted_n": 74,
+    "gpu_wall_s": 0.55
+  }
+}

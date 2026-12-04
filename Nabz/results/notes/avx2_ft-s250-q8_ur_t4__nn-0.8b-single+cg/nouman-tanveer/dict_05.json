@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "witness": null,
+  "raw": "P male 55\nC runny nose|long-standing\nN numbness in feet\nM Glucophage|500|2 puffs|twice daily|1 month|-\nM Cipro|1000|10 ml|as needed|3 months|-\nM Nexum|-|1 teaspoon|-|-|after meals\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "runny nose",
+        "duration": "long-standing"
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "1 month",
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Nexum",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 167,
+    "predicted_n": 77,
+    "gpu_wall_s": 0.47
+  },
+  "complaint_guard": []
+}

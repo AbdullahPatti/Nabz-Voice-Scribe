@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 40 saal. Kal raat se dast lage hain, aath nau dafa ho chuke hain. Dast mein khoon nahi hai. Jism mein thori paani ki kami hai. Har dast ke baad ORS ka ek glass. Flagyl 400 din mein teen baar, paanch din. Doodh aur tali hui cheezein band. Agar peshab kam ho jaye to foran wapas aayein.",
+  "witness": null,
+  "raw": "P male 40\nC diarrhoea|since last night\nC skin rash|-\nC common cold|-\nN bleeding\nM ORS|-|1 teaspoon|-|-|after meals\nM Flagyl|400|3 times daily|5 days|-\nD avoid fried food\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "skin rash",
+        "duration": null
+      },
+      {
+        "symptom": "common cold",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "ORS",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      },
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "3 times daily",
+        "frequency": "5 days",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid fried food"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 169,
+    "predicted_n": 68,
+    "gpu_wall_s": 0.54
+  },
+  "complaint_guard": []
+}

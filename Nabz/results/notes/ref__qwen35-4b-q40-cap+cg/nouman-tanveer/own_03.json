@@ -1,0 +1,60 @@
+{
+  "transcript": "Woman 45 years, headache in the evening for one week. BP 140 over 90. No problem with eyesight, no vomiting. Panadol when needed, eat less salt. BP check again after one week.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"eyesight\",\n    \"vomiting\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [\n    \"NSAID\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"as needed\",\"dose\": \"as needed\",\"frequency\": \"as needed\",\"duration\": \"as needed\",\"instructions\": \"as needed\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"salt\"\n  ],\n  \"investigations_ordered\": [\n    \"BP check\",\n    \"after 1 week\"\n  ],\n  \"advice\": [\n    \"eat less salt\",\n    \"BP check again after one week\"\n  ],\"follow_up\": \"after 1 week\"}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "eyesight",
+      "vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [
+      "NSAID"
+    ],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "as needed",
+        "dose": "as needed",
+        "frequency": "as needed",
+        "duration": "as needed",
+        "instructions": "as needed"
+      }
+    ],
+    "drugs_to_avoid": [
+      "salt"
+    ],
+    "investigations_ordered": [
+      "BP check",
+      "after 1 week"
+    ],
+    "advice": [
+      "eat less salt",
+      "BP check again after one week"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 65,
+    "prompt_ms": 62.882,
+    "prompt_per_token_ms": 0.9674153846153846,
+    "prompt_per_second": 1033.6821347921505,
+    "predicted_n": 263,
+    "predicted_ms": 3099.26,
+    "predicted_per_token_ms": 11.829236641221375,
+    "predicted_per_second": 84.53630866723023
+  },
+  "complaint_guard": []
+}

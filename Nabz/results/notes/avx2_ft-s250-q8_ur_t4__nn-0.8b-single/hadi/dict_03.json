@@ -1,0 +1,44 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "witness": null,
+  "raw": "P male 44\nC diarrhoea|since last night\nN constipation\nN fever\nM Zetro|400|10 ml|three times daily|5 days|-\nD avoid fried food\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no constipation",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zetro",
+        "strength": "400",
+        "dose": "10 ml",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid fried food"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 173,
+    "predicted_n": 53,
+    "gpu_wall_s": 0.59
+  }
+}

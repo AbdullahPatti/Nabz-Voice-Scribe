@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 40 saal. Kal raat se dast lage hain, aath nau dafa ho chuke hain. Dast mein khoon nahi hai. Jism mein thori paani ki kami hai. Har dast ke baad ORS ka ek glass. Flagyl 400 din mein teen baar, paanch din. Doodh aur tali hui cheezein band. Agar peshab kam ho jaye to foran wapas aayein.",
+  "witness": "Mard, 40 saal. Kal raat se dast lage hain, aath nau dafa ho chuke hain. Dast mein khoon nahi hai. Jism mein thori paani ki kami hai. Har dast ke baad ORS ka ek glass. Flagyl 400 din mein teen baar, paanch din. Doodh aur tali hui cheezein band. Agar peshab kam ho jaye to foran wapas aayein.",
+  "raw": "P male 40\nC diarrhoea|since last night\nC skin rash|-\nC common cold|-\nN bleeding\nM Flagyl|400|5 ml|three times daily|5 days|-\nM ORS|-|1 glass|-|-|after meals\nD avoid fried food\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "skin rash",
+        "duration": null
+      },
+      {
+        "symptom": "common cold",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "5 ml",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "ORS",
+        "strength": null,
+        "dose": "1 glass",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid fried food"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 299,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.57
+  },
+  "complaint_guard": []
+}

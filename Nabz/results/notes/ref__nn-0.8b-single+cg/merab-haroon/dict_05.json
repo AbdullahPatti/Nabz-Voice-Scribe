@@ -1,0 +1,59 @@
+{
+  "transcript": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "witness": null,
+  "raw": "P male 50\nC numbness in feet|-\nC vomiting|-\nF blood sugar 180\nM Glucophage|1000|10 ml|twice daily|3 months|-\nM Glucophage|500|2 puffs|twice daily|1 week|-\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "vomiting",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [
+      "blood sugar 180"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 158,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.51
+  },
+  "complaint_guard": [
+    [
+      "numbness in feet",
+      "pairon mein sun hona nahi hai"
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.",
+  "witness": null,
+  "raw": "P female 34\nC fever|3 days\nC bleeding|since last night\nN chest pain\nF platelets 95,000\nM Paracetamol|-|2 tablets|three times daily|-|-\nX Prospan\nD drink plenty of water\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "bleeding",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no chest pain"
+    ],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Prospan"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 160,
+    "predicted_n": 64,
+    "gpu_wall_s": 0.59
+  },
+  "complaint_guard": []
+}

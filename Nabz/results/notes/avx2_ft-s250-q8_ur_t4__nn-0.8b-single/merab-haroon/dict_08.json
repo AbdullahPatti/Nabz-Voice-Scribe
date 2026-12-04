@@ -1,0 +1,46 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. Ol baar baad raat hai. Bukhar nahi. Kamarime dard nahi. Pregnant nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din mein farq na pareto do baar aayein.",
+  "witness": null,
+  "raw": "P female 26\nC burning urination|2 days\nN back pain\nN fever\nM Symbicort|500|2 puffs|twice daily|3 days|-\nI blood sugar\nD drink plenty of water\nU after 3 days",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no back pain",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Symbicort",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 3 days"
+  },
+  "timings": {
+    "prompt_n": 159,
+    "predicted_n": 58,
+    "gpu_wall_s": 0.61
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12. Bukhar nahi. Kamarim dard nahi. Plaquenil nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din wapas na pareta dobara hai.",
+  "witness": "خاتون شبب سال دو دن سے پشاب میں جلن ہے اور پار بار آتا ہے وہ کار نہیں کمر میں در نہیں پیکنٹ نہیں ہے سائپ روک پانسو دن میں دو بار تین دن پانی زیادہ پیئے پشاب کو تیشٹ کروالے ہیں تین دن میں فرکنہ پڑے تو دو بار آئے",
+  "raw": "P female 26\nC burning urination|2 days\nN back pain\nN fever\nM Symbicort|500|2 puffs|twice daily|3 days|-\nI blood sugar\nD drink plenty of water\nU after 3 days",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no back pain",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Symbicort",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 3 days"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 256,
+    "prompt_ms": 381.217,
+    "prompt_per_token_ms": 1.48912890625,
+    "prompt_per_second": 671.5335360175438,
+    "predicted_n": 59,
+    "predicted_ms": 1041.453,
+    "predicted_per_token_ms": 17.95608620689655,
+    "predicted_per_second": 55.691423424772886
+  },
+  "complaint_guard": []
+}

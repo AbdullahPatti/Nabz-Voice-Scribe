@@ -764,3 +764,24 @@ dual models and is reported only for completeness.
 Estimated phone time (`phone_estimate.py`: each note's token counts x Pixel 8 Pro throughput measured for the same
 size; Q4_K_M rates stand in for Q4_0 at 0.8B, which errs slow): nn-0.8b-dual median 3.6 s, p90 4.4 s per note (60 /
 76 generated tokens), 39 of 39 within 30 s; stock 4B Q4_0 39 s / 58 s (270 / 401 tokens), 1 of 39.
+
+nn-0.8b-single, Hadi (+cg): med_recall 42%, strength 29%, neg_recall 44%, 3 flips, 0 avoid violations, 13 extra,
+right / wrong 8 / 13. **The witness helps:** dual beats single by 8 points of medicines and 14 of strengths on the dev
+speaker (13 clips; small, but in the direction the design predicts).
+
+Complaint guard on reference text (all 39 clips, a condition the guard was not tuned on): nn-0.8b-dual flips
+13 -> 4, nn-0.8b-single 12 -> 3, clean and 4B Q4_0 unchanged (0 moves). Many of the noise-trained models' reference
+flips are phrasings the synthetic grammar lacks ("chakkar nahi aate"); the guard catches them because "nahi" follows.
+
+**GGUF Q4_0 through llama-server, Hadi only** (`eval_nabznote_gguf.py --cpu 4 --speakers hadi`, the app's prompt):
+
+| Hadi, +cg | med_recall | strength | neg_recall | flips | avoid | extra | right / wrong | wrong unflagged after cross-check |
+|---|---|---|---|---|---|---|---|---|
+| nn-0.8b-dual, PyTorch bf16 | 50% | 43% | 49% | 3 | 0 | 11 | 9 / 11 | 0 |
+| nn-0.8b-dual, GGUF Q4_0 | 46% | 43% | 49% | 2 | 0 | 11 | 8 / 11 | 0 |
+| nn-0.8b-dual, GGUF Q4_0 **+lex** | 35% | 14% | 49% | 2 | 0 | 13 | 6 / 13 | 0 |
+
+Q4_0 costs one medicine on 13 clips. **+lex loses on dev and is dropped** (rule of the addendum). It shows the risk
+stated before the run: in dict_06 the free model wrote "Risac" for Risek (flagged by the gate: not a lexicon name),
+and under the grammar the same model wrote "Risperdal", an antipsychotic, which passes the lexicon check. Constraining
+names to a drug list converts detectable garbles into plausible wrong drugs.
