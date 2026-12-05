@@ -1,0 +1,31 @@
+{
+  "transcript": "میں این این این این این این این این این این این این این",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 31,
+    "prompt_ms": 76.664,
+    "prompt_per_token_ms": 2.4730322580645163,
+    "prompt_per_second": 404.36189084837736,
+    "predicted_n": 101,
+    "predicted_ms": 1356.888,
+    "predicted_per_token_ms": 13.56888,
+    "predicted_per_second": 73.69805024438274
+  },
+  "complaint_guard": []
+}

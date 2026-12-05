@@ -1,0 +1,58 @@
+{
+  "transcript": "Khatoon, 34 saal. Teen din se bukhar, jism mein dard, aur aankhon ke peeche dard. Platelets 95 hazaar hain. Kahin se khoon nahi aa raha. Sirf Panadol do goli din mein teen baar. Brufen bilkul nahi leni, Disprin bhi nahi. Paani zyada piyein. Kal khoon ka test dobara karwana hai.",
+  "witness": "Khatoon, 34 saal. Teen din se bukhar, jism mein dard, aur aankhon ke peeche dard. Platelets 95 hazaar hain. Kahin se khoon nahi aa raha. Sirf Panadol do goli din mein teen baar. Brufen bilkul nahi leni, Disprin bhi nahi. Paani zyada piyein. Kal khoon ka test dobara karwana hai.",
+  "raw": "P female 34\nC fever|3 days\nC back pain|-\nC chest pain|-\nN bleeding\nF platelets 95,000\nM Panadol|-|2 tablets|three times daily|-|-\nX Brufen\nI blood sugar\nD drink plenty of water",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "back pain",
+        "duration": null
+      },
+      {
+        "symptom": "chest pain",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Brufen"
+    ],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 281,
+    "predicted_n": 63,
+    "gpu_wall_s": 0.5
+  },
+  "complaint_guard": []
+}

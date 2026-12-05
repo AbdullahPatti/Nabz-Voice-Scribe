@@ -1,0 +1,62 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "witness": "مرت 45 ساہ ایک افتے سے کھانسی پیلا بلگم اور حلکہ بھار سامس میں خورتا سینی کی دیان کی دائیں تلاف حواظ آڈی ہے اگو مینتن چیسو پچیس دین میں دو بات پانچ دین کھانسی کا سیڈف دو چھامش دین میں تین بار سیگریٹ بنگرنیای چیکس چیسٹ ایک سیڈ کروالے",
+  "raw": "P male 45\nC sputum|-\nC cough|1 week\nC shortness of breath|since yesterday\nF BP 110/60\nM Augmentin|625|2 puffs|twice daily|5 days|-\nM Septran|-|2 teaspoons|three times daily|-|-\nI ultrasound\nD stop smoking\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": "since yesterday"
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "BP 110/60"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Septran",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 293,
+    "predicted_n": 84,
+    "gpu_wall_s": 0.58
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,64 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "witness": "تیفورٹ مرد اٹھائی ساتھ پانچ دن سے تیس بہارے سر دردور کمزوری بھی ہے کندہی راتنوں بہت ہندہ لگ دیا ڈی نہیں ہے دست بھی نہیں ہے تیفورٹ کارٹی اس پوزگی بایا ہے ازو میکس 500 روزانہ ایک گولی ساتھیں پینے دول دولی دن میں تین بار جب ہارو تین دن بات دبار آئے",
+  "raw": "P male 25\nC headache|-\nC fever|5 days\nC weakness|-\nN diarrhoea\nN vomiting\nM Panadol|-|2 tablets|three times daily|-|-\nM Eziday|500|1 tablet|daily|7 days|-\nU after 3 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no diarrhoea",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Eziday",
+        "strength": "500",
+        "dose": "1 tablet",
+        "frequency": "daily",
+        "duration": "7 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 3 days"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 308,
+    "prompt_ms": 326.792,
+    "prompt_per_token_ms": 1.061012987012987,
+    "prompt_per_second": 942.4955323263728,
+    "predicted_n": 65,
+    "predicted_ms": 1065.005,
+    "predicted_per_token_ms": 16.640703125,
+    "predicted_per_second": 60.093614583969085
+  }
+}

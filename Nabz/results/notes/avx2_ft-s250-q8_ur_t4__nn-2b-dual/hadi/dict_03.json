@@ -1,0 +1,43 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "witness": "مر چارے سال کل رات لی دست لگے ہیں اٹھنوں دفع ہو چکے ہیں دست میں ہون نہیں ہے جس میں پانی کی قمی ہے ہر دست کے بعد ویرس کے اگلاس رجل چار سدین میں 3 بار 5 دن دور طلیوی چیزیں بان دگر بشاب کام ہو جی تو فورا نواپیز ہیں",
+  "raw": "P male 44\nC diarrhoea|since last night\nN constipation\nM Gaviscon|400|10 ml|three times daily|5 days|-\nD reduce dairy\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhoea",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no constipation"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": "400",
+        "dose": "10 ml",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 282,
+    "predicted_n": 50,
+    "gpu_wall_s": 0.59
+  }
+}

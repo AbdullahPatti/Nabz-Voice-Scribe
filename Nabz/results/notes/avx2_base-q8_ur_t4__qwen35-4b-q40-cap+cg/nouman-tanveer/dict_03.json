@@ -1,0 +1,52 @@
+{
+  "transcript": "مرضہ چاریس آر کال رات سے 10 تلکہ ہیں 8 نو دفا ہو چکے ہیں 10 تلکہ ہون نہیں ہیں جس میں تھوڑا تھوڑی پانی کی کمی ہیں ہر 10 کے بات اور از کا ایک گلاثت فلجل 400 دین میں 3 بار 5 دین دوڑ ہوڑ تلی ہوئی چیزے بان اگر پیشہ آپ کام ہو جائے تو فورن باکس اپنے\nاگئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 43\n  },\n  \"complaints\": [\n    {\"symptom\": \"vomiting\", \"duration\": \"10 hours\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [\n    \"dehydrated\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ranitidine\",\n      \"strength\": \"400\",\n      \"dose\": \"3 times daily\",\"frequency\": \"morning and night\",\"duration\": \"5 days\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take oral rehydration solution (ORS) immediately\"\n  ],\"follow_up\": \"return if symptoms do not improve\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 43
+    },
+    "complaints": [
+      {
+        "symptom": "vomiting",
+        "duration": "10 hours"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no diarrhea"
+    ],
+    "findings": [
+      "dehydrated"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ranitidine",
+        "strength": "400",
+        "dose": "3 times daily",
+        "frequency": "morning and night",
+        "duration": "5 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take oral rehydration solution (ORS) immediately"
+    ],
+    "follow_up": "return if symptoms do not improve"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 129,
+    "prompt_ms": 77.831,
+    "prompt_per_token_ms": 0.6033410852713178,
+    "prompt_per_second": 1657.4372679266614,
+    "predicted_n": 233,
+    "predicted_ms": 2814.179,
+    "predicted_per_token_ms": 12.130081896551724,
+    "predicted_per_second": 82.43967423536314
+  },
+  "complaint_guard": []
+}

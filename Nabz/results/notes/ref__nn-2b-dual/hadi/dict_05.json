@@ -1,0 +1,51 @@
+{
+  "transcript": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "witness": "Mard, 50 saal, sugar ka purana mareez. Nihar mun sugar 180 aur khane ke baad 260. Pehle Glucophage 500 din mein do baar le raha tha. Ab Glucophage 1000 din mein do baar, khane ke saath. Teen mahine wala sugar test karwana hai. Pairon mein sun hona nahi hai.",
+  "raw": "P male 50\nC constipation|-\nF blood sugar 180\nM Glucophage|1000|10 ml|twice daily|-|-\nM Glucophage|500|5 ml|twice daily|-|-\nI blood sugar\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "blood sugar 180"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 277,
+    "predicted_n": 66,
+    "gpu_wall_s": 0.57
+  }
+}

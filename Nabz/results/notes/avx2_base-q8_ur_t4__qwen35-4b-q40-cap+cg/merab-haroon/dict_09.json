@@ -1,0 +1,41 @@
+{
+  "transcript": "مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": null\n  },\n  \"complaints\": [\n    {\"symptom\": \"wheezing from chest\", \"duration\": \"night\"}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take nebulizer\",\n    \"take inhaler\",\n    \"avoid exercise at night\",\n    \"avoid exercise during day\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": null
+    },
+    "complaints": [
+      {
+        "symptom": "wheezing from chest",
+        "duration": "night"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take nebulizer",
+      "take inhaler",
+      "avoid exercise at night",
+      "avoid exercise during day"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 94,
+    "prompt_ms": 69.283,
+    "prompt_per_token_ms": 0.7370531914893618,
+    "prompt_per_second": 1356.7541821225984,
+    "predicted_n": 157,
+    "predicted_ms": 1831.192,
+    "predicted_per_token_ms": 11.738410256410257,
+    "predicted_per_second": 85.19041149153121
+  },
+  "complaint_guard": []
+}

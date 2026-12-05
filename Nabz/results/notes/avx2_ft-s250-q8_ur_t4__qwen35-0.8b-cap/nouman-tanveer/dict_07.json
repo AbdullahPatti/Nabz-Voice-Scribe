@@ -1,0 +1,95 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"khansi\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"balgham\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"halka\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"sains\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"fulta\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"tarar\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"avvaz\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"ottermectin\",\n      \"duration\": \"1-2 months\"\n    },\n    {\n      \"symptom\": \"gasi\",\n      \"duration\": \"1-2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Crest X\",\n    \"CBC\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1 day x 2 times, 5 days\",\n      \"frequency\": \"2 times a day\",\n      \"duration\": \"1-2 months\",\n      \"instructions\": \"Take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Crest X\"\n  ],\n  \"investigations_ordered\": [\n    \"Crest X\",\n    \"CBC\"\n  ],\n  \"advice\": [\n    \"Sugar band karna hai\",\n    \"Crest X se karewa aayein\",\n    \"Cbc karwa lein\"\n  ],\n  \"follow_up\": \"1-2 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "khansi",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "balgham",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "halka",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "bukhar",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "sains",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "fulta",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "tarar",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "avvaz",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "ottermectin",
+        "duration": "1-2 months"
+      },
+      {
+        "symptom": "gasi",
+        "duration": "1-2 months"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "Crest X",
+      "CBC"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1 day x 2 times, 5 days",
+        "frequency": "2 times a day",
+        "duration": "1-2 months",
+        "instructions": "Take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Crest X"
+    ],
+    "investigations_ordered": [
+      "Crest X",
+      "CBC"
+    ],
+    "advice": [
+      "Sugar band karna hai",
+      "Crest X se karewa aayein",
+      "Cbc karwa lein"
+    ],
+    "follow_up": "1-2 months"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 128,
+    "prompt_ms": 34.131,
+    "prompt_per_token_ms": 0.2666484375,
+    "prompt_per_second": 3750.2563651812134,
+    "predicted_n": 562,
+    "predicted_ms": 2566.066,
+    "predicted_per_token_ms": 4.574092691622103,
+    "predicted_per_second": 218.6225919364506
+  }
+}

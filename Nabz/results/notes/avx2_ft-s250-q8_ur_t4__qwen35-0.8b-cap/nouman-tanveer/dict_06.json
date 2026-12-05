@@ -1,0 +1,76 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"pain in the lower back\",\n      \"duration\": \"ongoing\"\n    },\n    {\n      \"symptom\": \"feeling of weakness\",\n      \"duration\": \"ongoing\"\n    },\n    {\n      \"symptom\": \"difficulty walking\",\n      \"duration\": \"ongoing\"\n    },\n    {\n      \"symptom\": \"pain in the lower back\",\n      \"duration\": \"ongoing\"\n    },\n    {\n      \"symptom\": \"feeling of weakness\",\n      \"duration\": \"ongoing\"\n    },\n    {\n      \"symptom\": \"difficulty walking\",\n      \"duration\": \"ongoing\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"warzankam nahi ho\",\n    \"risek bhi subah khali pait\",\n    \"do hafte raat ko\"\n  ],\n  \"findings\": [\n    \"pain in the lower back\",\n    \"feeling of weakness\",\n    \"difficulty walking\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid painkillers\",\n    \"avoid weakensers\",\n    \"avoid sedatives\",\n    \"avoid laxatives\",\n    \"avoid diuretics\",\n    \"avoid antacids\",\n    \"avoid aspirin\",\n    \"avoid ibuprofen\",\n    \"avoid paracetamol\",\n    \"avoid acetaminophen\"\n  ],\n  \"follow_up\": \"visit doctor in 2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "pain in the lower back",
+        "duration": "ongoing"
+      },
+      {
+        "symptom": "feeling of weakness",
+        "duration": "ongoing"
+      },
+      {
+        "symptom": "difficulty walking",
+        "duration": "ongoing"
+      },
+      {
+        "symptom": "pain in the lower back",
+        "duration": "ongoing"
+      },
+      {
+        "symptom": "feeling of weakness",
+        "duration": "ongoing"
+      },
+      {
+        "symptom": "difficulty walking",
+        "duration": "ongoing"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "warzankam nahi ho",
+      "risek bhi subah khali pait",
+      "do hafte raat ko"
+    ],
+    "findings": [
+      "pain in the lower back",
+      "feeling of weakness",
+      "difficulty walking"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid painkillers",
+      "avoid weakensers",
+      "avoid sedatives",
+      "avoid laxatives",
+      "avoid diuretics",
+      "avoid antacids",
+      "avoid aspirin",
+      "avoid ibuprofen",
+      "avoid paracetamol",
+      "avoid acetaminophen"
+    ],
+    "follow_up": "visit doctor in 2 weeks"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 31.414,
+    "prompt_per_token_ms": 0.293588785046729,
+    "prompt_per_second": 3406.124657795887,
+    "predicted_n": 433,
+    "predicted_ms": 2030.449,
+    "predicted_per_token_ms": 4.7001134259259265,
+    "predicted_per_second": 212.76082285248236
+  }
+}

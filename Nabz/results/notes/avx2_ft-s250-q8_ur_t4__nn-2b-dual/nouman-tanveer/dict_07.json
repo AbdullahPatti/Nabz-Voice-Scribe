@@ -1,0 +1,59 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "witness": "مرد پنطالی سال ایک افتے سے کنسی پیلا بلگم اور خلقہ بخار سا سنحی پھولتا سینن کی دائی طرف اواز آر ہی ہے اوثا مٹین چیسو پنجی دین میں دو بار پانچ دین کنسی کا سی رب دو چھمچ دین میں تین بار سیگر ادھا کرنی ہے چیسٹ ایک سرے کرو آیا کرو آلے\nاگر اگر اگر اگر اگر اگر اگر اگر اگر",
+  "raw": "P male 45\nC cough|1 week\nC sputum|-\nC fever|-\nN skin rash\nM Otosporin|625|2 puffs|twice daily|5 days|-\nM Fansidar|-|2 teaspoons|three times daily|-|-\nD stop smoking\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no skin rash"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Otosporin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Fansidar",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 300,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.51
+  }
+}

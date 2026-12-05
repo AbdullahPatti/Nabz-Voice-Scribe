@@ -1,0 +1,47 @@
+{
+  "transcript": "مرد چالیسال قل رہد سے دست لگی ہیں آتنو دفا ہو چکیں ہیں دست میں ہون نہیں ہیں جس میں تھوری تھوری پانی کی کمی ہے ہر دست کے بعد اوارس ایک گلس فلیجل چارسو دین میں تین بار پانچ دین دوڑ اور تلیوی چیزیں بند اگر پیشاب کامو جی تو فورن وفیسن\nایسا",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"dry mouth\", \"duration\": \"since 4 years\"}\n  ],\n  \"negatives\": [\n    \"no thirst\",\n    \"no polyuria\",\n    \"no polydipsia\"\n  ],\n  \"findings\": [\n    \"dry mouth\",\n    \"thirst\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink a glass of water after each meal\",\n    \"avoid salty foods\",\n    \"avoid spicy foods\"\n  ],\n  \"follow_up\": \"if urine output decreases, then immediately visit the doctor\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "dry mouth",
+        "duration": "since 4 years"
+      }
+    ],
+    "negatives": [
+      "no thirst",
+      "no polyuria",
+      "no polydipsia"
+    ],
+    "findings": [
+      "dry mouth",
+      "thirst"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink a glass of water after each meal",
+      "avoid salty foods",
+      "avoid spicy foods"
+    ],
+    "follow_up": "if urine output decreases, then immediately visit the doctor"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 74.672,
+    "prompt_per_token_ms": 0.6727207207207206,
+    "prompt_per_second": 1486.5009642168418,
+    "predicted_n": 205,
+    "predicted_ms": 2344.741,
+    "predicted_per_token_ms": 11.493828431372549,
+    "predicted_per_second": 87.00321272157564
+  },
+  "complaint_guard": []
+}

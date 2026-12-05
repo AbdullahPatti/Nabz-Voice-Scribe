@@ -785,3 +785,53 @@ Q4_0 costs one medicine on 13 clips. **+lex loses on dev and is dropped** (rule 
 stated before the run: in dict_06 the free model wrote "Risac" for Risek (flagged by the gate: not a lexicon name),
 and under the grammar the same model wrote "Risperdal", an antipsychotic, which passes the lexicon check. Constraining
 names to a drug list converts detectable garbles into plausible wrong drugs.
+
+nn-2b-dual (bs 2 x accum 8), Hadi (+cg): med_recall 38%, strength 14%, neg_recall 51%, 2 flips, 0 avoid, 12 extra,
+right / wrong 7 / 12. Its synthetic val loss is lower than 0.8B dual's (0.293 vs 0.303), so it fits the synthetic
+data better and transfers worse to the real dev speaker (2 medicines fewer on 13 clips: within noise, but no gain).
+
+### Nabz-Note: choice and the test run of record (5 December 2026, ~05:30)
+
+**Choice on Hadi** (rule fixed in the protocol; all with the gate incl. complaint guard): clean has 1 avoid violation
+and is out; of the rest, 0.8B dual has the most medicines (50%; single 42%, 2B dual 38%). **Chosen: nn-0.8b-dual.**
++lex lost on Hadi and is not used.
+
+    python export_nabznote.py nn-0.8b-dual        # bf16 GGUF -> Q4_0 (501 MB) and Q8_0
+    python eval_nabznote_gguf.py --gguf models/nabz-note/nn-0.8b-dual-q4_0.gguf --tag nn-0.8b-dual-q40 \
+        --source avx2_ft-s250-q8_ur_t4 --witness avx2_base-q8_ur_t4 --cpu 4 --speakers merab-haroon nouman-tanveer
+    python complaint_guard.py --runs avx2_ft-s250-q8_ur_t4__nn-0.8b-dual-q40
+    bash nn_tables.sh test ...
+
+Test speakers (Merab + Nouman, 26 clips), phone-pair transcripts (whisper.cpp ft-s250-q8, witness base-q8), every row
+through the same gate (drug_check + witness cross-check + negation guard + complaint guard):
+
+| test, +cg | med_recall | strength | neg_recall | flips | avoid | extra | right / wrong | wrong unflagged after cross-check | right flagged | gen. tokens median | est. phone s p90 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| stock base-q8 -> 4B Q4_0 | 8% | 7% | 37% | 7 | 1 | 15 | 3 / 14 | 0 | 1 / 3 | | |
+| 4B IQ3_M (earlier phone choice) | 50% | 21% | 49% | 3 | 1 | 27 | 18 / 26 | 0 | 9 / 18 | 272 | 157 |
+| **4B Q4_0 (stock baseline)** | 42% | 29% | **69%** | 3 | 0 | 19 | 15 / 19 | 0 | 7 / 15 | 270 | 58 |
+| **nn-0.8b-dual, GGUF Q4_0 (of record)** | **50%** | **43%** | 50% | 4 | 0 | 24 | 16 / 24 | **0** | 5 / 16 | 60 | **4.4** |
+| nn-0.8b-dual, PyTorch | 54% | 43% | 46% | 6 | 0 | 21 | 19 / 21 | 0 | 6 / 19 | | |
+| nn-0.8b-single, PyTorch | 48% | 29% | 47% | 6 | 0 | 26 | 16 / 26 | 0 | 5 / 16 | | |
+| nn-0.8b-clean, PyTorch | 62% | 50% | 47% | 5 | 1 | 56 | 23 / 55 | 0 | 11 / 23 | | |
+| nn-2b-dual, PyTorch | 52% | 36% | 53% | 5 | 0 | 21 | 19 / 21 | 0 | 7 / 19 | | |
+
+Paired, nn-0.8b-dual Q4_0 minus 4B Q4_0, test, 10,000 clip bootstrap (`stats_notes.py`): medicines +8 points
+[-12, +27], strengths +14 [-14, +43], negatives -19 [-39, +3] (sign test 4 vs 11 clips, p 0.12), extra medicines
++5 [-3, +13], avoid violations 0 and 0, flips 4 vs 3.
+
+**Findings, stated plainly.**
+1. **On 26 held-out clips the 0.8B Nabz-Note is not distinguishable from stock Qwen3.5 4B on medicines, strengths or
+   safety errors**, and is 13 times faster on the phone by the token estimate (p90 4.4 s vs 58 s; 39 of 39 notes
+   within the 30 s budget vs 1 of 39). Every confidence interval includes zero; "matches" is the claim, not "beats".
+2. **Negatives are its weak point**: 50% vs 69%, every interval but one clip-count favouring 4B. Not significant at
+   26 clips, but consistent on dev and on reference text. The complaint guard fixes flips, not missed negatives.
+3. **Safety holds**: 0 wrong medicines unflagged after the cross-check and 0 avoid violations, as for 4B Q4_0; and
+   the gate flags fewer correct medicines (5 of 16 vs 7 of 15), so less confirming by hand.
+4. **Ablations, on test as on dev**: dual beats single (strength 43% vs 29%, medicines 54% vs 48% PyTorch); training
+   on clean text finds the most medicines (62%) but writes 56 extra and 1 avoid violation; the 2B model is no better
+   than 0.8B. All variants within noise of each other on medicines; dual is the only one that is never worse on safety.
+5. **Quantization** (PyTorch bf16 -> Q4_0): 54% -> 50% medicines on test, 50% -> 46% on dev; 1 medicine per 13 clips.
+
+The stock 0.8B/2B on the same transcripts (`rerun_notes.py small-ft`) and 4B with both transcripts (`pair`) are
+running; they are added below when done.

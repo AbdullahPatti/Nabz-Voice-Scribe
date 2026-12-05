@@ -1,0 +1,58 @@
+{
+  "transcript": "Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein.\nGah, Gah.",
+  "witness": "مرضہ چاریس آر کال رات سے 10 تلکہ ہیں 8 نو دفا ہو چکے ہیں 10 تلکہ ہون نہیں ہیں جس میں تھوڑا تھوڑی پانی کی کمی ہیں ہر 10 کے بات اور از کا ایک گلاثت فلجل 400 دین میں 3 بار 5 دین دوڑ ہوڑ تلی ہوئی چیزے بان اگر پیشہ آپ کام ہو جائے تو فورن باکس اپنے\nاگئے",
+  "raw": "P male 40\nC chills|since last night\nC weakness|-\nN bleeding\nF Hb 10\nM Flagyl|400|1 tablet|three times daily|5 days|-\nM ORS|-|1 tablet|-|-|after meals\nD avoid fried food\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "chills",
+        "duration": "since last night"
+      },
+      {
+        "symptom": "weakness",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no bleeding"
+    ],
+    "findings": [
+      "Hb 10"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "1 tablet",
+        "frequency": "three times daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "ORS",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": null,
+        "duration": null,
+        "instructions": "after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid fried food"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 322,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.62
+  },
+  "complaint_guard": []
+}

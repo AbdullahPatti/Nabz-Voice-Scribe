@@ -88,8 +88,10 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | train/test overlap audit (`audit_overlap.py`) | done: no clip near-duplicated (3-gram Jaccard max 0.10, longest shared run 5 words); 38/39 answer-key medicine+strength pairs occur in training notes (shared drug list) |
 | app pipeline on the PC (CPU llama-server, nn-0.8b-clean Q4_0) | done: dict_01 in 6.3 s (ASR pair 3.3 s, note 3.0 s, 93 tokens); `note_input` option added for single-input models |
 | baselines: stock 0.8B / 2B on ft transcripts (`small-ft`), stock 4B with both transcripts (`pair`) | queued |
-| choose on Hadi; GGUF Q4_0; test once via llama-server (`eval_nabznote_gguf.py`) | todo |
-| on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | todo |
+| choose on Hadi; GGUF Q4_0; test once via llama-server (`eval_nabznote_gguf.py`) | done 5 Dec: nn-0.8b-dual chosen; test 50% medicines vs 42% 4B Q4_0, 0 wrong unflagged, ~4 s vs ~58 s per note on the phone (est.); negatives 50% vs 69% (RUN_NOTES) |
+| +lex (grammar-constrained drug names) | done: loses on dev (35% vs 46%), dropped; Risac -> Risperdal example |
+| complaint guard in the gate | done: in scoring and the app |
+| on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | done on the PC (5.8-6.3 s per dictation, CPU); phone_bundle/nabz/ restaged with the app and nabz-note-0.8b-q4_0.gguf; phone run needs the user |
 | native Android APK | blocked: SDK licences must be accepted by the user |
 | paper draft (`paper/main.tex`, `paper/refs.bib`) | started |
 

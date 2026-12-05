@@ -1,0 +1,65 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "witness": "مرت 45 ساہ ایک افتے سے کھانسی پیلا بلگم اور حلکہ بھار سامس میں خورتا سینی کی دیان کی دائیں تلاف حواظ آڈی ہے اگو مینتن چیسو پچیس دین میں دو بات پانچ دین کھانسی کا سیڈف دو چھامش دین میں تین بار سیگریٹ بنگرنیای چیکس چیسٹ ایک سیڈ کروالے",
+  "raw": "P male 45\nC shortness of breath|-\nC sputum|-\nC cough|1 week\nM Augmentin|625|2 puffs|twice daily|5 days|-\nM Cipro|5|2 teaspoons|three times daily|-|-\nI ultrasound\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      },
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "5",
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 293,
+    "prompt_ms": 133.406,
+    "prompt_per_token_ms": 0.45531058020477816,
+    "prompt_per_second": 2196.303014856903,
+    "predicted_n": 68,
+    "predicted_ms": 1117.515,
+    "predicted_per_token_ms": 16.679328358208956,
+    "predicted_per_second": 59.95445251294166
+  }
+}

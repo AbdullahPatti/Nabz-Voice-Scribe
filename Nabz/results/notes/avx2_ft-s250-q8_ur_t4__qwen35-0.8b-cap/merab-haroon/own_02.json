@@ -1,0 +1,65 @@
+{
+  "transcript": "9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"coughing\",\n      \"duration\": \"0 days\"\n    },\n    {\n      \"symptom\": \"breathing problem\",\n      \"duration\": \"0 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"penadol bandarilis fever\"\n  ],\n  \"allergies\": [\n    \"wansolv to water gargals, 3 din\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"carbimaxe\",\n      \"strength\": \"kam back\",\n      \"dose\": \"0 days\",\n      \"frequency\": \"0 days\",\n      \"duration\": \"0 days\",\n      \"instructions\": \"0 days\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"penadol bandarilis fever\"\n  ],\n  \"investigations_ordered\": [\n    \"0 days\"\n  ],\n  \"advice\": [\n    \"0 days\"\n  ],\n  \"follow_up\": \"0 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "coughing",
+        "duration": "0 days"
+      },
+      {
+        "symptom": "breathing problem",
+        "duration": "0 days"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "penadol bandarilis fever"
+    ],
+    "allergies": [
+      "wansolv to water gargals, 3 din"
+    ],
+    "medications": [
+      {
+        "name": "carbimaxe",
+        "strength": "kam back",
+        "dose": "0 days",
+        "frequency": "0 days",
+        "duration": "0 days",
+        "instructions": "0 days"
+      }
+    ],
+    "drugs_to_avoid": [
+      "penadol bandarilis fever"
+    ],
+    "investigations_ordered": [
+      "0 days"
+    ],
+    "advice": [
+      "0 days"
+    ],
+    "follow_up": "0 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 73,
+    "prompt_ms": 32.73,
+    "prompt_per_token_ms": 0.44835616438356163,
+    "prompt_per_second": 2230.3696914146044,
+    "predicted_n": 333,
+    "predicted_ms": 2232.597,
+    "predicted_per_token_ms": 6.724689759036146,
+    "predicted_per_second": 148.70574492396074
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "transcript": "خطوون چونتی سال، تین دین سے بخوا ہے جسم میں درد، اور آنکھوں کے پیچھے درد، پیٹلس پچانوے ہزار ہے کہ ہی سے خون نہیں آرہا، صرف پنے دول دو گلی، دین میں تین بات، بروفین بلکل نہیں لینہ، دیسپرین بھی نہیں، پانی زیادہ پیئے، کال خون کا ٹنس دبارہ کر مانا ہے،",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"body pain\", \"duration\": \"3 days\"},\n    {\"symptom\": \"pain behind eyes\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no bleeding\",\n    \"no aspirin\",\n    \"no ibuprofen\"\n  ],\n  \"findings\": [\n    \"blood pressure 120/80\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink more water\"\n  ],\n  \"follow_up\": \"not mentioned\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "body pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain behind eyes",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no bleeding",
+      "no aspirin",
+      "no ibuprofen"
+    ],
+    "findings": [
+      "blood pressure 120/80"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink more water"
+    ],
+    "follow_up": "not mentioned"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 117,
+    "prompt_ms": 73.924,
+    "prompt_per_token_ms": 0.6318290598290599,
+    "prompt_per_second": 1582.706563497646,
+    "predicted_n": 193,
+    "predicted_ms": 2296.009,
+    "predicted_per_token_ms": 11.958380208333333,
+    "predicted_per_second": 83.62336558785266
+  },
+  "complaint_guard": []
+}

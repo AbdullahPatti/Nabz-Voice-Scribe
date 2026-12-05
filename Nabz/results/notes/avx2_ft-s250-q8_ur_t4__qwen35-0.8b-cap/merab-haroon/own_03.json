@@ -1,0 +1,102 @@
+{
+  "transcript": "Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no vomiting\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no problem\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"5 years\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no cough\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no fever\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no weight loss\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no night sweats\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no drenching\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"no fatigue\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"BP 140/90\",\n    \"no problem\",\n    \"5 saal\",\n    \"no vomiting\",\n    \"Pranadol 1000 injured\",\n    \"Erythrola sold\",\n    \"Depet check again after 1 week\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"1000\",\n      \"frequency\": \"1 day\",\n      \"duration\": \"1 week\",\n      \"instructions\": \"taken\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Erythrola\"\n  ],\n  \"investigations_ordered\": [\n    \"Depet check again after 1 week\"\n  ],\n  \"advice\": [\n    \"No problem\",\n    \"5 saal\",\n    \"No vomiting\",\n    \"Pranadol 1000 injured\",\n    \"Erythrola sold\",\n    \"Depet check again after 1 week\"\n  ],\n  \"follow_up\": \"Depet check again after 1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no vomiting",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no problem",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "5 years",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no fever",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no weight loss",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no night sweats",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no drenching",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "no fatigue",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "BP 140/90",
+      "no problem",
+      "5 saal",
+      "no vomiting",
+      "Pranadol 1000 injured",
+      "Erythrola sold",
+      "Depet check again after 1 week"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "1000",
+        "frequency": "1 day",
+        "duration": "1 week",
+        "instructions": "taken"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Erythrola"
+    ],
+    "investigations_ordered": [
+      "Depet check again after 1 week"
+    ],
+    "advice": [
+      "No problem",
+      "5 saal",
+      "No vomiting",
+      "Pranadol 1000 injured",
+      "Erythrola sold",
+      "Depet check again after 1 week"
+    ],
+    "follow_up": "Depet check again after 1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 80,
+    "prompt_ms": 42.659,
+    "prompt_per_token_ms": 0.5332375,
+    "prompt_per_second": 1875.3369746126257,
+    "predicted_n": 613,
+    "predicted_ms": 3269.235,
+    "predicted_per_token_ms": 5.341887254901961,
+    "predicted_per_second": 187.19975774148995
+  }
+}

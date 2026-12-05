@@ -1,0 +1,52 @@
+{
+  "transcript": "بیرد بائیش سال رات کو سانسی تکی فر سینے سے سیٹی کی یہ واضاتی ہے کہ بھر آٹ ہندی ہے وہ خار نہیں ونٹولی نے نحیلہ رضرورت پر دو پف دنے چار دمسی زیادہ نہیں رات کو زیٹیک ایک گولی دولوں دونے سے بچھیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 month\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 month\"},\n    {\"symptom\": \"wheezing\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no chest pain\",\n    \"no shortness of breath\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take 2 tablets of Zofran at night\",\n    \"take 2 tablets of Dolo 650 at night\"\n  ],\"follow_up\": \"in 1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "wheezing",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no chest pain",
+      "no shortness of breath"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take 2 tablets of Zofran at night",
+      "take 2 tablets of Dolo 650 at night"
+    ],
+    "follow_up": "in 1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 93,
+    "prompt_ms": 66.909,
+    "prompt_per_token_ms": 0.7194516129032259,
+    "prompt_per_second": 1389.947540689593,
+    "predicted_n": 227,
+    "predicted_ms": 2597.16,
+    "predicted_per_token_ms": 11.491858407079645,
+    "predicted_per_second": 87.01812749310785
+  },
+  "complaint_guard": []
+}

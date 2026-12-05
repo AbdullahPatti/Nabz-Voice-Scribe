@@ -1,0 +1,50 @@
+{
+  "transcript": "Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.",
+  "witness": "ویمان ویمان ویمان ویمان ویمان ویمان",
+  "raw": "P female 45\nC vomiting|-\nC constipation|-\nN runny nose\nF BP 140/90\nM Panadol|20|10 ml|as needed|1 week|when fever\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "vomiting",
+        "duration": null
+      },
+      {
+        "symptom": "constipation",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no runny nose"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": "20",
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 150,
+    "predicted_n": 59,
+    "gpu_wall_s": 0.57
+  },
+  "complaint_guard": []
+}

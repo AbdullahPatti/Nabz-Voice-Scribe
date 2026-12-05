@@ -1,0 +1,59 @@
+{
+  "transcript": "Khatoon, 14 saal. 3 din se bukhar jism mein dard aur aankhone ke petye dard. Platelets 95 1000 hai. Bukharin se humni aara hai. Serafx panadol do goli din mein teen baar. Brufolone lena. Disprin bhi nahi. Paani zyada piyein. Kal mun ka test baad raat kharwa na hai.",
+  "witness": "حاتوم چونٹے ساڑ تین دن سے بہا ہار جسم میں درد پر آنکھوں کے پیچھے درد لیٹلیرس ٹائنٹی فائف ٹاؤزن ہے کہیں سے ہمی آرہا سیراف پیناڈول دو گولی دن میں ٹین بار بروفل نے لینے دیسپرن بھی نہیں پانی زیادہ پی ہیں کل ہوں کا کس دوبارہ کروانہ ہے",
+  "raw": "P female 14\nC fever|3 days\nC ear pain|-\nC skin rash|-\nF platelets 95,000\nM Panadol|-|2 tablets|three times daily|-|-\nX Disprin\nD drink plenty of water\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 14
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "ear pain",
+        "duration": null
+      },
+      {
+        "symptom": "skin rash",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Disprin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 284,
+    "prompt_ms": 164.455,
+    "prompt_per_token_ms": 0.5790669014084507,
+    "prompt_per_second": 1726.916177677784,
+    "predicted_n": 63,
+    "predicted_ms": 1010.03,
+    "predicted_per_token_ms": 16.2908064516129,
+    "predicted_per_second": 61.38431531736681
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"dard\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"candai\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"gala\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"ulti\",\n      \"duration\": \"not said\"\n    },\n    {\n      \"symptom\": \"dast\",\n      \"duration\": \"not said\"\n    },\n    {\n      \"symptom\": \"typhoid\",\n      \"duration\": \"not said\"\n    },\n    {\n      \"symptom\": \"cefspositi\",\n      \"duration\": \"after\"\n    },\n    {\n      \"symptom\": \"eziumx\",\n      \"duration\": \"500 mg daily\"\n    },\n    {\n      \"symptom\": \"panadol\",\n      \"duration\": \"5 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar\",\n    \"ulti\",\n    \"dast\"\n  ],\n  \"findings\": [\n    \"5 days\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"500 mg daily\",\n      \"frequency\": \"once daily\",\n      \"duration\": \"5 days\",\n      \"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid antibiotics\",\n    \"avoid aspirin\",\n    \"avoid antacids\",\n    \"avoid antihistamines\",\n    \"avoid antihypertensives\",\n    \"avoid antipsychotics\",\n    \"avoid anticholinergics\",\n    \"avoid antihistamines\",\n    \"avoid antihypertensives\",\n    \"avoid antipsychotics\"\n  ],\n  \"follow_up\": \"5 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "bukhar",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "dard",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "candai",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "gala",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "ulti",
+        "duration": "not said"
+      },
+      {
+        "symptom": "dast",
+        "duration": "not said"
+      },
+      {
+        "symptom": "typhoid",
+        "duration": "not said"
+      },
+      {
+        "symptom": "cefspositi",
+        "duration": "after"
+      },
+      {
+        "symptom": "eziumx",
+        "duration": "500 mg daily"
+      },
+      {
+        "symptom": "panadol",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "bukhar",
+      "ulti",
+      "dast"
+    ],
+    "findings": [
+      "5 days"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "500 mg daily",
+        "frequency": "once daily",
+        "duration": "5 days",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid antibiotics",
+      "avoid aspirin",
+      "avoid antacids",
+      "avoid antihistamines",
+      "avoid antihypertensives",
+      "avoid antipsychotics",
+      "avoid anticholinergics",
+      "avoid antihistamines",
+      "avoid antihypertensives",
+      "avoid antipsychotics"
+    ],
+    "follow_up": "5 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 134,
+    "prompt_ms": 31.904,
+    "prompt_per_token_ms": 0.23808955223880596,
+    "prompt_per_second": 4200.100300902708,
+    "predicted_n": 559,
+    "predicted_ms": 2556.571,
+    "predicted_per_token_ms": 4.581668458781362,
+    "predicted_per_second": 218.26110051314828
+  }
+}

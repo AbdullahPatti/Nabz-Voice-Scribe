@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "witness": "مارض بائیس آل رات کو ساتھ کی تقلیف اور سیننے سے سیٹی کی آس آتی ہے کہ براہد ہون دیگے بخار نہیں ویلنٹولی انہیلر ضرورت پر دو پف دین میں چارد فاصر زیادہ نہیں رات کو رٹک ایک گولی دول ہور دوے سے بچے",
+  "raw": "P male 22\nC shortness of breath|-\nN fever\nM Valproate|-|2 puffs|twice daily|1 week|-\nM Erythrocin|-|1 tablet|as needed|-|-\nX Daktarin\nD drink plenty of water",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Valproate",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Erythrocin",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Daktarin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 251,
+    "prompt_ms": 157.045,
+    "prompt_per_token_ms": 0.6256772908366534,
+    "prompt_per_second": 1598.2680123531472,
+    "predicted_n": 60,
+    "predicted_ms": 1027.376,
+    "predicted_per_token_ms": 17.41315254237288,
+    "predicted_per_second": 57.42785504041363
+  },
+  "complaint_guard": []
+}

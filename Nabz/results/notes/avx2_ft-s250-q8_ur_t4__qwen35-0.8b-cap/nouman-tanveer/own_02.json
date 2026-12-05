@@ -1,0 +1,97 @@
+{
+  "transcript": "Man, 35 years. Solu-Cortan fever for 2 days. No cough. No breathing problems. Panadolvan deres fever. Worms hot water goli golias, 3 times a day. Come back, if not better, in 3 days.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"breathing problems\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"worsening\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"night sweats\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"weight loss\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"fatigue\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"vomiting\",\n      \"duration\": \"none\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"no cough\",\n    \"no breathing problems\",\n    \"panadolvan deres fever\",\n    \"worms hot water goli golias\",\n    \"3 times a day\",\n    \"come back\",\n    \"if not better\",\n    \"in 3 days\"\n  ],\n  \"findings\": [\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"continue with current treatment\",\n    \"monitor for worsening symptoms\",\n    \"consult with doctor if symptoms persist\"\n  ],\n  \"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "cough",
+        "duration": "none"
+      },
+      {
+        "symptom": "breathing problems",
+        "duration": "none"
+      },
+      {
+        "symptom": "pain",
+        "duration": "none"
+      },
+      {
+        "symptom": "worsening",
+        "duration": "none"
+      },
+      {
+        "symptom": "night sweats",
+        "duration": "none"
+      },
+      {
+        "symptom": "weight loss",
+        "duration": "none"
+      },
+      {
+        "symptom": "fatigue",
+        "duration": "none"
+      },
+      {
+        "symptom": "nausea",
+        "duration": "none"
+      },
+      {
+        "symptom": "vomiting",
+        "duration": "none"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "no cough",
+      "no breathing problems",
+      "panadolvan deres fever",
+      "worms hot water goli golias",
+      "3 times a day",
+      "come back",
+      "if not better",
+      "in 3 days"
+    ],
+    "findings": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "continue with current treatment",
+      "monitor for worsening symptoms",
+      "consult with doctor if symptoms persist"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 74,
+    "prompt_ms": 28.707,
+    "prompt_per_token_ms": 0.3879324324324324,
+    "prompt_per_second": 2577.7684885219633,
+    "predicted_n": 516,
+    "predicted_ms": 2386.798,
+    "predicted_per_token_ms": 4.63455922330097,
+    "predicted_per_second": 215.77024951420273
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "transcript": "Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein.\nGah, Gah.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dust\",\n      \"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"blood\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"weight\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"dizziness\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"none\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"dust\",\n    \"blood\",\n    \"pain\",\n    \"fever\",\n    \"weight\",\n    \"dizziness\",\n    \"nausea\",\n    \"headache\"\n  ],\n  \"findings\": [\n    \"hard\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\",\n    \"thoraan\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Acyclovir\",\n      \"strength\": \"625\",\n      \"dose\": \"daily\",\n      \"frequency\": \"once daily\",\n      \"duration\": \"1 week\",\n      \"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Dastimex\",\n      \"strength\": \"none\",\n      \"dose\": \"none\",\n      \"frequency\": \"none\",\n      \"duration\": \"none\",\n      \"instructions\": \"none\"\n    },\n    {\n      \"name\": \"Flagyl\",\n      \"strength\": \"400\",\n      \"dose\": \"400\",\n      \"frequency\": \"once daily\",\n      \"duration\": \"1 week\",\n      \"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Toforan\",\n      \"strength\": \"none\",\n      \"dose\": \"none\",\n      \"frequency\": \"none\",\n      \"duration\": \"none\",\n      \"instructions\": \"none\"\n    },\n    {\n      \"name\": \"Tali\",\n      \"strength\": \"none\",\n      \"dose\": \"none\",\n      \"frequency\": \"none\",\n      \"duration\": \"none\",\n      \"instructions\": \"none\"\n    },\n    {\n      \"name\": \"Gah\",\n      \"strength\": \"none\",\n      \"dose\": \"none\",\n      \"frequency\": \"none\",\n      \"duration\": \"none\",\n      \"instructions\": \"none\"\n",
+  "note": null,
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 142,
+    "prompt_ms": 32.004,
+    "prompt_per_token_ms": 0.22538028169014082,
+    "prompt_per_second": 4436.945381827271,
+    "predicted_n": 800,
+    "predicted_ms": 3337.213,
+    "predicted_per_token_ms": 4.176737171464331,
+    "predicted_per_second": 239.4213375052776
+  }
+}

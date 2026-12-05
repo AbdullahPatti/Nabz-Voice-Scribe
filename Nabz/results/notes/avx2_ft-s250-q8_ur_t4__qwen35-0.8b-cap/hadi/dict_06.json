@@ -1,0 +1,16 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Percopra jalan hoti hai\",\n      \"duration\": \"30 saal\"\n    },\n    {\n      \"symptom\": \"Kharish baad zyada kaan dikharti\",\n      \"duration\": \"Kharish baad zyada kaan dikharti\"\n    },\n    {\n      \"symptom\": \"Dicveran deni\",\n      \"duration\": \"Dicveran deni\"\n    },\n    {\n      \"symptom\": \"Ulti nahi\",\n      \"duration\": \"Ulti nahi\"\n    },\n    {\n      \"symptom\": \"Vazan kam nahi waqt\",\n      \"duration\": \"Vazan kam nahi waqt\"\n    },\n    {\n      \"symptom\": \"Risac 20 subah khali pait, do aath ko\",\n      \"duration\": \"Risac 20 subah khali pait, do aath ko\"\n    },\n    {\n      \"symptom\": \"Gaviscon ke do chamach chakkar\",\n      \"duration\": \"Gaviscon ke do chamach chakkar\"\n    },\n    {\n      \"symptom\": \"Mixte kam karein\",\n      \"duration\": \"Mixte kam karein\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Percopra jalan hoti hai\",\n    \"Kharish baad zyada kaan dikharti\",\n    \"Dicveran deni\",\n    \"Ulti nahi\",\n    \"Vazan kam nahi waqt\",\n    \"Risac 20 subah khali pait, do aath ko\",\n    \"Gaviscon ke do chamach chakkar\",\n    \"Mixte kam karein\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Dicveran\",\n      \"strength\": \"Dicveran deni\",\n      \"dose\": \"Dicveran deni\",\n      \"frequency\": \"Dicveran deni\",\"duration\": \"Dicveran deni\",\"instructions\": \"Dicveran deni\"\n    },\n    {\n      \"name\": \"Gaviscon\",\n      \"strength\": \"Gaviscon ke do chamach chakkar\",\n      \"dose\": \"Gaviscon ke do chamach chakkar\",\n      \"frequency\": \"Gaviscon ke do chamach chakkar\",\n      \"duration\": \"Gaviscon ke do chamach chakkar\",\n      \"instructions\": \"Gaviscon ke do chamach chakkar\"\n    },\n    {\n      \"name\": \"Mixte\",\n      \"strength\": \"Mixte kam karein\",\n      \"dose\": \"Mixte kam karein\",\n      \"frequency\": \"Mixte kam karein\",\n      \"duration\": \"Mixte kam karein\",\n      \"instructions\": \"Mixte kam karein\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Risac\"\n  ],\n  \"investigations_ordered\": [\n    \"Percopra jalan hoti hai\",\n    \"Kharish",
+  "note": null,
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 100,
+    "prompt_ms": 30.735,
+    "prompt_per_token_ms": 0.30735,
+    "prompt_per_second": 3253.619651862697,
+    "predicted_n": 800,
+    "predicted_ms": 3239.34,
+    "predicted_per_token_ms": 4.054242803504381,
+    "predicted_per_second": 246.65518284588833
+  }
+}

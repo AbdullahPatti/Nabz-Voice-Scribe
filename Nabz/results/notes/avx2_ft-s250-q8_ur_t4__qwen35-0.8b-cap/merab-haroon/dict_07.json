@@ -1,0 +1,87 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"khansi\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"balgham\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"halka bukhar\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"saans mein phoolta seene pet dexam ke dain\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"talaft hawa zaroorat hai\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"Augmentin 625\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"5 din khansi kar seeraf do chamach din mein teen baar\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"Cigarette band karniye check up\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"Crest X-ray karwa lein\",\n      \"duration\": \"1 day\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Crest X-ray\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"2 days\",\n      \"frequency\": \"2 times\",\n      \"duration\": \"5 days\",\n      \"instructions\": \"Do baar\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Cigarette\"\n  ],\n  \"investigations_ordered\": [\n    \"Crest X-ray\"\n  ],\n  \"advice\": [\n    \"Check up\"\n  ],\n  \"follow_up\": \"1 day\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "khansi",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "balgham",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "halka bukhar",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "saans mein phoolta seene pet dexam ke dain",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "talaft hawa zaroorat hai",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "Augmentin 625",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "5 din khansi kar seeraf do chamach din mein teen baar",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "Cigarette band karniye check up",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "Crest X-ray karwa lein",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "Crest X-ray"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 days",
+        "frequency": "2 times",
+        "duration": "5 days",
+        "instructions": "Do baar"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Cigarette"
+    ],
+    "investigations_ordered": [
+      "Crest X-ray"
+    ],
+    "advice": [
+      "Check up"
+    ],
+    "follow_up": "1 day"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 116,
+    "prompt_ms": 34.853,
+    "prompt_per_token_ms": 0.30045689655172414,
+    "prompt_per_second": 3328.264424870169,
+    "predicted_n": 520,
+    "predicted_ms": 2730.632,
+    "predicted_per_token_ms": 5.261333333333334,
+    "predicted_per_second": 190.0658895083629
+  }
+}

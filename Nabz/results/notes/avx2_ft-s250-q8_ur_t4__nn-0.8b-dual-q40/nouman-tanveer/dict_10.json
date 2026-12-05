@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "witness": "خاتور آٹھتی سال، صرف فولو اپ کے لئے آئی ہے پیشلی دفا سے کوئی جیش نہیں ہوا کوئی سیڈیفک نہیں بخور نہیں کنسی نہیں پینس لیلی سے ایلڈ جی ہے اس لیے اقتھا مٹین نہیں دینی زرٹیک آدیگولی رات کو دست دین ایک مہین نے بات دکھائیں",
+  "raw": "P female 38\nC fever|-\nN skin rash\nN chest pain\nA Penicillin\nM Zyrtec|-|half tablet|at night|10 days|-\nX Ativan\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no skin rash",
+      "no chest pain"
+    ],
+    "findings": [],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "at night",
+        "duration": "10 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Ativan"
+    ],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 269,
+    "prompt_ms": 285.517,
+    "prompt_per_token_ms": 1.0614014869888475,
+    "prompt_per_second": 942.1505549581987,
+    "predicted_n": 50,
+    "predicted_ms": 841.396,
+    "predicted_per_token_ms": 17.17134693877551,
+    "predicted_per_second": 58.23654973401348
+  }
+}
