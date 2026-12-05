@@ -1,0 +1,74 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"3 days\"\n    }\n  ],\n  \"negatives\": [\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no melena\",\n    \"no hematemesis\",\n    \"no melena\",\n    \"no hematemesis\",\n    \"no melena\",\n    \"no hematemesis\",\n    \"no melena\"\n  ],\n  \"findings\": [\n    \"platelet count 95,000\",\n    \"low platelet count\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"serc\",\n      \"strength\": \"paradol\",\n      \"dose\": \"3 pills daily\",\"frequency\": \"daily\",\"duration\": \"3 days\",\"instructions\": \"take 3 pills daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"profen\",\n    \"disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"califone test\"\n  ],\n  \"advice\": [\n    \"take 3 pills of serc daily\",\n    \"do not take profen\",\n    \"do not take disprin\",\n    \"drink plenty of water\",\n    \"califone test shows fever\"\n  ],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "abdominal pain",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no melena",
+      "no hematemesis",
+      "no melena",
+      "no hematemesis",
+      "no melena",
+      "no hematemesis",
+      "no melena"
+    ],
+    "findings": [
+      "platelet count 95,000",
+      "low platelet count"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "serc",
+        "strength": "paradol",
+        "dose": "3 pills daily",
+        "frequency": "daily",
+        "duration": "3 days",
+        "instructions": "take 3 pills daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "profen",
+      "disprin"
+    ],
+    "investigations_ordered": [
+      "califone test"
+    ],
+    "advice": [
+      "take 3 pills of serc daily",
+      "do not take profen",
+      "do not take disprin",
+      "drink plenty of water",
+      "califone test shows fever"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 114,
+    "prompt_ms": 60.429,
+    "prompt_per_token_ms": 0.5300789473684211,
+    "prompt_per_second": 1886.511443181254,
+    "predicted_n": 392,
+    "predicted_ms": 2757.57,
+    "predicted_per_token_ms": 7.052608695652174,
+    "predicted_per_second": 141.7915048394057
+  },
+  "complaint_guard": []
+}

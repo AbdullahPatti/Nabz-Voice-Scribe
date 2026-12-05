@@ -1,0 +1,60 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"khansi\",\n      \"duration\": \"1 hafte\"\n    },\n    {\n      \"symptom\": \"pila balgham\",\n      \"duration\": \"raat do chamach\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar saans nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"fulta sinegi dain\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"din mein do baar\",\"frequency\": \"5 din khansi raat do chamach din mein teen baar\",\"duration\": \"5 din\",\"instructions\": \"Cigarette band karni hai\"}\n  ],\n  \"drugs_to_avoid\": [\n    \"Cigarette\"\n  ],\n  \"investigations_ordered\": [\n    \"Cbc test check karwa lein\"\n  ],\n  \"advice\": [\n    \"Cigarette band karni hai\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "khansi",
+        "duration": "1 hafte"
+      },
+      {
+        "symptom": "pila balgham",
+        "duration": "raat do chamach"
+      }
+    ],
+    "negatives": [
+      "bukhar saans nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "fulta sinegi dain"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "din mein do baar",
+        "frequency": "5 din khansi raat do chamach din mein teen baar",
+        "duration": "5 din",
+        "instructions": "Cigarette band karni hai"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Cigarette"
+    ],
+    "investigations_ordered": [
+      "Cbc test check karwa lein"
+    ],
+    "advice": [
+      "Cigarette band karni hai"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 60.703,
+    "prompt_per_token_ms": 0.5468738738738739,
+    "prompt_per_second": 1828.5751939772335,
+    "predicted_n": 315,
+    "predicted_ms": 2188.429,
+    "predicted_per_token_ms": 6.969519108280255,
+    "predicted_per_second": 143.48192242014704
+  },
+  "complaint_guard": []
+}

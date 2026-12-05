@@ -1,0 +1,84 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 44\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"1 night\"},\n    {\"symptom\": \"no appetite\", \"duration\": \"1 night\"},\n    {\"symptom\": \"thirst\", \"duration\": \"1 night\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"hemoglobin 10\"\n  ],\n  \"allergies\": [\n    \"no known drug allergies\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Glastrofax\",\n      \"strength\": \"400\",\n      \"dose\": \"three times daily for 5 days\",\"frequency\": \"3 times daily\",\n      \"duration\": \"5 days\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Dulcolax\",\n      \"strength\": null,\"dose\": null,\"frequency\": null,\"duration\": null,\"instructions\": \"take if needed\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Quadroxeras\"\n  ],\n  \"investigations_ordered\": [\n    \"Quadroxeras\"\n  ],\n  \"advice\": [\n    \"drink plenty of fluids\",\n    \"avoid spicy food\",\n    \"avoid cold drinks\",\n    \"avoid alcohol\",\n    \"avoid smoking\",\n    \"avoid caffeine\",\n    \"avoid stress\",\n    \"avoid heavy lifting\",\n    \"avoid driving\",\n    \"avoid swimming\"\n  ],\"follow_up\": \"return if symptoms do not improve\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "1 night"
+      },
+      {
+        "symptom": "no appetite",
+        "duration": "1 night"
+      },
+      {
+        "symptom": "thirst",
+        "duration": "1 night"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "hemoglobin 10"
+    ],
+    "allergies": [
+      "no known drug allergies"
+    ],
+    "medications": [
+      {
+        "name": "Glastrofax",
+        "strength": "400",
+        "dose": "three times daily for 5 days",
+        "frequency": "3 times daily",
+        "duration": "5 days",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Dulcolax",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take if needed"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Quadroxeras"
+    ],
+    "investigations_ordered": [
+      "Quadroxeras"
+    ],
+    "advice": [
+      "drink plenty of fluids",
+      "avoid spicy food",
+      "avoid cold drinks",
+      "avoid alcohol",
+      "avoid smoking",
+      "avoid caffeine",
+      "avoid stress",
+      "avoid heavy lifting",
+      "avoid driving",
+      "avoid swimming"
+    ],
+    "follow_up": "return if symptoms do not improve"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 127,
+    "prompt_ms": 74.426,
+    "prompt_per_token_ms": 0.5860314960629921,
+    "prompt_per_second": 1706.392927202859,
+    "predicted_n": 401,
+    "predicted_ms": 4472.039,
+    "predicted_per_token_ms": 11.180097499999999,
+    "predicted_per_second": 89.4446582420234
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

@@ -1,0 +1,55 @@
+{
+  "transcript": "A: Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.\nB: خاتون پچپل سال آج بیپی ایک سو ساتھ اور سو آیا ہے سر بھاری رہتا ہے چکل نہیں آتے سینے میں درد نہیں ہے نو رکھ فائف رات کو ایک گلی شروع کر دی ہے نمکم کرنا ہے دو ہفتے بات بیپی دبارا چکر میں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"chronic\"\n    }\n  ],\n  \"negatives\": [\n    \"dizziness\",\n    \"chest pain\"\n  ],\n  \"findings\": [\n    \"BP 118/100\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorak\",\n      \"strength\": \"5\",\n      \"dose\": \"nightly\",\"frequency\": \"once daily\",\"duration\": \"2 weeks\",\"instructions\": \"start after 2 weeks\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"salt\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"follow up in 2 weeks\"\n  ],\"follow_up\": \"2 weeks\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "chronic"
+      }
+    ],
+    "negatives": [
+      "dizziness",
+      "chest pain"
+    ],
+    "findings": [
+      "BP 118/100"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorak",
+        "strength": "5",
+        "dose": "nightly",
+        "frequency": "once daily",
+        "duration": "2 weeks",
+        "instructions": "start after 2 weeks"
+      }
+    ],
+    "drugs_to_avoid": [
+      "salt"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt intake",
+      "follow up in 2 weeks"
+    ],
+    "follow_up": "2 weeks"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 184,
+    "prompt_ms": 89.357,
+    "prompt_per_token_ms": 0.48563586956521737,
+    "prompt_per_second": 2059.155969873653,
+    "predicted_n": 251,
+    "predicted_ms": 2975.495,
+    "predicted_per_token_ms": 11.90198,
+    "predicted_per_second": 84.01963370800489
+  },
+  "complaint_guard": []
+}

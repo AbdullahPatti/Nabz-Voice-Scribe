@@ -87,7 +87,8 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | train + eval nn-0.8b-clean, nn-0.8b-dual, nn-0.8b-single, nn-2b-dual | clean done; dual stalled at bs 8 (GPU memory), restarted bs 4 x accum 4 (`dl/queue_nabznote2.sh`); single, 2B queued |
 | train/test overlap audit (`audit_overlap.py`) | done: no clip near-duplicated (3-gram Jaccard max 0.10, longest shared run 5 words); 38/39 answer-key medicine+strength pairs occur in training notes (shared drug list) |
 | app pipeline on the PC (CPU llama-server, nn-0.8b-clean Q4_0) | done: dict_01 in 6.3 s (ASR pair 3.3 s, note 3.0 s, 93 tokens); `note_input` option added for single-input models |
-| baselines: stock 0.8B / 2B on ft transcripts (`small-ft`), stock 4B with both transcripts (`pair`) | queued |
+| baselines: stock 0.8B / 2B on ft transcripts (`small-ft`), stock 4B with both transcripts (`pair`) | done 5 Dec: stock 2B is level with Nabz-Note on test (54% vs 50% medicines, fewer extras) but p90 30 s on the phone; 4B + witness no gain on medicines (RUN_NOTES) |
+| negatives error analysis; post-hoc negative recovery | done: deficit is the model dropping negatives it was given; recovery dropped (no effect) |
 | choose on Hadi; GGUF Q4_0; test once via llama-server (`eval_nabznote_gguf.py`) | done 5 Dec: nn-0.8b-dual chosen; test 50% medicines vs 42% 4B Q4_0, 0 wrong unflagged, ~4 s vs ~58 s per note on the phone (est.); negatives 50% vs 69% (RUN_NOTES) |
 | +lex (grammar-constrained drug names) | done: loses on dev (35% vs 46%), dropped; Risac -> Risperdal example |
 | complaint guard in the gate | done: in scoring and the app |

@@ -1,0 +1,65 @@
+{
+  "transcript": "A: Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.\nB: مریز مرت اٹھائیس سال پہ اچن سے تیز وہ ہار ہے سردتر کمزوری بھی ہے کندہ راتن بوٹھانلک دیئے بھولٹی نہیں ہے دستوی نہیں ٹیفٹ کٹیس پوسٹے بایا ہے از میکس پانس رزانے گولی سات دن اور دولی دن میں تین بار جب وہ ہارو تین دن بات دبار آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 23\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"5 days\"},\n    {\"symptom\": \"headache\", \"duration\": \"5 days\"},\n    {\"symptom\": \"weakness\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"no chest pain\",\n    \"no vomiting\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [\n    \"pulse present\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Azamlac\",\n      \"strength\": \"5ml\",\n      \"dose\": \"once daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take on empty stomach when fever occurs\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"Paradal\",\n      \"Renqually\"\n    ],\"investigations_ordered\": [],\"advice\": [\n    \"take Paradal 2 tablets three times a day\",\n    \"take Renqually 7 days\",\n    \"if fever returns, repeat treatment for 3 days\"\n  ],\"follow_up\": \"return if symptoms recur\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "weakness",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no vomiting",
+      "no diarrhea"
+    ],
+    "findings": [
+      "pulse present"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Azamlac",
+        "strength": "5ml",
+        "dose": "once daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take on empty stomach when fever occurs"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Paradal",
+      "Renqually"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "take Paradal 2 tablets three times a day",
+      "take Renqually 7 days",
+      "if fever returns, repeat treatment for 3 days"
+    ],
+    "follow_up": "return if symptoms recur"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 505,
+    "prompt_ms": 352.593,
+    "prompt_per_token_ms": 0.6982039603960396,
+    "prompt_per_second": 1432.2462442532892,
+    "predicted_n": 306,
+    "predicted_ms": 3495.33,
+    "predicted_per_token_ms": 11.460098360655737,
+    "predicted_per_second": 87.25928596155441
+  }
+}

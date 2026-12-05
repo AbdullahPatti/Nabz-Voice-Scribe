@@ -1,0 +1,103 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"sneeze\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"night\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar\",\n    \"ulti\"\n  ],\n  \"findings\": [\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\"\n  ],\n  \"allergies\": [\n    \"none\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"daily\",\n      \"frequency\": \"daily\",\n      \"duration\": \"daily\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"none\"\n  ],\n  \"investigations_ordered\": [\n    \"none\"\n  ],\n  \"advice\": [\n    \"none\"\n  ],\"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "sneeze",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      },
+      {
+        "symptom": "cough",
+        "duration": "night"
+      }
+    ],
+    "negatives": [
+      "bukhar",
+      "ulti"
+    ],
+    "findings": [
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "daily",
+        "frequency": "daily",
+        "duration": "daily",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "none"
+    ],
+    "investigations_ordered": [
+      "none"
+    ],
+    "advice": [
+      "none"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 102,
+    "prompt_ms": 30.755,
+    "prompt_per_token_ms": 0.30151960784313725,
+    "prompt_per_second": 3316.5338969273294,
+    "predicted_n": 521,
+    "predicted_ms": 2442.285,
+    "predicted_per_token_ms": 4.6967019230769225,
+    "predicted_per_second": 212.91536409550895
+  },
+  "complaint_guard": []
+}

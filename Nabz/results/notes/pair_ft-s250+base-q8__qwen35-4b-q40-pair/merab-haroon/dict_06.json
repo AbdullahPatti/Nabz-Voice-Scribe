@@ -1,0 +1,56 @@
+{
+  "transcript": "A: Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.\nB: ہاتھون تیسہ پیٹھوں پڑھ جلے نوطیاں کھانے کے بات زیادہ کندی ہے کھٹے دی کاروں دے نے ڈکی نہیں وزن کم نہیں ہوا حرائیزک بی سبہ حالی پیٹھ دوبتے رات کو گیبز کون کے دوچھ مجھ شائر میں شکم کریں گے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"fever\",\n    \"weight loss\"\n  ],\n  \"findings\": [\n    \"HB 20\"\n  ],\n  \"allergies\": [\n    \"Candidate khacadri kaar\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Gaviscon\",\n      \"strength\": \"2 spoons\",\n      \"dose\": \"twice at night\",\"frequency\": \"twice daily\",\"duration\": \"2 weeks\",\"instructions\": \"take after Percopad Jalanofi\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Ivermectin\"\n  ],\"investigations_ordered\": [],\n  \"advice\": [\n    \"Avoid Ivermectin\"\n  ],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "fever",
+      "weight loss"
+    ],
+    "findings": [
+      "HB 20"
+    ],
+    "allergies": [
+      "Candidate khacadri kaar"
+    ],
+    "medications": [
+      {
+        "name": "Gaviscon",
+        "strength": "2 spoons",
+        "dose": "twice at night",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": "take after Percopad Jalanofi"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Ivermectin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Avoid Ivermectin"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 197,
+    "prompt_ms": 96.497,
+    "prompt_per_token_ms": 0.4898324873096447,
+    "prompt_per_second": 2041.5142439661338,
+    "predicted_n": 256,
+    "predicted_ms": 3042.833,
+    "predicted_per_token_ms": 11.93267843137255,
+    "predicted_per_second": 83.80348182105296
+  }
+}

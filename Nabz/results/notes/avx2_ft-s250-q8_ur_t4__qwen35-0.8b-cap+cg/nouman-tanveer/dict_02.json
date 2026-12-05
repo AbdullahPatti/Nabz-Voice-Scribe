@@ -1,0 +1,69 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar jism mein dard hai. HB 5. Aankh ho ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi aana. Serc paani do goli din mein teen baar. Brufen bilkul nahi lena. Disprin bhi nahi. Paani zyada piye. Kalofan ka test dobara karwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dard\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"piye dard\",\n      \"duration\": \"aankh ho ke\"\n    },\n    {\n      \"symptom\": \"platelets\",\n      \"duration\": \"95 hazaar hai\"\n    },\n    {\n      \"symptom\": \"khoon nahi aana\",\n      \"duration\": \"kaafi se\"\n    },\n    {\n      \"symptom\": \"serc paani do goli din mein teen baar\",\n      \"duration\": \"brufen bilkul nahi lena\"\n    },\n    {\n      \"symptom\": \"disprin bhi nahi\",\n      \"duration\": \"disprin bhi nahi\"\n    },\n    {\n      \"symptom\": \"paani zyada piye\",\n      \"duration\": \"kalofan ka test dobara karwana hai\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"platelets 95 hazaar hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"kalofan ka test dobara karwana hai\"\n  ],\n  \"advice\": [\n    \"paani zyada piye\"\n  ],\n  \"follow_up\": \"3 din se bukhar jism mein dard hai\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "dard",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "piye dard",
+        "duration": "aankh ho ke"
+      },
+      {
+        "symptom": "platelets",
+        "duration": "95 hazaar hai"
+      },
+      {
+        "symptom": "khoon nahi aana",
+        "duration": "kaafi se"
+      },
+      {
+        "symptom": "serc paani do goli din mein teen baar",
+        "duration": "brufen bilkul nahi lena"
+      },
+      {
+        "symptom": "disprin bhi nahi",
+        "duration": "disprin bhi nahi"
+      },
+      {
+        "symptom": "paani zyada piye",
+        "duration": "kalofan ka test dobara karwana hai"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "platelets 95 hazaar hai"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "kalofan ka test dobara karwana hai"
+    ],
+    "advice": [
+      "paani zyada piye"
+    ],
+    "follow_up": "3 din se bukhar jism mein dard hai"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 118,
+    "prompt_ms": 34.161,
+    "prompt_per_token_ms": 0.28950000000000004,
+    "prompt_per_second": 3454.2314335060446,
+    "predicted_n": 409,
+    "predicted_ms": 1928.727,
+    "predicted_per_token_ms": 4.727272058823529,
+    "predicted_per_second": 211.53849145057853
+  },
+  "complaint_guard": []
+}

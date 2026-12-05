@@ -1,0 +1,51 @@
+{
+  "transcript": "A: Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.\nB: مرد 50 ساتھ شوگر کا پر آنہ مریس نہار موش شوگر ایک سو اصیر کھانے گا دوستہ ساتھ پہلے گلوکو فیج پانس دین میں دو بار لے رہا تھا پلوکو فیجھا چاہد دین میں دو بار کھانے گے چاہد تھا تین مینے والا شوگر ٹیسٹ کروان ہے پیروں میں سون ہونہ نہیں ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"diabetes mellitus\",\n      \"duration\": \"11 years\"\n    }\n  ],\n  \"negatives\": [\n    \"no paramyx\"\n  ],\n  \"findings\": [\n    \"postprandial glucose 200 mg/dL\",\n    \"hemoglobin A1c 7%\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"500\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"7 days\",\"duration\": \"7 days\",\"instructions\": \"twice daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"glucose test\"\n  ],\n  \"advice\": [],\"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes mellitus",
+        "duration": "11 years"
+      }
+    ],
+    "negatives": [
+      "no paramyx"
+    ],
+    "findings": [
+      "postprandial glucose 200 mg/dL",
+      "hemoglobin A1c 7%"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "7 days",
+        "duration": "7 days",
+        "instructions": "twice daily"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "glucose test"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 228,
+    "prompt_ms": 93.832,
+    "prompt_per_token_ms": 0.41154385964912277,
+    "prompt_per_second": 2429.874669622304,
+    "predicted_n": 244,
+    "predicted_ms": 2964.72,
+    "predicted_per_token_ms": 12.200493827160493,
+    "predicted_per_second": 81.96389541002186
+  }
+}

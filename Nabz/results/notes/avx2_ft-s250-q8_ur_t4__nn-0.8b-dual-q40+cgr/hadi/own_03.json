@@ -1,0 +1,55 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "witness": "او رہت پنتالیس سال شام کے ٹیم ایٹے کے کفتے سے بیپی 140/90 ایسیٹ میں کوئی مسرہ نہیں ہی او نو علٹی اینا دول جب ضرورت پڑے اور نمگ کام کائیں بیپی ایک کفتے بعد پھر چیک کرویں",
+  "raw": "P female 45\nC common cold|-\nF BP 140/90\nM Novorapid|-|10 ml|as needed|-|when fever\nX Seretide\nI ultrasound\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "common cold",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Seretide"
+    ],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 240,
+    "prompt_ms": 379.632,
+    "prompt_per_token_ms": 1.5818,
+    "prompt_per_second": 632.1911746112024,
+    "predicted_n": 56,
+    "predicted_ms": 974.831,
+    "predicted_per_token_ms": 17.7242,
+    "predicted_per_second": 56.42003588314282
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

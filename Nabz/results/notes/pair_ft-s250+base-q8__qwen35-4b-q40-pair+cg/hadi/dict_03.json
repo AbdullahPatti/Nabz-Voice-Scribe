@@ -1,0 +1,66 @@
+{
+  "transcript": "A: Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.\nB: مر چارے سال کل رات لی دست لگے ہیں اٹھنوں دفع ہو چکے ہیں دست میں ہون نہیں ہے جس میں پانی کی قمی ہے ہر دست کے بعد ویرس کے اگلاس رجل چار سدین میں 3 بار 5 دن دور طلیوی چیزیں بان دگر بشاب کام ہو جی تو فورا نواپیز ہیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 44\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"1 night\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\",\n    \"no blood in stool\"\n  ],\n  \"findings\": [\n    \"dehydration\",\n    \"hemoglobin 10\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glastrofax\",\n      \"strength\": \"400\",\n      \"dose\": \"three times daily for 5 days\",\"frequency\": \"3 times/day\",\n      \"duration\": \"5 days\",\"instructions\": \"continue for 5 days\"\n    },\n    {\n      \"name\": \"Dulcolax\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"stop taking other things\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Dagrabexaxab\"\n  ],\n  \"investigations_ordered\": [\n    \"Quadroxeras\"\n  ],\n  \"advice\": [\n    \"immediate medical attention\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "1 night"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting",
+      "no blood in stool"
+    ],
+    "findings": [
+      "dehydration",
+      "hemoglobin 10"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glastrofax",
+        "strength": "400",
+        "dose": "three times daily for 5 days",
+        "frequency": "3 times/day",
+        "duration": "5 days",
+        "instructions": "continue for 5 days"
+      },
+      {
+        "name": "Dulcolax",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "stop taking other things"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Dagrabexaxab"
+    ],
+    "investigations_ordered": [
+      "Quadroxeras"
+    ],
+    "advice": [
+      "immediate medical attention"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 218,
+    "prompt_ms": 94.048,
+    "prompt_per_token_ms": 0.4314128440366973,
+    "prompt_per_second": 2317.9652943177953,
+    "predicted_n": 323,
+    "predicted_ms": 3599.109,
+    "predicted_per_token_ms": 11.177357142857142,
+    "predicted_per_second": 89.46658742483208
+  },
+  "complaint_guard": []
+}

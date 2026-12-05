@@ -1,0 +1,129 @@
+{
+  "transcript": "Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 68\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"no fever\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no cough\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no chest pain\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no shortness of breath\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no fatigue\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no weight loss\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no night sweats\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no unexplained bleeding\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no anemia\",\n      \"duration\": \"1 month\"\n    },\n    {\n      \"symptom\": \"no jaundice\",\n      \"duration\": \"1 month\"\n    }\n  ],\n  \"negatives\": [\n    \"no rash\",\n    \"no skin lesions\",\n    \"no ulcers\",\n    \"no sore throat\",\n    \"no pneumonia\",\n    \"no bronchitis\",\n    \"no bronchospasm\",\n    \"no asthma\",\n    \"no wheezing\",\n    \"no wheezing episodes\"\n  ],\n  \"findings\": [\n    \"no chest pain\",\n    \"no shortness of breath\",\n    \"no fatigue\",\n    \"no night sweats\",\n    \"no unexplained bleeding\",\n    \"no anemia\",\n    \"no jaundice\",\n    \"no fever\",\n    \"no cough\",\n    \"no chest pain\"\n  ],\n  \"allergies\": [\n    \"penicillin allergy\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"not given\",\n      \"frequency\": \"not mentioned\",\n      \"duration\": \"not mentioned\",\"instructions\": \"not given\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Zyrtec\"\n  ],\n  \"investigations_ordered\": [\n    \"no blood test\",\n    \"no chest x-ray\",\n    \"no CT scan\",\n    \"no MRI\",\n    \"no ultrasound\",\n    \"no ECG\",\n    \"no EKG\",\n    \"no blood test\",\n    \"no chest x-ray\",\n    \"no CT scan\"\n  ],\n  \"advice\": [\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\",\n    \"no antibiotics\"\n  ],\n  \"follow_up\": \"scheduled\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "no fever",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no cough",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no chest pain",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no shortness of breath",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no fatigue",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no weight loss",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no night sweats",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no unexplained bleeding",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no anemia",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "no jaundice",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "no rash",
+      "no skin lesions",
+      "no ulcers",
+      "no sore throat",
+      "no pneumonia",
+      "no bronchitis",
+      "no bronchospasm",
+      "no asthma",
+      "no wheezing",
+      "no wheezing episodes"
+    ],
+    "findings": [
+      "no chest pain",
+      "no shortness of breath",
+      "no fatigue",
+      "no night sweats",
+      "no unexplained bleeding",
+      "no anemia",
+      "no jaundice",
+      "no fever",
+      "no cough",
+      "no chest pain"
+    ],
+    "allergies": [
+      "penicillin allergy"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "not given",
+        "frequency": "not mentioned",
+        "duration": "not mentioned",
+        "instructions": "not given"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Zyrtec"
+    ],
+    "investigations_ordered": [
+      "no blood test",
+      "no chest x-ray",
+      "no CT scan",
+      "no MRI",
+      "no ultrasound",
+      "no ECG",
+      "no EKG",
+      "no blood test",
+      "no chest x-ray",
+      "no CT scan"
+    ],
+    "advice": [
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics",
+      "no antibiotics"
+    ],
+    "follow_up": "scheduled"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 32.661,
+    "prompt_per_token_ms": 0.29424324324324325,
+    "prompt_per_second": 3398.5487278405435,
+    "predicted_n": 745,
+    "predicted_ms": 3339.015,
+    "predicted_per_token_ms": 4.487923387096774,
+    "predicted_per_second": 222.8202029640478
+  },
+  "complaint_guard": []
+}

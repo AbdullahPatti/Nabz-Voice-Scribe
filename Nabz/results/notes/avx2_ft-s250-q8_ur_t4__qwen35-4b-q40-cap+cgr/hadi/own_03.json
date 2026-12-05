@@ -1,0 +1,72 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"hypertension\", \"duration\": \"1 week\"},\n    {\"symptom\": \"blood pressure\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no chest pain\",\n    \"no shortness of breath\"\n  ],\n  \"findings\": [\n    \"blood pressure 140/90\",\n    \"hemoglobin 9\"\n  ],\n  \"allergies\": [\n    \"no known allergies\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Novorapid\",\n      \"strength\": null,\n      \"dose\": \"as needed\",\"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"pen\"\n    },\n    {\n      \"name\": \"Penadol\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"as needed\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"salt\"\n  ],\n  \"investigations_ordered\": [\n    \"blood pressure check in 1 week\"\n  ],\"advice\": [\n    \"reduce salt intake\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "blood pressure",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no shortness of breath"
+    ],
+    "findings": [
+      "blood pressure 140/90",
+      "hemoglobin 9"
+    ],
+    "allergies": [
+      "no known allergies"
+    ],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": null,
+        "dose": "as needed",
+        "frequency": null,
+        "duration": null,
+        "instructions": "pen"
+      },
+      {
+        "name": "Penadol",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "as needed"
+      }
+    ],
+    "drugs_to_avoid": [
+      "salt"
+    ],
+    "investigations_ordered": [
+      "blood pressure check in 1 week"
+    ],
+    "advice": [
+      "reduce salt intake"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 72.192,
+    "prompt_per_token_ms": 0.7442474226804123,
+    "prompt_per_second": 1343.6391843971633,
+    "predicted_n": 332,
+    "predicted_ms": 3838.935,
+    "predicted_per_token_ms": 11.597990936555892,
+    "predicted_per_second": 86.22182975226201
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

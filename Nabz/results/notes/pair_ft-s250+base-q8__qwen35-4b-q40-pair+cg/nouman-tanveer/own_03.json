@@ -1,0 +1,54 @@
+{
+  "transcript": "A: Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.\nB: ویمان ویمان ویمان ویمان ویمان ویمان",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"eyesight\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadolvan\",\n      \"strength\": \"8\",\n      \"dose\": \"less salt\",\"frequency\": \"as needed\",\"duration\": \"1 week\",\"instructions\": \"BP check again after one week\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"BP check\"\n  ],\"advice\": [\n    \"BP check again after one week\"\n  ],\"follow_up\": \"after one week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "eyesight"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolvan",
+        "strength": "8",
+        "dose": "less salt",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "BP check again after one week"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "BP check"
+    ],
+    "advice": [
+      "BP check again after one week"
+    ],
+    "follow_up": "after one week"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 86,
+    "prompt_ms": 68.499,
+    "prompt_per_token_ms": 0.7965,
+    "prompt_per_second": 1255.49278091651,
+    "predicted_n": 243,
+    "predicted_ms": 2881.17,
+    "predicted_per_token_ms": 11.905661157024793,
+    "predicted_per_second": 83.99365535528969
+  },
+  "complaint_guard": []
+}

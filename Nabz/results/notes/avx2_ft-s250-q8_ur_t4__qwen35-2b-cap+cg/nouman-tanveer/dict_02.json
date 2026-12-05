@@ -1,0 +1,68 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar jism mein dard hai. HB 5. Aankh ho ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi aana. Serc paani do goli din mein teen baar. Brufen bilkul nahi lena. Disprin bhi nahi. Paani zyada piye. Kalofan ka test dobara karwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"body pain\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"eye pain\",\n      \"duration\": \"3 days\"\n    }\n  ],\n  \"negatives\": [\n    \"no cough\",\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no melena\",\n    \"no hematemesis\",\n    \"no melena\",\n    \"no hematemesis\",\n    \"no abdominal pain\",\n    \"no chest pain\"\n  ],\n  \"findings\": [\n    \"hemoglobin 5 g/dL\",\n    \"platelets 95,000/mm³\",\n    \"low platelet count\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"brufen\",\n    \"disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"repeat urinalysis\"\n  ],\n  \"advice\": [\n    \"drink plenty of water\",\n    \"drink 3 glasses of water daily\",\n    \"repeat urinalysis tomorrow\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "body pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "eye pain",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no melena",
+      "no hematemesis",
+      "no melena",
+      "no hematemesis",
+      "no abdominal pain",
+      "no chest pain"
+    ],
+    "findings": [
+      "hemoglobin 5 g/dL",
+      "platelets 95,000/mm³",
+      "low platelet count"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "brufen",
+      "disprin"
+    ],
+    "investigations_ordered": [
+      "repeat urinalysis"
+    ],
+    "advice": [
+      "drink plenty of water",
+      "drink 3 glasses of water daily",
+      "repeat urinalysis tomorrow"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 118,
+    "prompt_ms": 60.687,
+    "prompt_per_token_ms": 0.5142966101694915,
+    "prompt_per_second": 1944.403249460346,
+    "predicted_n": 346,
+    "predicted_ms": 2297.07,
+    "predicted_per_token_ms": 6.658173913043479,
+    "predicted_per_second": 150.19133069518995
+  },
+  "complaint_guard": []
+}

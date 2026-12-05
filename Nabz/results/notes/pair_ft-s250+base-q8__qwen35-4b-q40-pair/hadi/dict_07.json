@@ -1,0 +1,67 @@
+{
+  "transcript": "A: Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.\nB: مرت پنتالی سالے ایک ہفتے سے خانسی پیلہ بلگہ مرحل کا بہار سانس نہیں پھولتا سینے کے دائیتر پو آدہ رہی ہے اب مینڈن چھے سو پڑچش دین میں دو بار پانچ دین خانسی کا صرف دو چمجھ دین میں تین بار سیڑٹ بند کر نہیں ہے چیسٹ ایک سیڑٹ کرو آلیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no shortness of breath\"\n  ],\n  \"findings\": [\n    \"chest pain on the right side\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Teraflex\",\n      \"strength\": \"500\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take 2 spoons 3 times daily\"\n    },\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily\",\"frequency\": \"5 days\",\"duration\": \"5 days\",\"instructions\": \"take 2 spoons 3 times daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"cigarettes\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC test\"\n  ],\"advice\": [\n    \"stop smoking\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no shortness of breath"
+    ],
+    "findings": [
+      "chest pain on the right side"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Teraflex",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take 2 spoons 3 times daily"
+      },
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily",
+        "frequency": "5 days",
+        "duration": "5 days",
+        "instructions": "take 2 spoons 3 times daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "cigarettes"
+    ],
+    "investigations_ordered": [
+      "CBC test"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 215,
+    "prompt_ms": 96.611,
+    "prompt_per_token_ms": 0.44935348837209305,
+    "prompt_per_second": 2225.4194656923123,
+    "predicted_n": 328,
+    "predicted_ms": 3823.668,
+    "predicted_per_token_ms": 11.693174311926606,
+    "predicted_per_second": 85.51997715282812
+  }
+}

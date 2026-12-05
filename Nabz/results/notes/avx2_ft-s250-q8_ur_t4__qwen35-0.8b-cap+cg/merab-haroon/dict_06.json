@@ -1,0 +1,85 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Percopad jalanofi na khane ke baad zyada\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Candidate khacadri kaar\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Ondane ulti nahi\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Warzaar kam nahi waqt\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"HB 2\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"HB 20\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Pesubahali pait, do hafte. raat ko\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Gaviscon ke do chamach shaar\",\n      \"duration\": \"24 hours\"\n    },\n    {\n      \"symptom\": \"Ivermectin kam karein\",\n      \"duration\": \"24 hours\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 2\",\n    \"HB 20\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"Ivermectin\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC\",\n    \"HbA1c\",\n    \"Liver function tests\",\n    \"EKG\",\n    \"Blood glucose\"\n  ],\n  \"advice\": [\n    \"Avoid Ivermectin\",\n    \"Monitor for symptoms of pericarditis\"\n  ],\n  \"follow_up\": \"24 hours\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "Percopad jalanofi na khane ke baad zyada",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Candidate khacadri kaar",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Ondane ulti nahi",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Warzaar kam nahi waqt",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "HB 2",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "HB 20",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Pesubahali pait, do hafte. raat ko",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Gaviscon ke do chamach shaar",
+        "duration": "24 hours"
+      },
+      {
+        "symptom": "Ivermectin kam karein",
+        "duration": "24 hours"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "HB 2",
+      "HB 20"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "Ivermectin"
+    ],
+    "investigations_ordered": [
+      "CBC",
+      "HbA1c",
+      "Liver function tests",
+      "EKG",
+      "Blood glucose"
+    ],
+    "advice": [
+      "Avoid Ivermectin",
+      "Monitor for symptoms of pericarditis"
+    ],
+    "follow_up": "24 hours"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 105,
+    "prompt_ms": 33.608,
+    "prompt_per_token_ms": 0.32007619047619046,
+    "prompt_per_second": 3124.2561294929783,
+    "predicted_n": 509,
+    "predicted_ms": 2490.028,
+    "predicted_per_token_ms": 4.901629921259842,
+    "predicted_per_second": 204.01377012627972
+  },
+  "complaint_guard": []
+}

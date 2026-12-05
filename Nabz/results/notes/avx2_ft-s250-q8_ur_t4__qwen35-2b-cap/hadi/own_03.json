@@ -1,0 +1,67 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"weekly\"\n    }\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no abdominal pain\",\n    \"no headache\",\n    \"no dizziness\",\n    \"no palpitations\",\n    \"no chest pain\"\n  ],\n  \"findings\": [\n    \"blood pressure: 140/90 mmHg\",\n    \"history of hypertension\"\n  ],\n  \"allergies\": [\n    \"none\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"sertraline\",\n      \"strength\": \"none\",\n      \"dose\": \"none\",\n      \"frequency\": \"none\",\n      \"duration\": \"none\",\n      \"instructions\": \"none\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"none\"\n  ],\n  \"investigations_ordered\": [\n    \"none\"\n  ],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"repeat blood pressure check in one week\"\n  ],\n  \"follow_up\": \"one week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "weekly"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no abdominal pain",
+      "no headache",
+      "no dizziness",
+      "no palpitations",
+      "no chest pain"
+    ],
+    "findings": [
+      "blood pressure: 140/90 mmHg",
+      "history of hypertension"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "medications": [
+      {
+        "name": "sertraline",
+        "strength": "none",
+        "dose": "none",
+        "frequency": "none",
+        "duration": "none",
+        "instructions": "none"
+      }
+    ],
+    "drugs_to_avoid": [
+      "none"
+    ],
+    "investigations_ordered": [
+      "none"
+    ],
+    "advice": [
+      "reduce salt intake",
+      "repeat blood pressure check in one week"
+    ],
+    "follow_up": "one week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 60.068,
+    "prompt_per_token_ms": 0.6192577319587629,
+    "prompt_per_second": 1614.8365186122396,
+    "predicted_n": 335,
+    "predicted_ms": 2392.738,
+    "predicted_per_token_ms": 7.16388622754491,
+    "predicted_per_second": 139.58903983637157
+  }
+}

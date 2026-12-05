@@ -1,0 +1,63 @@
+{
+  "transcript": "A: Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.\nB: خاتون چونتے سال تین دن سے بہار جس میں دیار درانکھوں کے پیچے درد پلےٹلٹس پچانوے عزار ہے کہ ہی سے خون نہیں آرہ صرف پر ادال دو بھڑی دن میں تین بار پروفین بلکل نہیں لینی دیسپنین بھی نہیں پانی زیادہ پیئے کل خون کا تیز دبارہ پر آہ کروانا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"10-12 nights\"\n    }\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no profen\",\n    \"no aspirin\",\n    \"no excessive water intake\"\n  ],\n  \"findings\": [\n    \"platelets 95,000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Serc\",\n      \"strength\": \"paradol\",\n      \"dose\": \"3 times daily\",\"frequency\": \"once daily\",\"duration\": \"not specified\",\"instructions\": \"take as prescribed\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"profen\",\n    \"aspirin\"\n  ],\n  \"investigations_ordered\": [\n    \"blood test for fever\"\n  ],\"advice\": [\n    \"drink plenty of water\"\n  ],\"follow_up\": \"blood test for fever\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "abdominal pain",
+        "duration": "10-12 nights"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no profen",
+      "no aspirin",
+      "no excessive water intake"
+    ],
+    "findings": [
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Serc",
+        "strength": "paradol",
+        "dose": "3 times daily",
+        "frequency": "once daily",
+        "duration": "not specified",
+        "instructions": "take as prescribed"
+      }
+    ],
+    "drugs_to_avoid": [
+      "profen",
+      "aspirin"
+    ],
+    "investigations_ordered": [
+      "blood test for fever"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "blood test for fever"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 215,
+    "prompt_ms": 93.728,
+    "prompt_per_token_ms": 0.4359441860465116,
+    "prompt_per_second": 2293.8716285421647,
+    "predicted_n": 305,
+    "predicted_ms": 3481.286,
+    "predicted_per_token_ms": 11.451598684210527,
+    "predicted_per_second": 87.32405208879706
+  },
+  "complaint_guard": []
+}

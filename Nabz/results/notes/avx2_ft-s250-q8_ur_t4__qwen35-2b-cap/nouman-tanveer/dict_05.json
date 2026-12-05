@@ -1,0 +1,63 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hyperglycemia\",\n      \"duration\": \"since morning\"\n    }\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no abdominal pain\",\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no constipation\",\n    \"no dysuria\",\n    \"no hematuria\",\n    \"no edema\"\n  ],\n  \"findings\": [\n    \"hyperglycemia\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"glucophage\",\n      \"strength\": \"500 mg\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"morning and evening\",\n      \"duration\": \"for 3 months\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"fasting blood sugar test\"\n  ],\n  \"advice\": [\n    \"continue current medication\",\n    \"take with food\",\n    \"fasting blood sugar test\"\n  ],\"follow_up\": \"3 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "hyperglycemia",
+        "duration": "since morning"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no abdominal pain",
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no constipation",
+      "no dysuria",
+      "no hematuria",
+      "no edema"
+    ],
+    "findings": [
+      "hyperglycemia"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "glucophage",
+        "strength": "500 mg",
+        "dose": "twice daily",
+        "frequency": "morning and evening",
+        "duration": "for 3 months",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "fasting blood sugar test"
+    ],
+    "advice": [
+      "continue current medication",
+      "take with food",
+      "fasting blood sugar test"
+    ],
+    "follow_up": "3 months"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 123,
+    "prompt_ms": 60.318,
+    "prompt_per_token_ms": 0.490390243902439,
+    "prompt_per_second": 2039.1922809111709,
+    "predicted_n": 324,
+    "predicted_ms": 2394.75,
+    "predicted_per_token_ms": 7.414086687306502,
+    "predicted_per_second": 134.87837978912205
+  }
+}

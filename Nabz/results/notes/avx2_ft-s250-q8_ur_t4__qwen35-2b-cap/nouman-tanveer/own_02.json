@@ -1,0 +1,51 @@
+{
+  "transcript": "Man, 35 years. Solu-Cortan fever for 2 days. No cough. No breathing problems. Panadolvan deres fever. Worms hot water goli golias, 3 times a day. Come back, if not better, in 3 days.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"breathing problems\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadolvan\",\n      \"strength\": \"unknown\",\"dose\": \"unknown\",\"frequency\": \"unknown\",\"duration\": \"unknown\",\"instructions\": \"take for fever\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Panadolvan for fever\",\n    \"take worm medicine 3 times a day\",\n    \"return in 3 days if not better\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "breathing problems"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolvan",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "take for fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Panadolvan for fever",
+      "take worm medicine 3 times a day",
+      "return in 3 days if not better"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 74,
+    "prompt_ms": 57.693,
+    "prompt_per_token_ms": 0.7796351351351352,
+    "prompt_per_second": 1282.6512748513685,
+    "predicted_n": 239,
+    "predicted_ms": 1877.246,
+    "predicted_per_token_ms": 7.8875882352941185,
+    "predicted_per_second": 126.78146604121143
+  }
+}

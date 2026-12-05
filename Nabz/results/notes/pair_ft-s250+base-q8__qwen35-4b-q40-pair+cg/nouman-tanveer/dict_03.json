@@ -1,0 +1,69 @@
+{
+  "transcript": "A: Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein. Gah, Gah.\nB: مرضہ چاریس آر کال رات سے 10 تلکہ ہیں 8 نو دفا ہو چکے ہیں 10 تلکہ ہون نہیں ہیں جس میں تھوڑا تھوڑی پانی کی کمی ہیں ہر 10 کے بات اور از کا ایک گلاثت فلجل 400 دین میں 3 بار 5 دین دوڑ ہوڑ تلی ہوئی چیزے بان اگر پیشہ آپ کام ہو جائے تو فورن باکس اپنے اگئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\"symptom\": \"diarrhea\", \"duration\": \"1 night\"},\n    {\"symptom\": \"dehydration\", \"duration\": \"1 night\"}\n  ],\n  \"negatives\": [\n    \"no blood in stool\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"dehydration\",\n    \"hard stool after diarrhea\"\n  ],\n  \"allergies\": [\n    \"dairy products\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Flagyl\",\n      \"strength\": \"400\",\n      \"dose\": \"3 times daily for 5 days\",\"frequency\": \"3 times daily\",\n      \"duration\": \"5 days\",\"instructions\": \"Take with milk\"\n    },\n    {\n      \"name\": \"ORAS\",\n      \"strength\": \"1\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"as needed\",\n      \"duration\": \"as needed\",\n      \"instructions\": \"Take if urine output decreases\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"dairy products\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"return immediately if urine output decreases\"\n  ],\"follow_up\": \"return if urine output decreases\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "diarrhea",
+        "duration": "1 night"
+      },
+      {
+        "symptom": "dehydration",
+        "duration": "1 night"
+      }
+    ],
+    "negatives": [
+      "no blood in stool",
+      "no vomiting"
+    ],
+    "findings": [
+      "dehydration",
+      "hard stool after diarrhea"
+    ],
+    "allergies": [
+      "dairy products"
+    ],
+    "medications": [
+      {
+        "name": "Flagyl",
+        "strength": "400",
+        "dose": "3 times daily for 5 days",
+        "frequency": "3 times daily",
+        "duration": "5 days",
+        "instructions": "Take with milk"
+      },
+      {
+        "name": "ORAS",
+        "strength": "1",
+        "dose": "1 tablet",
+        "frequency": "as needed",
+        "duration": "as needed",
+        "instructions": "Take if urine output decreases"
+      }
+    ],
+    "drugs_to_avoid": [
+      "dairy products"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "return immediately if urine output decreases"
+    ],
+    "follow_up": "return if urine output decreases"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 258,
+    "prompt_ms": 101.34,
+    "prompt_per_token_ms": 0.3927906976744186,
+    "prompt_per_second": 2545.885139135583,
+    "predicted_n": 341,
+    "predicted_ms": 3874.899,
+    "predicted_per_token_ms": 11.396761764705882,
+    "predicted_per_second": 87.7442224945734
+  },
+  "complaint_guard": []
+}

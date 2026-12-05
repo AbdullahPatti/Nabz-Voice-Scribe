@@ -1,0 +1,68 @@
+{
+  "transcript": "A: 9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.\nB: انہیں 30 سورٹورکہ پر کچھ دوڑیس میں پر کچھ کچھ پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 9\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"breathing difficulty\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Throxacan\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": \"2 days\",\"instructions\": \"for fever\"\n    },\n    {\n      \"name\": \"Penadol\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\"instructions\": \"for fever\"\n    },\n    {\n      \"name\": \"Wansolv\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": \"3 days\",\"instructions\": \"to water gargles\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Carbimaxe\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"If not better in 3 days, come back.\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 9
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "breathing difficulty"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Throxacan",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": "2 days",
+        "instructions": "for fever"
+      },
+      {
+        "name": "Penadol",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "for fever"
+      },
+      {
+        "name": "Wansolv",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": "3 days",
+        "instructions": "to water gargles"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Carbimaxe"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "If not better in 3 days, come back."
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 196,
+    "prompt_ms": 91.716,
+    "prompt_per_token_ms": 0.4679387755102041,
+    "prompt_per_second": 2137.031706572463,
+    "predicted_n": 338,
+    "predicted_ms": 3904.123,
+    "predicted_per_token_ms": 11.58493471810089,
+    "predicted_per_second": 86.31900173227125
+  },
+  "complaint_guard": []
+}

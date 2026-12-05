@@ -1,0 +1,107 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar. Jismat 10 do raat khoon ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi ho raha. Serc paradol do goli din mein teen baar. Profen bilkul nahi leni. Disprin bhi nahi paani zyada piye. Califone ka test bukharwa parwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"blood pressure\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar\",\n    \"ulti\"\n  ],\n  \"findings\": [\n    \"platelets 95 hazaar\",\n    \"blood pressure 10 do raat\",\n    \"platelets 95 hazaar hai\",\n    \"blood pressure 10 do raat\",\n    \"platelets 95 hazaar hai\",\n    \"blood pressure 10 do raat\",\n    \"platelets 95 hazaar hai\",\n    \"blood pressure 10 do raat\",\n    \"platelets 95 hazaar hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"platelet count\",\n    \"blood pressure\",\n    \"platelet count\",\n    \"blood pressure\",\n    \"platelet count\",\n    \"blood pressure\",\n    \"platelet count\",\n    \"blood pressure\",\n    \"platelet count\",\n    \"blood pressure\"\n  ],\n  \"advice\": [\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\",\n    \"avoid blood pressure medication\"\n  ],\n  \"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "blood pressure",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 days"
+      }
+    ],
+    "negatives": [
+      "bukhar",
+      "ulti"
+    ],
+    "findings": [
+      "platelets 95 hazaar",
+      "blood pressure 10 do raat",
+      "platelets 95 hazaar hai",
+      "blood pressure 10 do raat",
+      "platelets 95 hazaar hai",
+      "blood pressure 10 do raat",
+      "platelets 95 hazaar hai",
+      "blood pressure 10 do raat",
+      "platelets 95 hazaar hai"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "platelet count",
+      "blood pressure",
+      "platelet count",
+      "blood pressure",
+      "platelet count",
+      "blood pressure",
+      "platelet count",
+      "blood pressure",
+      "platelet count",
+      "blood pressure"
+    ],
+    "advice": [
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication",
+      "avoid blood pressure medication"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 114,
+    "prompt_ms": 34.704,
+    "prompt_per_token_ms": 0.3044210526315789,
+    "prompt_per_second": 3284.923928077455,
+    "predicted_n": 634,
+    "predicted_ms": 2673.53,
+    "predicted_per_token_ms": 4.223586097946288,
+    "predicted_per_second": 236.76562447401
+  },
+  "complaint_guard": []
+}

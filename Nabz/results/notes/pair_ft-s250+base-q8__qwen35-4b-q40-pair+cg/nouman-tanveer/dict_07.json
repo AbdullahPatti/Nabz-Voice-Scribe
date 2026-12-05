@@ -1,0 +1,90 @@
+{
+  "transcript": "A: Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein. Dekk.\nB: مرد پنطالی سال ایک افتے سے کنسی پیلا بلگم اور خلقہ بخار سا سنحی پھولتا سینن کی دائی طرف اواز آر ہی ہے اوثا مٹین چیسو پنجی دین میں دو بار پانچ دین کنسی کا سی رب دو چھمچ دین میں تین بار سیگر ادھا کرنی ہے چیسٹ ایک سرے کرو آیا کرو آلے اگر اگر اگر اگر اگر اگر اگر اگر اگر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"productive cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"hoarseness\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no chills\"\n  ],\n  \"findings\": [\n    \"chest pain\",\n    \"hoarseness\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Sinenec\",\n      \"strength\": \"1000 mg\",\n      \"dose\": \"1 tablet daily\",\"frequency\": \"once daily\",\"duration\": \"5 days\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Ottermectin\",\n      \"strength\": \"625 mg\",\n      \"dose\": \"2 times daily\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"5 days\",\"instructions\": \"take for cough\"\n    },\n    {\n      \"name\": \"Chest X-ray\",\n      \"strength\": \"\",\n      \"dose\": \"\",\n      \"frequency\": \"\",\n      \"duration\": \"\",\n      \"instructions\": \"order chest X-ray\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"sugar\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC\",\n    \"Chest X-ray\"\n  ],\n  \"advice\": [\n    \"avoid sugar\",\n    \"take Sinenec 1000 mg 1 tablet daily with food for 5 days\",\n    \"take Ottermectin 625 mg twice daily for 5 days\",\n    \"get CBC done\",\n    \"get Chest X-ray done\"\n  ],\"follow_up\": \"deek\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "productive cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "hoarseness",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no chills"
+    ],
+    "findings": [
+      "chest pain",
+      "hoarseness"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Sinenec",
+        "strength": "1000 mg",
+        "dose": "1 tablet daily",
+        "frequency": "once daily",
+        "duration": "5 days",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Ottermectin",
+        "strength": "625 mg",
+        "dose": "2 times daily",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": "take for cough"
+      },
+      {
+        "name": "Chest X-ray",
+        "strength": "",
+        "dose": "",
+        "frequency": "",
+        "duration": "",
+        "instructions": "order chest X-ray"
+      }
+    ],
+    "drugs_to_avoid": [
+      "sugar"
+    ],
+    "investigations_ordered": [
+      "CBC",
+      "Chest X-ray"
+    ],
+    "advice": [
+      "avoid sugar",
+      "take Sinenec 1000 mg 1 tablet daily with food for 5 days",
+      "take Ottermectin 625 mg twice daily for 5 days",
+      "get CBC done",
+      "get Chest X-ray done"
+    ],
+    "follow_up": "deek"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 236,
+    "prompt_ms": 100.35,
+    "prompt_per_token_ms": 0.42521186440677966,
+    "prompt_per_second": 2351.7688091679124,
+    "predicted_n": 487,
+    "predicted_ms": 5338.42,
+    "predicted_per_token_ms": 10.98440329218107,
+    "predicted_per_second": 91.03817234312774
+  },
+  "complaint_guard": []
+}

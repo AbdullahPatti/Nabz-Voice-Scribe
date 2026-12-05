@@ -1,0 +1,59 @@
+{
+  "transcript": "Khatoon, 55 saal. Acycline BP 167. Suwa hai. Sarbhabi raat raat hai. Chakkar nahi. Atencine mein dard nahi hai. Norvasc 5 raat ko. Ek goli sudo karni hai. Namak kam karna hai. Do hafte baad dikhayein. Cbc 12 check up.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Acycline BP 167\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"Sarbhabi raat raat hai\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"Chakkar nahi\",\n    \"Atencine mein dard nahi hai\",\n    \"Namak kam karna hai\"\n  ],\n  \"findings\": [\n    \"Cbc 12 check up\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Atencine\",\n      \"strength\": \"5\",\n      \"dose\": \"raat ko\",\"frequency\": \"daily\",\"duration\": \"unknown\",\"instructions\": \"ruk kar do\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"Cbc 12 check up\"\n  ],\n  \"advice\": [\n    \"Namak kam karna hai\",\n    \"Do hafte baad dikhayein\"\n  ],\"follow_up\": \"Do hafte baad dikhayein\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "Acycline BP 167",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "Sarbhabi raat raat hai",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "Chakkar nahi",
+      "Atencine mein dard nahi hai",
+      "Namak kam karna hai"
+    ],
+    "findings": [
+      "Cbc 12 check up"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Atencine",
+        "strength": "5",
+        "dose": "raat ko",
+        "frequency": "daily",
+        "duration": "unknown",
+        "instructions": "ruk kar do"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Cbc 12 check up"
+    ],
+    "advice": [
+      "Namak kam karna hai",
+      "Do hafte baad dikhayein"
+    ],
+    "follow_up": "Do hafte baad dikhayein"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 106,
+    "prompt_ms": 60.512,
+    "prompt_per_token_ms": 0.5708679245283019,
+    "prompt_per_second": 1751.718667371761,
+    "predicted_n": 323,
+    "predicted_ms": 2376.545,
+    "predicted_per_token_ms": 7.380574534161491,
+    "predicted_per_second": 135.4908070328986
+  }
+}

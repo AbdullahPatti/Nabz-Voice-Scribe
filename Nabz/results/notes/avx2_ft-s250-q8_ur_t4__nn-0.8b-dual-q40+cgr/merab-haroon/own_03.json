@@ -1,0 +1,51 @@
+{
+  "transcript": "Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.",
+  "witness": "حردیک انگی ایبین پر one week بیپی one forty over ninety no problem with kaisard no vomitingی ایگی لسولد بیپی چک again after one week",
+  "raw": "P female 45\nC constipation|-\nN vomiting\nF BP 140/90\nM Ispaghol|1000|10 ml|as needed|-|-\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ispaghol",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 186,
+    "prompt_ms": 275.896,
+    "prompt_per_token_ms": 1.4833118279569892,
+    "prompt_per_second": 674.1670774494736,
+    "predicted_n": 50,
+    "predicted_ms": 796.996,
+    "predicted_per_token_ms": 16.26522448979592,
+    "predicted_per_second": 61.48086063167193
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

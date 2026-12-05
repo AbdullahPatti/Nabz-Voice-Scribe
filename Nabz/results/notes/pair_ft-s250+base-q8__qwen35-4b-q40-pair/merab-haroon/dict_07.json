@@ -1,0 +1,55 @@
+{
+  "transcript": "A: Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.\nB: مرت 45 ساہ ایک افتے سے کھانسی پیلا بلگم اور حلکہ بھار سامس میں خورتا سینی کی دیان کی دائیں تلاف حواظ آڈی ہے اگو مینتن چیسو پچیس دین میں دو بات پانچ دین کھانسی کا سیڈف دو چھامش دین میں تین بار سیگریٹ بنگرنیای چیکس چیسٹ ایک سیڈ کروالے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 week\"},\n    {\"symptom\": \"yellow sputum\", \"duration\": \"1 week\"},\n    {\"symptom\": \"low grade fever\", \"duration\": \"1 week\"},\n    {\"symptom\": \"wheezing in chest\", \"duration\": \"1 week\"},\n    {\"symptom\": \"shortness of breath\", \"duration\": \"1 week\"}\n  ],\n  \"negatives\": [],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"Chest X-ray\"\n  ],\n  \"advice\": [\n    \"Stop smoking\"\n  ],\n  \"follow_up\": \"Check up\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "yellow sputum",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "low grade fever",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "wheezing in chest",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Chest X-ray"
+    ],
+    "advice": [
+      "Stop smoking"
+    ],
+    "follow_up": "Check up"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 229,
+    "prompt_ms": 100.765,
+    "prompt_per_token_ms": 0.4400218340611354,
+    "prompt_per_second": 2272.6144990820226,
+    "predicted_n": 221,
+    "predicted_ms": 2475.172,
+    "predicted_per_token_ms": 11.250781818181819,
+    "predicted_per_second": 88.88271198930822
+  }
+}

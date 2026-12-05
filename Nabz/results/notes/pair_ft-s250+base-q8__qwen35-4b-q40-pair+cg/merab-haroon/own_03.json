@@ -1,0 +1,65 @@
+{
+  "transcript": "A: Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.\nB: حردیک انگی ایبین پر one week بیپی one forty over ninety no problem with kaisard no vomitingی ایگی لسولد بیپی چک again after one week",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"chest pain\"\n  ],\n  \"findings\": [\n    \"blood_pressure_140_90\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Kadzaiq\",\n      \"strength\": \"1000\",\n      \"dose\": \"once daily\",\n      \"frequency\": \"1 week\",\"duration\": \"1 week\",\"instructions\": \"continue for 1 week\"\n    },\n    {\n      \"name\": \"Ibupin\",\n      \"strength\": \"1000\",\n      \"dose\": \"once daily\",\n      \"frequency\": \"1 week\",\"duration\": \"1 week\",\"instructions\": \"continue for 1 week\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Pranadol\",\n    \"Erythrola\"\n  ],\n  \"investigations_ordered\": [\n    \"Depet\"\n  ],\n  \"advice\": [\n    \"check Depet again after 1 week\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "chest pain"
+    ],
+    "findings": [
+      "blood_pressure_140_90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Kadzaiq",
+        "strength": "1000",
+        "dose": "once daily",
+        "frequency": "1 week",
+        "duration": "1 week",
+        "instructions": "continue for 1 week"
+      },
+      {
+        "name": "Ibupin",
+        "strength": "1000",
+        "dose": "once daily",
+        "frequency": "1 week",
+        "duration": "1 week",
+        "instructions": "continue for 1 week"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Pranadol",
+      "Erythrola"
+    ],
+    "investigations_ordered": [
+      "Depet"
+    ],
+    "advice": [
+      "check Depet again after 1 week"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 122,
+    "prompt_ms": 85.607,
+    "prompt_per_token_ms": 0.7016967213114754,
+    "prompt_per_second": 1425.1171049096454,
+    "predicted_n": 334,
+    "predicted_ms": 3851.152,
+    "predicted_per_token_ms": 11.565021021021021,
+    "predicted_per_second": 86.46763358080908
+  },
+  "complaint_guard": []
+}

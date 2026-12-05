@@ -1,0 +1,93 @@
+{
+  "transcript": "Mard, 55 saal. Sugar Kaan. Kuranah Mareez. Nexum harnon. Sugar eksofasil aur khane ke baad, 200 saal. Penicillin glycofez paanch ml din mein paanch ml din mein do baar, lena hai. Agar glycofec 1000 din mein do baar, khane ke saad. 3 mahine wala subah nahi.\nGorkas karwana hai. Pairon mein sun khoonna nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Sugar Kaan\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Penicillin\",\n      \"duration\": \"3 mahine\"\n    },\n    {\n      \"symptom\": \"Glycofec\",\n      \"duration\": \"1000 din\"\n    },\n    {\n      \"symptom\": \"Sugar\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Kuranah Mareez\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Nexum harnon\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Penicillin\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Glycofec\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Kuranah Mareez\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Nexum harnon\",\n      \"duration\": \"200 saal\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Gorkas karwana hai\",\n    \"Pairon mein sun khoonna nahi hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"200 saal\",\n      \"frequency\": \"200 saal\",\"duration\": \"200 saal\",\"instructions\": \"200 saal\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Penicillin\"\n  ],\n  \"investigations_ordered\": [\n    \"Glycofec\"\n  ],\n  \"advice\": [\n    \"Kuranah Mareez\"\n  ],\n  \"follow_up\": \"200 saal\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "Sugar Kaan",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Penicillin",
+        "duration": "3 mahine"
+      },
+      {
+        "symptom": "Glycofec",
+        "duration": "1000 din"
+      },
+      {
+        "symptom": "Sugar",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Kuranah Mareez",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Nexum harnon",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Penicillin",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Glycofec",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Kuranah Mareez",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Nexum harnon",
+        "duration": "200 saal"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "Gorkas karwana hai",
+      "Pairon mein sun khoonna nahi hai"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "200 saal",
+        "frequency": "200 saal",
+        "duration": "200 saal",
+        "instructions": "200 saal"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Penicillin"
+    ],
+    "investigations_ordered": [
+      "Glycofec"
+    ],
+    "advice": [
+      "Kuranah Mareez"
+    ],
+    "follow_up": "200 saal"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 135,
+    "prompt_ms": 33.595,
+    "prompt_per_token_ms": 0.24885185185185185,
+    "prompt_per_second": 4018.455127251079,
+    "predicted_n": 566,
+    "predicted_ms": 2895.144,
+    "predicted_per_token_ms": 5.124148672566371,
+    "predicted_per_second": 195.15436883277653
+  },
+  "complaint_guard": []
+}

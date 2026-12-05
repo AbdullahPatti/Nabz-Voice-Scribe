@@ -1,0 +1,66 @@
+{
+  "transcript": "A: Khatoon, 14 saal. 3 din se bukhar jism mein dard aur aankhone ke petye dard. Platelets 95 1000 hai. Bukharin se humni aara hai. Serafx panadol do goli din mein teen baar. Brufolone lena. Disprin bhi nahi. Paani zyada piyein. Kal mun ka test baad raat kharwa na hai.\nB: حاتوم چونٹے ساڑ تین دن سے بہا ہار جسم میں درد پر آنکھوں کے پیچھے درد لیٹلیرس ٹائنٹی فائف ٹاؤزن ہے کہیں سے ہمی آرہا سیراف پیناڈول دو گولی دن میں ٹین بار بروفل نے لینے دیسپرن بھی نہیں پانی زیادہ پی ہیں کل ہوں کا کس دوبارہ کروانہ ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 14\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"3 days\"},\n    {\"symptom\": \"body pain\", \"duration\": \"3 days\"},\n    {\"symptom\": \"pain behind eyes\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"disprin\",\n    \"brufolone\"\n  ],\n  \"findings\": [\n    \"platelets 95000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"seraf\",\n      \"strength\": \"panadol\",\n      \"dose\": \"3 times daily\",\"frequency\": \"3 times daily\",\"duration\": \"3 times daily\",\"instructions\": \"drink plenty of water\"}\n    ],\"drugs_to_avoid\": [\n      \"disprin\",\n      \"brufolone\"\n    ],\"investigations_ordered\": [\n      \"complete blood count\"\n    ],\"advice\": [\n      \"drink plenty of water\",\n      \"avoid disprin\",\n      \"avoid brufolone\"\n    ],\"follow_up\": \"blood test tomorrow evening\"\n  }",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 14
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "body pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "pain behind eyes",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "disprin",
+      "brufolone"
+    ],
+    "findings": [
+      "platelets 95000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "seraf",
+        "strength": "panadol",
+        "dose": "3 times daily",
+        "frequency": "3 times daily",
+        "duration": "3 times daily",
+        "instructions": "drink plenty of water"
+      }
+    ],
+    "drugs_to_avoid": [
+      "disprin",
+      "brufolone"
+    ],
+    "investigations_ordered": [
+      "complete blood count"
+    ],
+    "advice": [
+      "drink plenty of water",
+      "avoid disprin",
+      "avoid brufolone"
+    ],
+    "follow_up": "blood test tomorrow evening"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 220,
+    "prompt_ms": 98.489,
+    "prompt_per_token_ms": 0.44767727272727276,
+    "prompt_per_second": 2233.7519926083114,
+    "predicted_n": 299,
+    "predicted_ms": 3528.196,
+    "predicted_per_token_ms": 11.83958389261745,
+    "predicted_per_second": 84.46242782430454
+  }
+}

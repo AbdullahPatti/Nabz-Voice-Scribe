@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 68\n  },\n  \"complaints\": [],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"rash\",\n    \"itching\"\n  ],\n  \"findings\": [],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"half tablet\",\n      \"dose\": \"night\",\"frequency\": \"once daily\",\"duration\": \"as prescribed\",\"instructions\": \"take half tablet at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Augmentin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Follow-up in one month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [],
+    "negatives": [
+      "fever",
+      "cough",
+      "rash",
+      "itching"
+    ],
+    "findings": [],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": "half tablet",
+        "dose": "night",
+        "frequency": "once daily",
+        "duration": "as prescribed",
+        "instructions": "take half tablet at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Follow-up in one month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 75.282,
+    "prompt_per_token_ms": 0.6782162162162162,
+    "prompt_per_second": 1474.4560452697856,
+    "predicted_n": 221,
+    "predicted_ms": 2606.434,
+    "predicted_per_token_ms": 11.847427272727273,
+    "predicted_per_second": 84.40651096478943
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

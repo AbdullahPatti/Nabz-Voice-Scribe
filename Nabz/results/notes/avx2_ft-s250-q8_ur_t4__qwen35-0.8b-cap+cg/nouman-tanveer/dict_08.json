@@ -1,0 +1,109 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Ataxia\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"Dyspnea\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"Bukhar nahi\",\n    \"Pregnant nahi hai\"\n  ],\n  \"findings\": [\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\",\n    \"Cipro 500 mg daily for 3 days\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ciprofloxacin\",\n      \"strength\": \"500 mg\",\n      \"dose\": \"daily for 3 days\",\n      \"frequency\": \"daily\",\n      \"duration\": \"3 days\",\n      \"instructions\": \"Take with water\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"Blood test for HBV DNA\",\n    \"Blood test for HBsAg\",\n    \"Blood test for HCV RNA\",\n    \"Blood test for HCV IgM\",\n    \"Blood test for HCV IgG\",\n    \"Blood test for HCV IgM\",\n    \"Blood test for HCV IgG\",\n    \"Blood test for HCV IgM\",\n    \"Blood test for HCV IgG\",\n    \"Blood test for HCV IgM\"\n  ],\n  \"advice\": [\n    \"Drink plenty of water daily\",\n    \"Take the medicine as prescribed\"\n  ],\n  \"follow_up\": \"2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "Ataxia",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "Dyspnea",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "Bukhar nahi",
+      "Pregnant nahi hai"
+    ],
+    "findings": [
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days",
+      "Cipro 500 mg daily for 3 days"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ciprofloxacin",
+        "strength": "500 mg",
+        "dose": "daily for 3 days",
+        "frequency": "daily",
+        "duration": "3 days",
+        "instructions": "Take with water"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Blood test for HBV DNA",
+      "Blood test for HBsAg",
+      "Blood test for HCV RNA",
+      "Blood test for HCV IgM",
+      "Blood test for HCV IgG",
+      "Blood test for HCV IgM",
+      "Blood test for HCV IgG",
+      "Blood test for HCV IgM",
+      "Blood test for HCV IgG",
+      "Blood test for HCV IgM"
+    ],
+    "advice": [
+      "Drink plenty of water daily",
+      "Take the medicine as prescribed"
+    ],
+    "follow_up": "2 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 32.841,
+    "prompt_per_token_ms": 0.2906283185840708,
+    "prompt_per_second": 3440.820925063183,
+    "predicted_n": 769,
+    "predicted_ms": 3316.988,
+    "predicted_per_token_ms": 4.318994791666666,
+    "predicted_per_second": 231.53535677548427
+  },
+  "complaint_guard": []
+}

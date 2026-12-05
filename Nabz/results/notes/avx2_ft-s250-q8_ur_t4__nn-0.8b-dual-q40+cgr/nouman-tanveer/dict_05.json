@@ -1,0 +1,67 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "witness": "مرد پنیا سال شوگر کا پر آنہ مریز نہار مو شوگر ایک سی اور کانے گئی بعد دو سو خط پہلے گلکو فیز پنسو دین میں دو بار لی رہا تھا اب لکو فیز ہزار دین میں دو بار کانے کے ساتھ تین میں ہی نی وال لیے شوگر ٹیشٹ کروائی ہے پیروں میں سن ہونا نہیں ہے\nاُس اُس اُس اُس اُس اُس",
+  "raw": "P male 55\nC constipation|long-standing\nN numbness in feet\nM Glucophage|1000|10 ml|twice daily|3 months|-\nM Doxycycline|500|10 ml|twice daily|-|-\nM Cipro|1000|10 ml|twice daily|-|-\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": "long-standing"
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": null
+      },
+      {
+        "name": "Doxycycline",
+        "strength": "500",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "1000",
+        "dose": "10 ml",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 289,
+    "prompt_ms": 181.612,
+    "prompt_per_token_ms": 0.6284152249134948,
+    "prompt_per_second": 1591.3045393476204,
+    "predicted_n": 85,
+    "predicted_ms": 1479.422,
+    "predicted_per_token_ms": 17.612166666666667,
+    "predicted_per_second": 56.77893123125112
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

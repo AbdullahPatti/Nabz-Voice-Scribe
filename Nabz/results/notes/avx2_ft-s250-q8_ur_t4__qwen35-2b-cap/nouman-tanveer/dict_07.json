@@ -1,0 +1,67 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"khansi\",\n      \"duration\": \"1 hafte se\"\n    },\n    {\n      \"symptom\": \"balgham aur halka\",\n      \"duration\": \"1 hafte se\"\n    },\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"raahat saans raha\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"fulta\",\n    \"sinenec\",\n    \"daane tarar\",\n    \"avvaz aadhi\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"ottermectin\",\n      \"strength\": \"625\",\n      \"dose\": \"din mein do baar\",\n      \"frequency\": \"5 din\",\"duration\": \"5 din\",\"instructions\": \"din mein do baar\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"crest x\"\n  ],\n  \"investigations_ordered\": [\n    \"cbc karwa lein\"\n  ],\n  \"advice\": [\n    \"khansi gasi raat do chamach din mein teen baar\",\n    \"sugar band karni hai\"\n  ],\n  \"follow_up\": \"dekka\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "khansi",
+        "duration": "1 hafte se"
+      },
+      {
+        "symptom": "balgham aur halka",
+        "duration": "1 hafte se"
+      },
+      {
+        "symptom": "bukhar",
+        "duration": "raahat saans raha"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "fulta",
+      "sinenec",
+      "daane tarar",
+      "avvaz aadhi"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "ottermectin",
+        "strength": "625",
+        "dose": "din mein do baar",
+        "frequency": "5 din",
+        "duration": "5 din",
+        "instructions": "din mein do baar"
+      }
+    ],
+    "drugs_to_avoid": [
+      "crest x"
+    ],
+    "investigations_ordered": [
+      "cbc karwa lein"
+    ],
+    "advice": [
+      "khansi gasi raat do chamach din mein teen baar",
+      "sugar band karni hai"
+    ],
+    "follow_up": "dekka"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 128,
+    "prompt_ms": 62.964,
+    "prompt_per_token_ms": 0.49190625,
+    "prompt_per_second": 2032.907693285052,
+    "predicted_n": 373,
+    "predicted_ms": 2594.399,
+    "predicted_per_token_ms": 6.974190860215053,
+    "predicted_per_second": 143.38580919897055
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "transcript": "Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no problem\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"panadolvan\",\n      \"strength\": \"8 less salt\",\"dose\": \"8 less salt\",\"frequency\": \"1 week\",\"duration\": \"1 week\",\"instructions\": \"check BP again\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"check BP again in 1 week\"\n  ],\"follow_up\": \"1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no problem"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "panadolvan",
+        "strength": "8 less salt",
+        "dose": "8 less salt",
+        "frequency": "1 week",
+        "duration": "1 week",
+        "instructions": "check BP again"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "check BP again in 1 week"
+    ],
+    "follow_up": "1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 69,
+    "prompt_ms": 54.935,
+    "prompt_per_token_ms": 0.7961594202898551,
+    "prompt_per_second": 1256.0298534631838,
+    "predicted_n": 238,
+    "predicted_ms": 1913.767,
+    "predicted_per_token_ms": 8.074966244725738,
+    "predicted_per_second": 123.83952696435877
+  },
+  "complaint_guard": []
+}

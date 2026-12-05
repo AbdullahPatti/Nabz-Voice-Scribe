@@ -1,0 +1,55 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. Ol baar baad raat hai. Bukhar nahi. Kamarime dard nahi. Pregnant nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din mein farq na pareto do baar aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dysuria\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"abdominal pain\",\n    \"pregnancy\"\n  ],\n  \"findings\": [\n    \"urine test pending\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"sipro\",\n      \"strength\": \"500\",\n      \"dose\": \"2 times daily\",\n      \"frequency\": \"3 days\",\n      \"duration\": \"3 days\",\n      \"instructions\": \"drink plenty of water\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"urine test\"\n  ],\n  \"advice\": [\n    \"repeat urine test in 3 days\",\n    \"check for improvement in 2 days\"\n  ],\n  \"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "dysuria",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "abdominal pain",
+      "pregnancy"
+    ],
+    "findings": [
+      "urine test pending"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "sipro",
+        "strength": "500",
+        "dose": "2 times daily",
+        "frequency": "3 days",
+        "duration": "3 days",
+        "instructions": "drink plenty of water"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "urine test"
+    ],
+    "advice": [
+      "repeat urine test in 3 days",
+      "check for improvement in 2 days"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 59.897,
+    "prompt_per_token_ms": 0.5300619469026548,
+    "prompt_per_second": 1886.5719485116117,
+    "predicted_n": 277,
+    "predicted_ms": 2016.911,
+    "predicted_per_token_ms": 7.307648550724638,
+    "predicted_per_second": 136.8429246506167
+  }
+}

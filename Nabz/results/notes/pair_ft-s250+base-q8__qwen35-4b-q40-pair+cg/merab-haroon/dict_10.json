@@ -1,0 +1,68 @@
+{
+  "transcript": "A: Khatoon, 68 saal. Serafolov ke nahi hai. Pucrex twice koi raat sun waqt. Koi sargapak nahi. Bukhar nahi khansi nahi. Penicillin se allergy hai. Is liye augmentant nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.\nB: ہاتن اتھتیس سال، سر فولوہ کی نیائنہ پچری دوائیسے کوئی رہشنی وا کوئی ساید افتنی، مخارنے کانتینی پینیسیلین سے ایلرجی ہے اسی اگوینٹن نیویںی، زرٹیک آدی گولی راٹ کو دستنگ، ایک محینے بعد دکھائیں،",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 68\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"1 month\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"pain in the chest\",\n    \"nausea\",\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Pucerex\",\n      \"strength\": \"twice\",\n      \"dose\": \"twice\",\n      \"frequency\": \"twice\",\n      \"duration\": \"1 month\",\"instructions\": \"take at night\"\n    },\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"half\",\n      \"dose\": \"half\",\n      \"frequency\": \"once\",\n      \"duration\": \"1 month\",\n      \"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Augmentin\"\n  ],\n  \"investigations_ordered\": [\n    \"follow up in 1 month\"\n  ],\"advice\": [\n    \"follow up in 1 month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "pain in the chest",
+      "nausea",
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Pucerex",
+        "strength": "twice",
+        "dose": "twice",
+        "frequency": "twice",
+        "duration": "1 month",
+        "instructions": "take at night"
+      },
+      {
+        "name": "Zyrtec",
+        "strength": "half",
+        "dose": "half",
+        "frequency": "once",
+        "duration": "1 month",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [
+      "follow up in 1 month"
+    ],
+    "advice": [
+      "follow up in 1 month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 198,
+    "prompt_ms": 93.94,
+    "prompt_per_token_ms": 0.47444444444444445,
+    "prompt_per_second": 2107.728337236534,
+    "predicted_n": 340,
+    "predicted_ms": 3844.643,
+    "predicted_per_token_ms": 11.341129793510325,
+    "predicted_per_second": 88.17463676081238
+  },
+  "complaint_guard": []
+}

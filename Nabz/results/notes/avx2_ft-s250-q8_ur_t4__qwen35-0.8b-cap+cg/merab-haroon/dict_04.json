@@ -1,0 +1,110 @@
+{
+  "transcript": "Khatoon, 55 saal. Acycline BP 167. Suwa hai. Sarbhabi raat raat hai. Chakkar nahi. Atencine mein dard nahi hai. Norvasc 5 raat ko. Ek goli sudo karni hai. Namak kam karna hai. Do hafte baad dikhayein. Cbc 12 check up.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"High blood pressure\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No headache\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No chest pain\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No nausea\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No vomiting\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No diarrhea\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No fever\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No chills\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No fatigue\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"No dizziness\",\n      \"duration\": \"1 day\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\",\n    \"dard nahi\"\n  ],\n  \"findings\": [\n    \"BP 167\",\n    \"Suwa hai\",\n    \"Sarbhabi raat raat hai\",\n    \"Chakkar nahi\",\n    \"Atencine mein dard nahi hai\",\n    \"Norvasc 5 raat ko\",\n    \"Ek goli sudo karni hai\",\n    \"Namak kam karna hai\",\n    \"Do hafte baad dikhayein\",\n    \"Cbc 12 check up\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"5 raat ko\",\n      \"frequency\": \"1 day\",\n      \"duration\": \"1 day\",\"instructions\": \"Do not give\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"None\"\n  ],\n  \"investigations_ordered\": [\n    \"Cbc 12 check up\"\n  ],\n  \"advice\": [\n    \"Namak kam karna hai\",\n    \"Do hafte baad dikhayein\"\n  ],\n  \"follow_up\": \"Do hafte baad dikhayein\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "High blood pressure",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No headache",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No chest pain",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No nausea",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No vomiting",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No diarrhea",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No fever",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No chills",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No fatigue",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "No dizziness",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi",
+      "dard nahi"
+    ],
+    "findings": [
+      "BP 167",
+      "Suwa hai",
+      "Sarbhabi raat raat hai",
+      "Chakkar nahi",
+      "Atencine mein dard nahi hai",
+      "Norvasc 5 raat ko",
+      "Ek goli sudo karni hai",
+      "Namak kam karna hai",
+      "Do hafte baad dikhayein",
+      "Cbc 12 check up"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "5 raat ko",
+        "frequency": "1 day",
+        "duration": "1 day",
+        "instructions": "Do not give"
+      }
+    ],
+    "drugs_to_avoid": [
+      "None"
+    ],
+    "investigations_ordered": [
+      "Cbc 12 check up"
+    ],
+    "advice": [
+      "Namak kam karna hai",
+      "Do hafte baad dikhayein"
+    ],
+    "follow_up": "Do hafte baad dikhayein"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 106,
+    "prompt_ms": 33.659,
+    "prompt_per_token_ms": 0.3175377358490566,
+    "prompt_per_second": 3149.2320033274905,
+    "predicted_n": 682,
+    "predicted_ms": 3573.849,
+    "predicted_per_token_ms": 5.247942731277533,
+    "predicted_per_second": 190.55085987124804
+  },
+  "complaint_guard": []
+}

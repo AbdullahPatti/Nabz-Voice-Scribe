@@ -1,0 +1,63 @@
+{
+  "transcript": "A: Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.\nB: خاتون پچپنسار آج بیپیکس ساتر سو آیا سار بھاری رہتا ہے چکر نہیں آتے سینی میں ترد نہیں ہے نورویس کپانچ رات کو ایک گلی شروع کر دی ہے نمکام کرنا ہے دوفت بات بیپی دوارہ چکھا ہے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\"symptom\": \"headache\", \"duration\": \"1 week\"},\n    {\"symptom\": \"fever\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"chest pain\",\n    \"abdominal pain\",\n    \"back pain\",\n    \"joint pain\",\n    \"dizziness\"\n  ],\n  \"findings\": [\n    \"patient is heavy\",\n    \"patient has not had a CBC test\",\n    \"patient has not had a blood pressure check\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorapid\",\n      \"strength\": \"5\",\n      \"dose\": \"once at night\",\"frequency\": \"once daily\",\"duration\": \"2 days\",\"instructions\": \"take one tablet to reduce fever\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"salt\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"monitor for fever and headache\"\n  ],\"follow_up\": \"2 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "chest pain",
+      "abdominal pain",
+      "back pain",
+      "joint pain",
+      "dizziness"
+    ],
+    "findings": [
+      "patient is heavy",
+      "patient has not had a CBC test",
+      "patient has not had a blood pressure check"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "once at night",
+        "frequency": "once daily",
+        "duration": "2 days",
+        "instructions": "take one tablet to reduce fever"
+      }
+    ],
+    "drugs_to_avoid": [
+      "salt"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt intake",
+      "monitor for fever and headache"
+    ],
+    "follow_up": "2 days"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 176,
+    "prompt_ms": 86.788,
+    "prompt_per_token_ms": 0.49311363636363637,
+    "prompt_per_second": 2027.9301285892059,
+    "predicted_n": 296,
+    "predicted_ms": 3416.096,
+    "predicted_per_token_ms": 11.579986440677967,
+    "predicted_per_second": 86.3558869539966
+  }
+}

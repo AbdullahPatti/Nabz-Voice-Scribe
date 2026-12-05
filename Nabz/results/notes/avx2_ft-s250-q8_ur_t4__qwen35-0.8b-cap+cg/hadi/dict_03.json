@@ -1,0 +1,97 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 44\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"nightly insomnia\",\n      \"duration\": \"8 hours\"\n    },\n    {\n      \"symptom\": \"no morning sleep\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning water\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"high blood pressure\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning urine\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning stool\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning breath\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning skin\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning eyes\",\n      \"duration\": \"40 days\"\n    },\n    {\n      \"symptom\": \"no morning feet\",\n      \"duration\": \"40 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 10\",\n    \"Quadroxeras karein\",\n    \"Glastrofax lagzal 400 din mein teen baar\",\n    \"5 din\",\n    \"Dulcolax farq liye cheezein band\",\n    \"Dagrabexaxab kam hojit\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"400 din mein teen baar, 5 din\",\n      \"frequency\": \"400 din mein teen baar, 5 din\",\n      \"duration\": \"400 din\",\n      \"instructions\": \"400 din mein teen baar, 5 din\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Dagrabexaxab\"\n  ],\n  \"investigations_ordered\": [\n    \"Dagrabexaxab\"\n  ],\n  \"advice\": [\n    \"Foran wapas nahi\"\n  ],\n  \"follow_up\": \"400 din\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "nightly insomnia",
+        "duration": "8 hours"
+      },
+      {
+        "symptom": "no morning sleep",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning water",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "high blood pressure",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning urine",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning stool",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning breath",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning skin",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning eyes",
+        "duration": "40 days"
+      },
+      {
+        "symptom": "no morning feet",
+        "duration": "40 days"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "HB 10",
+      "Quadroxeras karein",
+      "Glastrofax lagzal 400 din mein teen baar",
+      "5 din",
+      "Dulcolax farq liye cheezein band",
+      "Dagrabexaxab kam hojit"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "400 din mein teen baar, 5 din",
+        "frequency": "400 din mein teen baar, 5 din",
+        "duration": "400 din",
+        "instructions": "400 din mein teen baar, 5 din"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Dagrabexaxab"
+    ],
+    "investigations_ordered": [
+      "Dagrabexaxab"
+    ],
+    "advice": [
+      "Foran wapas nahi"
+    ],
+    "follow_up": "400 din"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 127,
+    "prompt_ms": 33.099,
+    "prompt_per_token_ms": 0.26062204724409443,
+    "prompt_per_second": 3836.973926704735,
+    "predicted_n": 613,
+    "predicted_ms": 2799.439,
+    "predicted_per_token_ms": 4.574246732026143,
+    "predicted_per_second": 218.61522969423515
+  },
+  "complaint_guard": []
+}

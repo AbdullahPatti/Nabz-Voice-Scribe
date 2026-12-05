@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"pain in the lower back\",\n      \"duration\": \"after eating\"\n    }\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no headache\",\n    \"no dizziness\",\n    \"no chest pain\",\n    \"no shortness of breath\",\n    \"no palpitations\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take 2 spoons of Gavisod\",\n    \"drink plenty of water\",\n    \"avoid spicy food\",\n    \"avoid alcohol\",\n    \"take 2 spoons of Miraculin\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "pain in the lower back",
+        "duration": "after eating"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no headache",
+      "no dizziness",
+      "no chest pain",
+      "no shortness of breath",
+      "no palpitations"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take 2 spoons of Gavisod",
+      "drink plenty of water",
+      "avoid spicy food",
+      "avoid alcohol",
+      "take 2 spoons of Miraculin"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 59.195,
+    "prompt_per_token_ms": 0.5532242990654206,
+    "prompt_per_second": 1807.585100092913,
+    "predicted_n": 255,
+    "predicted_ms": 1814.246,
+    "predicted_per_token_ms": 7.1427007874015755,
+    "predicted_per_second": 140.00306463401324
+  },
+  "complaint_guard": []
+}

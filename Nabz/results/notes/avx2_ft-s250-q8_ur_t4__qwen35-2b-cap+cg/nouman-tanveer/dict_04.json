@@ -1,0 +1,77 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"100 days\"\n    }\n  ],\n  \"negatives\": [\n    \"chest pain\",\n    \"leg pain\",\n    \"fever\",\n    \"nausea\",\n    \"vomiting\",\n    \"diarrhea\",\n    \"constipation\",\n    \"itching\",\n    \"dry mouth\",\n    \"dry eyes\"\n  ],\n  \"findings\": [\n    \"abdominal pain\",\n    \"abdominal tenderness\",\n    \"abdominal distension\",\n    \"abdominal mass\",\n    \"abdominal pain\",\n    \"abdominal pain\",\n    \"abdominal pain\",\n    \"abdominal pain\",\n    \"abdominal pain\",\n    \"abdominal pain\"\n  ],\n  \"allergies\": [\n    \"none\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Novorak\",\n      \"strength\": \"5\",\n      \"dose\": \"5 raat ko\",\n      \"frequency\": \"daily\",\"duration\": \"unknown\",\"instructions\": \"take on empty stomach\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"none\"\n  ],\n  \"investigations_ordered\": [\n    \"none\"\n  ],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"exercise for 2 weeks\",\n    \"exercise after 2 weeks\"\n  ],\n  \"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "100 days"
+      }
+    ],
+    "negatives": [
+      "chest pain",
+      "leg pain",
+      "fever",
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "constipation",
+      "itching",
+      "dry mouth",
+      "dry eyes"
+    ],
+    "findings": [
+      "abdominal pain",
+      "abdominal tenderness",
+      "abdominal distension",
+      "abdominal mass",
+      "abdominal pain",
+      "abdominal pain",
+      "abdominal pain",
+      "abdominal pain",
+      "abdominal pain",
+      "abdominal pain"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "medications": [
+      {
+        "name": "Novorak",
+        "strength": "5",
+        "dose": "5 raat ko",
+        "frequency": "daily",
+        "duration": "unknown",
+        "instructions": "take on empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [
+      "none"
+    ],
+    "investigations_ordered": [
+      "none"
+    ],
+    "advice": [
+      "reduce salt intake",
+      "exercise for 2 weeks",
+      "exercise after 2 weeks"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 59.753,
+    "prompt_per_token_ms": 0.5532685185185185,
+    "prompt_per_second": 1807.4406305959533,
+    "predicted_n": 403,
+    "predicted_ms": 2887.673,
+    "predicted_per_token_ms": 7.183266169154228,
+    "predicted_per_second": 139.21243852749257
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,79 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"abdominal pain\",\n    \"fever\",\n    \"cough\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Amitriax\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"unknown\",\n      \"duration\": \"unknown\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Nexum mentolin inhaler\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"unknown\",\n      \"duration\": \"unknown\",\n      \"instructions\": \"2 puffs daily\"\n    },\n    {\n      \"name\": \"Zartek\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"unknown\",\n      \"duration\": \"unknown\",\n      \"instructions\": \"1 capsule with milk\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Amitriax with food\",\n    \"take Nexum mentolin inhaler 2 puffs daily\",\n    \"take Zartek 1 capsule with milk\"\n  ],\"follow_up\": \"unknown\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "fever",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "cough",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "abdominal pain",
+      "fever",
+      "cough"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Amitriax",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Nexum mentolin inhaler",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "2 puffs daily"
+      },
+      {
+        "name": "Zartek",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "1 capsule with milk"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Amitriax with food",
+      "take Nexum mentolin inhaler 2 puffs daily",
+      "take Zartek 1 capsule with milk"
+    ],
+    "follow_up": "unknown"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 58.368,
+    "prompt_per_token_ms": 0.5404444444444445,
+    "prompt_per_second": 1850.3289473684208,
+    "predicted_n": 451,
+    "predicted_ms": 3014.02,
+    "predicted_per_token_ms": 6.697822222222222,
+    "predicted_per_second": 149.30226076801083
+  }
+}

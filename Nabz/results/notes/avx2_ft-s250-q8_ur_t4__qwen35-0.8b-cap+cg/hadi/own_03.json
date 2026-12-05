@@ -1,0 +1,60 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"45 years old\"\n    },\n    {\n      \"symptom\": \"BP 140\",\n      \"duration\": \"last week\"\n    },\n    {\n      \"symptom\": \"BP 90\",\n      \"duration\": \"current\"\n    },\n    {\n      \"symptom\": \"no medication\",\n      \"duration\": \"current\"\n    },\n    {\n      \"symptom\": \"BP checkup\",\n      \"duration\": \"one week\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 9\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Namak kam karein\",\n    \"BP ek hafte baad ke check karwa hai\"\n  ],\n  \"follow_up\": \"BP ek hafte baad ke check karwa hai\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "45 years old"
+      },
+      {
+        "symptom": "BP 140",
+        "duration": "last week"
+      },
+      {
+        "symptom": "BP 90",
+        "duration": "current"
+      },
+      {
+        "symptom": "no medication",
+        "duration": "current"
+      },
+      {
+        "symptom": "BP checkup",
+        "duration": "one week"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "HB 9"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Namak kam karein",
+      "BP ek hafte baad ke check karwa hai"
+    ],
+    "follow_up": "BP ek hafte baad ke check karwa hai"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 30.262,
+    "prompt_per_token_ms": 0.31197938144329895,
+    "prompt_per_second": 3205.340030401163,
+    "predicted_n": 306,
+    "predicted_ms": 1517.311,
+    "predicted_per_token_ms": 4.974790163934426,
+    "predicted_per_second": 201.01350349401014
+  },
+  "complaint_guard": []
+}

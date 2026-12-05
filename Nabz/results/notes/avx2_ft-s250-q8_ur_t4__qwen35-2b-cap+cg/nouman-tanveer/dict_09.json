@@ -1,0 +1,58 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"nighttime\"\n    },\n    {\n      \"symptom\": \"sore throat\",\n      \"duration\": \"nighttime\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"dry mouth\"\n  ],\n  \"findings\": [\n    \"cough\",\n    \"sore throat\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"valantolix\",\n      \"strength\": \"4 puffs per day\",\n      \"dose\": \"nighttime\",\n      \"frequency\": \"4 times\",\n      \"duration\": \"daily\",\n      \"instructions\": \"do not use more than 4 times per day\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take erythrax with a small amount of dolorodium\",\n    \"do not use more than 4 times per day\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "nighttime"
+      },
+      {
+        "symptom": "sore throat",
+        "duration": "nighttime"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "dry mouth"
+    ],
+    "findings": [
+      "cough",
+      "sore throat"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "valantolix",
+        "strength": "4 puffs per day",
+        "dose": "nighttime",
+        "frequency": "4 times",
+        "duration": "daily",
+        "instructions": "do not use more than 4 times per day"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take erythrax with a small amount of dolorodium",
+      "do not use more than 4 times per day"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 102,
+    "prompt_ms": 60.517,
+    "prompt_per_token_ms": 0.5933039215686274,
+    "prompt_per_second": 1685.4768081696052,
+    "predicted_n": 303,
+    "predicted_ms": 2318.895,
+    "predicted_per_token_ms": 7.678460264900663,
+    "predicted_per_second": 130.2344435604027
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,103 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"cough\",\n      \"duration\": \"1 day\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\",\n    \"cough\"\n  ],\n  \"allergies\": [\n    \"none\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"100 mg\",\n      \"frequency\": \"daily\",\n      \"duration\": \"1 day\",\n      \"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"none\"\n  ],\n  \"investigations_ordered\": [\n    \"none\"\n  ],\n  \"advice\": [\n    \"none\"\n  ],\n  \"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough",
+      "cough"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "100 mg",
+        "frequency": "daily",
+        "duration": "1 day",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [
+      "none"
+    ],
+    "investigations_ordered": [
+      "none"
+    ],
+    "advice": [
+      "none"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 35.44,
+    "prompt_per_token_ms": 0.32814814814814813,
+    "prompt_per_second": 3047.4040632054175,
+    "predicted_n": 541,
+    "predicted_ms": 2853.652,
+    "predicted_per_token_ms": 5.2845407407407405,
+    "predicted_per_second": 189.23120268343862
+  },
+  "complaint_guard": []
+}

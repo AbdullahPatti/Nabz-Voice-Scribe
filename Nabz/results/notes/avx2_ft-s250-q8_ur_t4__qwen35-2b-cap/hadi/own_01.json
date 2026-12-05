@@ -1,0 +1,46 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"neepend\",\n      \"duration\": \"2 mahine\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"swelling nahi\",\n    \"fever nahi\"\n  ],\n  \"findings\": [\n    \"dexamepaira doalka do tabla\",\n    \"halki aksa\",\n    \"serc deli aur ek mahine baad, wapas aayein\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"serc deli aur ek mahine baad, wapas aayein\"\n  ],\n  \"follow_up\": \"ek mahine baad\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "neepend",
+        "duration": "2 mahine"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "swelling nahi",
+      "fever nahi"
+    ],
+    "findings": [
+      "dexamepaira doalka do tabla",
+      "halki aksa",
+      "serc deli aur ek mahine baad, wapas aayein"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "serc deli aur ek mahine baad, wapas aayein"
+    ],
+    "follow_up": "ek mahine baad"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 79,
+    "prompt_ms": 55.666,
+    "prompt_per_token_ms": 0.704632911392405,
+    "prompt_per_second": 1419.1786727984768,
+    "predicted_n": 240,
+    "predicted_ms": 1717.923,
+    "predicted_per_token_ms": 7.187962343096235,
+    "predicted_per_second": 139.12148565447927
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "transcript": "Khatoon, 14 saal. 3 din se bukhar jism mein dard aur aankhone ke petye dard. Platelets 95 1000 hai. Bukharin se humni aara hai. Serafx panadol do goli din mein teen baar. Brufolone lena. Disprin bhi nahi. Paani zyada piyein. Kal mun ka test baad raat kharwa na hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 14\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"body pain\",\n      \"duration\": \"3 days\"\n    },\n    {\n      \"symptom\": \"eye pain\",\n      \"duration\": \"3 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"platelets 95-1000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"panadol\",\n      \"strength\": \"625\",\n      \"dose\": \"2 pills daily\",\n      \"frequency\": \"3 times daily\",\n      \"duration\": \"3 days\",\n      \"instructions\": \"take after fever\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"brufolone\",\n    \"disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"drink plenty of water\",\n    \"do not wash the mouth after the blood test\",\n    \"take panadol 625 after fever\"\n  ],\n  \"follow_up\": \"after blood test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 14
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "body pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "eye pain",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "platelets 95-1000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "panadol",
+        "strength": "625",
+        "dose": "2 pills daily",
+        "frequency": "3 times daily",
+        "duration": "3 days",
+        "instructions": "take after fever"
+      }
+    ],
+    "drugs_to_avoid": [
+      "brufolone",
+      "disprin"
+    ],
+    "investigations_ordered": [
+      "blood test"
+    ],
+    "advice": [
+      "drink plenty of water",
+      "do not wash the mouth after the blood test",
+      "take panadol 625 after fever"
+    ],
+    "follow_up": "after blood test"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 117,
+    "prompt_ms": 62.457,
+    "prompt_per_token_ms": 0.5338205128205128,
+    "prompt_per_second": 1873.2888227100245,
+    "predicted_n": 355,
+    "predicted_ms": 2448.181,
+    "predicted_per_token_ms": 6.915765536723164,
+    "predicted_per_second": 144.5971519262669
+  }
+}

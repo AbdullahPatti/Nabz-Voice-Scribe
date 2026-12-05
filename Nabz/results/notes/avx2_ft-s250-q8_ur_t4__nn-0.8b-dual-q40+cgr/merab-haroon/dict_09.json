@@ -1,0 +1,67 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "witness": "مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "P male 22\nC shortness of breath|-\nF Hb 8\nM Zetro|20|1 tablet|twice daily|2 weeks|-\nM Nitroglycerin|20|2 puffs|once daily|4 days|-\nM Amoxil|-|10 ml|as needed|-|when fever\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zetro",
+        "strength": "20",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "2 weeks",
+        "instructions": null
+      },
+      {
+        "name": "Nitroglycerin",
+        "strength": "20",
+        "dose": "2 puffs",
+        "frequency": "once daily",
+        "duration": "4 days",
+        "instructions": null
+      },
+      {
+        "name": "Amoxil",
+        "strength": null,
+        "dose": "10 ml",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 254,
+    "prompt_ms": 154.855,
+    "prompt_per_token_ms": 0.6096653543307087,
+    "prompt_per_second": 1640.2440993187176,
+    "predicted_n": 78,
+    "predicted_ms": 1279.7,
+    "predicted_per_token_ms": 16.61948051948052,
+    "predicted_per_second": 60.17035242634993
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

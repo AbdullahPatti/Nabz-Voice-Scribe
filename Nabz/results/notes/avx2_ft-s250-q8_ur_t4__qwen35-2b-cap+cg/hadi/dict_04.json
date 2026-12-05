@@ -1,0 +1,59 @@
+{
+  "transcript": "Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"7 hours\"\n    },\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"7 hours\"\n    }\n  ],\n  \"negatives\": [\n    \"CBC\",\n    \"atopic dermatitis\"\n  ],\n  \"findings\": [\n    \"fever\",\n    \"abdominal pain\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorapid\",\n      \"strength\": \"5 mg\",\n      \"dose\": \"at bedtime\",\"frequency\": \"daily\",\"duration\": \"7 days\",\"instructions\": \"take 1 tablet\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"reduce salt intake\",\n    \"take Novorapid at bedtime\",\n    \"take 1 tablet of Novorapid daily for 7 days\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "7 hours"
+      },
+      {
+        "symptom": "fever",
+        "duration": "7 hours"
+      }
+    ],
+    "negatives": [
+      "CBC",
+      "atopic dermatitis"
+    ],
+    "findings": [
+      "fever",
+      "abdominal pain"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5 mg",
+        "dose": "at bedtime",
+        "frequency": "daily",
+        "duration": "7 days",
+        "instructions": "take 1 tablet"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt intake",
+      "take Novorapid at bedtime",
+      "take 1 tablet of Novorapid daily for 7 days"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 58.037,
+    "prompt_per_token_ms": 0.598319587628866,
+    "prompt_per_second": 1671.3475886072677,
+    "predicted_n": 287,
+    "predicted_ms": 2201.212,
+    "predicted_per_token_ms": 7.696545454545454,
+    "predicted_per_second": 129.92842125156506
+  },
+  "complaint_guard": []
+}
