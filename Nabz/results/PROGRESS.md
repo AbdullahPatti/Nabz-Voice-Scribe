@@ -94,7 +94,9 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | complaint guard in the gate | done: in scoring and the app |
 | on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | done on the PC (5.8-6.3 s per dictation, CPU); phone_bundle/nabz/ restaged with the app and nabz-note-0.8b-q4_0.gguf; phone run needs the user |
 | native Android APK | blocked: SDK licences must be accepted by the user |
-| paper draft (`paper/main.tex`, `paper/refs.bib`) | started |
+| paper draft (`paper/main.tex`, `paper/refs.bib`) | results, figure (`paper/fig_tradeoff.pdf`), ethics, citations written 5 Dec; open: co-authors, consent wording/ERC, on-phone measurement; no LaTeX on this PC (build on Overleaf) |
+| app over HTTP on the PC with nn-0.8b-dual Q4_0 (CPU) | done 5 Dec: Hadi dict_10 in 5.9 s; complaint guard corrected a fever flip in the UI output |
+| Nabz-Note v2 (richer negation grammar), dev decision | running (`dl/queue_v2.sh`) |
 
 **Push status (5 Dec):** commits after fe7f655 are local only. Pushing per-clip transcripts of the real speakers was blocked by the session's safety check while the repo is public, and that is the right call: nothing more is pushed until the repo is private. Run `git push` yourself once it is.
 
