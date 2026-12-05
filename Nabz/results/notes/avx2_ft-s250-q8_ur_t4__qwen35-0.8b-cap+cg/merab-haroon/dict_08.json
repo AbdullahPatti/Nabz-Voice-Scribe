@@ -1,0 +1,108 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. Ol baar baad raat hai. Bukhar nahi. Kamarime dard nahi. Pregnant nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din mein farq na pareto do baar aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    },\n    {\n      \"symptom\": \"pain in the back\",\n      \"duration\": \"1 day\"\n    }\n  ],\n  \"negatives\": [\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\"\n  ],\n  \"findings\": [\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\",\n    \"no pain\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood test\",\n    \"urine test\"\n  ],\n  \"advice\": [\n    \"drink more water\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\",\n    \"check the back\"\n  ],\n  \"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "pain in the back",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      },
+      {
+        "symptom": "pain in the back",
+        "duration": "1 day"
+      }
+    ],
+    "negatives": [
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain"
+    ],
+    "findings": [
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain",
+      "no pain"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood test",
+      "urine test"
+    ],
+    "advice": [
+      "drink more water",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back",
+      "check the back"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 36.196,
+    "prompt_per_token_ms": 0.32031858407079644,
+    "prompt_per_second": 3121.8919217593107,
+    "predicted_n": 595,
+    "predicted_ms": 3051.593,
+    "predicted_per_token_ms": 5.137361952861952,
+    "predicted_per_second": 194.65243235254505
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,71 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat se dast lagna hai. Atenol dava ho chukin hai. Dast mein khoon nahi hai. Jism mein torythrocin paani ke kami hai. HB 10 ke baad. ORS eklaz flagell 400 din mein teen baar, 5 din. Doodh Urtelewex cheezein band. Agar peshab karmoja to foran wapas aayein.\nMareeza.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 44\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dust lagna hai\",\n      \"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"ateno-dava ho chukin hai\",\n      \"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"dast mein khoon nahi hai\",\"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"jism mein torythrocin paani ke kami hai\",\"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"HB 10 ke baad\",\"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"ORS eklaz flagell 400 din mein teen baar, 5 din\",\"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"doodh Urtelewex cheezein band\",\"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"agar peshab karmoja to foran wapas aayein\",\"duration\": \"nightly\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"torythrocin paani ke kami hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"doodh Urtelewex cheezein band\"\n  ],\n  \"follow_up\": \"5 din\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "dust lagna hai",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "ateno-dava ho chukin hai",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "dast mein khoon nahi hai",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "jism mein torythrocin paani ke kami hai",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "HB 10 ke baad",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "ORS eklaz flagell 400 din mein teen baar, 5 din",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "doodh Urtelewex cheezein band",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "agar peshab karmoja to foran wapas aayein",
+        "duration": "nightly"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "torythrocin paani ke kami hai"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "doodh Urtelewex cheezein band"
+    ],
+    "follow_up": "5 din"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 127,
+    "prompt_ms": 33.053,
+    "prompt_per_token_ms": 0.26025984251968504,
+    "prompt_per_second": 3842.3138595588907,
+    "predicted_n": 420,
+    "predicted_ms": 2163.202,
+    "predicted_per_token_ms": 5.162773269689738,
+    "predicted_per_second": 193.69434754590645
+  },
+  "complaint_guard": []
+}

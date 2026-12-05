@@ -1,0 +1,65 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopad jalanofi na khane ke baad zyada. Candidate khacadri kaar. Ondane ulti nahi. Warzaar kam nahi waqt. HB 2. HB 20. Pesubahali pait, do hafte. raat ko. Gaviscon ke do chamach shaar. Ivermectin kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"after eating pericarpia\"\n    }\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no diarrhea\",\n    \"no vomiting\",\n    \"no abdominal pain\",\n    \"no weight loss\",\n    \"no recent travel\",\n    \"no recent surgery\",\n    \"no recent medication\",\n    \"no recent infection\"\n  ],\n  \"findings\": [\n    \"abdominal pain\",\n    \"abdominal pain after eating pericarpia\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"gaviscon\",\n      \"strength\": \"2 chamach shaar\",\"dose\": \"take twice daily\",\"frequency\": \"twice daily\",\"duration\": \"for 2 weeks\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"ivermectin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid ivermectin\",\n    \"take gaviscon twice daily after meals for 2 weeks\",\n    \"consult doctor if symptoms persist\"\n  ],\"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "after eating pericarpia"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no diarrhea",
+      "no vomiting",
+      "no abdominal pain",
+      "no weight loss",
+      "no recent travel",
+      "no recent surgery",
+      "no recent medication",
+      "no recent infection"
+    ],
+    "findings": [
+      "abdominal pain",
+      "abdominal pain after eating pericarpia"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "gaviscon",
+        "strength": "2 chamach shaar",
+        "dose": "take twice daily",
+        "frequency": "twice daily",
+        "duration": "for 2 weeks",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [
+      "ivermectin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid ivermectin",
+      "take gaviscon twice daily after meals for 2 weeks",
+      "consult doctor if symptoms persist"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 105,
+    "prompt_ms": 60.281,
+    "prompt_per_token_ms": 0.5741047619047619,
+    "prompt_per_second": 1741.8423715598615,
+    "predicted_n": 347,
+    "predicted_ms": 2505.356,
+    "predicted_per_token_ms": 7.240913294797688,
+    "predicted_per_second": 138.1041257210552
+  },
+  "complaint_guard": []
+}

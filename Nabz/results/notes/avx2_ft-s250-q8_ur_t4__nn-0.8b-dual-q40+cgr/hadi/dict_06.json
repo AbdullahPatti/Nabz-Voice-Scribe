@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": "خاتون تیس سال پیٹ کیوں پر جلن ہوتی ہے کھانے گواتھ زیادہ کندی یہ کھٹے دکھا ہر اندے نے اولٹی نہیں وزن کم نہیں ہوا ریسک بھی سبہ خری پیٹ دو تیر آت کو گیویس کون کے دو چھاہر میچ کم کریں",
+  "raw": "P female 30\nC burning urination|-\nN ear pain\nN vomiting\nM Risac|20|2 puffs|-|2 weeks|on an empty stomach\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no ear pain",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risac",
+        "strength": "20",
+        "dose": "2 puffs",
+        "frequency": null,
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 250,
+    "prompt_ms": 373.494,
+    "prompt_per_token_ms": 1.4939760000000002,
+    "prompt_per_second": 669.354795525497,
+    "predicted_n": 43,
+    "predicted_ms": 696.747,
+    "predicted_per_token_ms": 16.589214285714284,
+    "predicted_per_second": 60.28013037731056
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

@@ -1,0 +1,57 @@
+{
+  "transcript": "A: Man, 35 years. Solu-Cortan fever for 2 days. No cough. No breathing problems. Panadolvan deres fever. Worms hot water goli golias, 3 times a day. Come back, if not better, in 3 days.\nB: اپنے اپنے اپنے پڑھے سوڑھا اور اپنے اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا اور اپنے سوڑھا",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"breathing problems\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Solu-Cortan\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": \"2 days\",\"instructions\": \"take for fever\"\n    },\n    {\n      \"name\": \"Panadolvan\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\"instructions\": \"take for fever\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"return in 3 days if not better\"\n  ],\"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "breathing problems"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Solu-Cortan",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": "2 days",
+        "instructions": "take for fever"
+      },
+      {
+        "name": "Panadolvan",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take for fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "return in 3 days if not better"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 169,
+    "prompt_ms": 86.892,
+    "prompt_per_token_ms": 0.5141538461538462,
+    "prompt_per_second": 1944.9431478156794,
+    "predicted_n": 274,
+    "predicted_ms": 3245.486,
+    "predicted_per_token_ms": 11.888227106227106,
+    "predicted_per_second": 84.11683180885699
+  }
+}

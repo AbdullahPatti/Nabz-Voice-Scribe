@@ -1,0 +1,51 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months. Warsons years. No swelling. No fever. Panadolol 2 tablets twice a day. Larki exercises daily. Come back in one month.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"knee pain\",\n      \"duration\": \"2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"no swelling\",\n    \"no fever\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadolol\",\n      \"strength\": \"2 tablets\",\n      \"dose\": \"twice a day\",\n      \"frequency\": \"daily\",\n      \"duration\": \"2 months\",\n      \"instructions\": \"taken twice daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"continue exercise\",\n    \"come back in one month\"\n  ],\n  \"follow_up\": \"one month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadolol",
+        "strength": "2 tablets",
+        "dose": "twice a day",
+        "frequency": "daily",
+        "duration": "2 months",
+        "instructions": "taken twice daily"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "continue exercise",
+      "come back in one month"
+    ],
+    "follow_up": "one month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 60,
+    "prompt_ms": 47.164,
+    "prompt_per_token_ms": 0.7860666666666667,
+    "prompt_per_second": 1272.1567297091,
+    "predicted_n": 240,
+    "predicted_ms": 1754.711,
+    "predicted_per_token_ms": 7.341887029288703,
+    "predicted_per_second": 136.20476534312488
+  },
+  "complaint_guard": []
+}

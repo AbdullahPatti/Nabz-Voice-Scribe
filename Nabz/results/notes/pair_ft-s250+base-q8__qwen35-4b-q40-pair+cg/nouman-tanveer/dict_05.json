@@ -1,0 +1,59 @@
+{
+  "transcript": "A: Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai. Mareeza.\nB: مرد پنیا سال شوگر کا پر آنہ مریز نہار مو شوگر ایک سی اور کانے گئی بعد دو سو خط پہلے گلکو فیز پنسو دین میں دو بار لی رہا تھا اب لکو فیز ہزار دین میں دو بار کانے کے ساتھ تین میں ہی نی وال لیے شوگر ٹیشٹ کروائی ہے پیروں میں سن ہونا نہیں ہے اُس اُس اُس اُس اُس اُس",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"diabetes mellitus\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"no pain in feet\"\n  ],\n  \"findings\": [\n    \"diabetes mellitus\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glycomet\",\n      \"strength\": \"500\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"with meals\",\n      \"duration\": \"3 months\",\"instructions\": \"take after meals\"\n    },\n    {\n      \"name\": \"Glycomet\",\n      \"strength\": \"1000\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"with meals\",\n      \"duration\": \"3 months\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood sugar test\"\n  ],\n  \"advice\": [],\"follow_up\": \"blood sugar test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "diabetes mellitus",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "no pain in feet"
+    ],
+    "findings": [
+      "diabetes mellitus"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glycomet",
+        "strength": "500",
+        "dose": "twice daily",
+        "frequency": "with meals",
+        "duration": "3 months",
+        "instructions": "take after meals"
+      },
+      {
+        "name": "Glycomet",
+        "strength": "1000",
+        "dose": "twice daily",
+        "frequency": "with meals",
+        "duration": "3 months",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar test"
+    ],
+    "advice": [],
+    "follow_up": "blood sugar test"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 225,
+    "prompt_ms": 92.655,
+    "prompt_per_token_ms": 0.4118,
+    "prompt_per_second": 2428.3632831471587,
+    "predicted_n": 297,
+    "predicted_ms": 3469.564,
+    "predicted_per_token_ms": 11.721499999999999,
+    "predicted_per_second": 85.3133131425159
+  },
+  "complaint_guard": []
+}

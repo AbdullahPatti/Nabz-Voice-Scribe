@@ -1,0 +1,61 @@
+{
+  "transcript": "Woman, 45 years, her day in the evening. For one week BP 140 or 90, no problem. With eyesight, no vomiting. Panadolvan needed 8 less salt. BP check again, after one week.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"eye strain\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"vomiting\",\n      \"duration\": \"1 week\"\n    },\n    {\n      \"symptom\": \"salt intake\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"no problem\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"BP 140/90\",\n    \"eyesight normal\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Panadolvan 8 less salt\",\n    \"check BP again after one week\"\n  ],\n  \"follow_up\": \"BP check again after one week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "eye strain",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "nausea",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "vomiting",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "salt intake",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "no problem",
+      "no vomiting"
+    ],
+    "findings": [
+      "BP 140/90",
+      "eyesight normal"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Panadolvan 8 less salt",
+      "check BP again after one week"
+    ],
+    "follow_up": "BP check again after one week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 69,
+    "prompt_ms": 31.247,
+    "prompt_per_token_ms": 0.4528550724637681,
+    "prompt_per_second": 2208.2119883508817,
+    "predicted_n": 301,
+    "predicted_ms": 1524.44,
+    "predicted_per_token_ms": 5.081466666666667,
+    "predicted_per_second": 196.7935766576579
+  },
+  "complaint_guard": []
+}

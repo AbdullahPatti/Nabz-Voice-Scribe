@@ -1,0 +1,69 @@
+{
+  "transcript": "Mard, 55 saal. Sugar Kaan. Kuranah Mareez. Nexum harnon. Sugar eksofasil aur khane ke baad, 200 saal. Penicillin glycofez paanch ml din mein paanch ml din mein do baar, lena hai. Agar glycofec 1000 din mein do baar, khane ke saad. 3 mahine wala subah nahi.\nGorkas karwana hai. Pairon mein sun khoonna nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"sugar\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"kuranah\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"pairon mein sun khoonna nahi hai\"\n  ],\n  \"findings\": [\n    \"nakhusha\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"nexum\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"unknown\",\n      \"duration\": \"unknown\",\"instructions\": \"take 200 ml twice daily after meals\"\n    },\n    {\n      \"name\": \"glycofec\",\n      \"strength\": \"1000\",\n      \"dose\": \"5 ml\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"3 months\",\n      \"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"penicillin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"gorkas karwana hai\",\n    \"pairon mein sun khoonna nahi hai\"\n  ],\"follow_up\": \"unknown\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "sugar",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "kuranah",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "pairon mein sun khoonna nahi hai"
+    ],
+    "findings": [
+      "nakhusha"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "nexum",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "take 200 ml twice daily after meals"
+      },
+      {
+        "name": "glycofec",
+        "strength": "1000",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "3 months",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [
+      "penicillin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "gorkas karwana hai",
+      "pairon mein sun khoonna nahi hai"
+    ],
+    "follow_up": "unknown"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 135,
+    "prompt_ms": 63.628,
+    "prompt_per_token_ms": 0.4713185185185185,
+    "prompt_per_second": 2121.70742440435,
+    "predicted_n": 377,
+    "predicted_ms": 2626.955,
+    "predicted_per_token_ms": 6.9865824468085105,
+    "predicted_per_second": 143.1314963522405
+  }
+}

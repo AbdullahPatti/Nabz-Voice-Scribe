@@ -1,0 +1,48 @@
+{
+  "transcript": "A: Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.\nB: اتون تیشال پیرڈ کے پر جلد ہوتی ہے کھانے کے بارسیا تھا کہاں دیئے کرٹے دگار ہون دے نے اولٹی نہیں وزن کم نہیں ہوا ریسیک بھی سبا خالی پیرڈ دو ہفتے رات کو گیوی سون کے دو چمچے چائے اور مجھ کم کریں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"itching\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"weight loss\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"chocolate\",\n    \"miracle\"\n  ],\n  \"investigations_ordered\": [\n    \"gastric lavage\"\n  ],\n  \"advice\": [\n    \"avoid spicy food\",\n    \"avoid tea\",\n    \"avoid milk\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "weight loss"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "chocolate",
+      "miracle"
+    ],
+    "investigations_ordered": [
+      "gastric lavage"
+    ],
+    "advice": [
+      "avoid spicy food",
+      "avoid tea",
+      "avoid milk"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 195,
+    "prompt_ms": 89.402,
+    "prompt_per_token_ms": 0.4584717948717949,
+    "prompt_per_second": 2181.1592581821433,
+    "predicted_n": 185,
+    "predicted_ms": 2180.406,
+    "predicted_per_token_ms": 11.850032608695653,
+    "predicted_per_second": 84.3879534361949
+  },
+  "complaint_guard": []
+}

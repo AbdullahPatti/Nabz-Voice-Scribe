@@ -1,0 +1,61 @@
+{
+  "transcript": "A: Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.\nB: مارض بائیس آل رات کو ساتھ کی تقلیف اور سیننے سے سیٹی کی آس آتی ہے کہ براہد ہون دیگے بخار نہیں ویلنٹولی انہیلر ضرورت پر دو پف دین میں چارد فاصر زیادہ نہیں رات کو رٹک ایک گولی دول ہور دوے سے بچے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"shortness of breath\", \"duration\": \"nighttime\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"nighttime\"}\n  ],\n  \"negatives\": [\n    \"fever\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Valantolix\",\n      \"strength\": \"inhaler\",\n      \"dose\": \"2 puffs daily\",\n      \"frequency\": \"as needed\",\n      \"duration\": \"nighttime\",\"instructions\": \"do not exceed 2 puffs\"\n    },\n    {\n      \"name\": \"Erythromycin\",\n      \"strength\": \"625 mg\",\n      \"dose\": \"1 tablet\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"not specified\",\"instructions\": \"take with food\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"CBC\"\n  ],\n  \"advice\": [],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": "nighttime"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "nighttime"
+      }
+    ],
+    "negatives": [
+      "fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Valantolix",
+        "strength": "inhaler",
+        "dose": "2 puffs daily",
+        "frequency": "as needed",
+        "duration": "nighttime",
+        "instructions": "do not exceed 2 puffs"
+      },
+      {
+        "name": "Erythromycin",
+        "strength": "625 mg",
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": "not specified",
+        "instructions": "take with food"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 187,
+    "prompt_ms": 94.242,
+    "prompt_per_token_ms": 0.5039679144385028,
+    "prompt_per_second": 1984.2533053203454,
+    "predicted_n": 296,
+    "predicted_ms": 3389.137,
+    "predicted_per_token_ms": 11.4886,
+    "predicted_per_second": 87.04280765280365
+  },
+  "complaint_guard": []
+}

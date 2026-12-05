@@ -1,0 +1,58 @@
+{
+  "transcript": "Mardar, 40 saal. Kal raat se dast lagna hai. Acyclovir dapha ho karein. Dastimex khoon nahi hai. Jism mein thoraan. Thori paani ke kami hai. Hard dast ke baad. ORAS ka ek goliast. Flagyl 400 din mein teen baar, 5 din. Doodh ho raha. Tali hui cheeze band. Agar peshab kam ho jai. Toforan wapas aayein.\nGah, Gah.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 40\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"painful urination\",\n      \"duration\": \"since last night\"\n    }\n  ],\n  \"negatives\": [\n    \"no blood in urine\",\n    \"no fever\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no dysuria\"\n  ],\n  \"findings\": [\n    \"decreased urine output\",\n    \"history of trauma to the penis\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Flagyl\",\n      \"strength\": \"400 mg\",\n      \"dose\": \"3 times daily\",\n      \"frequency\": \"for 5 days\",\"duration\": \"5 days\",\"instructions\": \"take as prescribed\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink plenty of water\",\n    \"avoid dairy products\",\n    \"avoid sexual intercourse\",\n    \"consult doctor if symptoms persist\"\n  ],\"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 40
+    },
+    "complaints": [
+      {
+        "symptom": "painful urination",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no blood in urine",
+      "no fever",
+      "no vomiting",
+      "no diarrhea",
+      "no dysuria"
+    ],
+    "findings": [
+      "decreased urine output",
+      "history of trauma to the penis"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Flagyl",
+        "strength": "400 mg",
+        "dose": "3 times daily",
+        "frequency": "for 5 days",
+        "duration": "5 days",
+        "instructions": "take as prescribed"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water",
+      "avoid dairy products",
+      "avoid sexual intercourse",
+      "consult doctor if symptoms persist"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 142,
+    "prompt_ms": 63.93,
+    "prompt_per_token_ms": 0.4502112676056338,
+    "prompt_per_second": 2221.17941498514,
+    "predicted_n": 292,
+    "predicted_ms": 2169.801,
+    "predicted_per_token_ms": 7.4563608247422675,
+    "predicted_per_second": 134.11368139290192
+  }
+}

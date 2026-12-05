@@ -1,0 +1,81 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"1 month\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"1 month\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"hemoglobin 8\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Amitriptyline\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": null,\n      \"duration\": null,\n      \"instructions\": \"take at night\"\n    },\n    {\n      \"name\": \"Nexium\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": \"2 puffs/day\",\n      \"duration\": null,\n      \"instructions\": \"take on empty stomach\"\n    },\n    {\n      \"name\": \"Mentholin inhaler\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": \"2 puffs/day\",\n      \"duration\": null,\n      \"instructions\": \"take on empty stomach\"\n    },\n    {\n      \"name\": \"Zytexane\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": \"at night\",\n      \"duration\": null,\n      \"instructions\": \"take with milk\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"avoid spicy food\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 month"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "1 month"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "hemoglobin 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Amitriptyline",
+        "strength": null,
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "instructions": "take at night"
+      },
+      {
+        "name": "Nexium",
+        "strength": null,
+        "dose": null,
+        "frequency": "2 puffs/day",
+        "duration": null,
+        "instructions": "take on empty stomach"
+      },
+      {
+        "name": "Mentholin inhaler",
+        "strength": null,
+        "dose": null,
+        "frequency": "2 puffs/day",
+        "duration": null,
+        "instructions": "take on empty stomach"
+      },
+      {
+        "name": "Zytexane",
+        "strength": null,
+        "dose": null,
+        "frequency": "at night",
+        "duration": null,
+        "instructions": "take with milk"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "avoid spicy food"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 69.583,
+    "prompt_per_token_ms": 0.644287037037037,
+    "prompt_per_second": 1552.1032436083526,
+    "predicted_n": 416,
+    "predicted_ms": 4604.101,
+    "predicted_per_token_ms": 11.094219277108433,
+    "predicted_per_second": 90.13703218065807
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

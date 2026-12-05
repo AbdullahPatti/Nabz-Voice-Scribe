@@ -1,0 +1,56 @@
+{
+  "transcript": "A: Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.\nB: اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"swelling\",\n    \"fever\"\n  ],\n  \"findings\": [\n    \"mild tenderness\"\n  ],\n  \"allergies\": [\n    \"sulfa\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Dexamethasone\",\n      \"strength\": \"0.5 mg\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"1 month\",\"instructions\": \"return after 1 month\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"sulfa\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"return after 1 month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "pain",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "swelling",
+      "fever"
+    ],
+    "findings": [
+      "mild tenderness"
+    ],
+    "allergies": [
+      "sulfa"
+    ],
+    "medications": [
+      {
+        "name": "Dexamethasone",
+        "strength": "0.5 mg",
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": "1 month",
+        "instructions": "return after 1 month"
+      }
+    ],
+    "drugs_to_avoid": [
+      "sulfa"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "return after 1 month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 150,
+    "prompt_ms": 106.091,
+    "prompt_per_token_ms": 0.7072733333333333,
+    "prompt_per_second": 1413.8805365205344,
+    "predicted_n": 257,
+    "predicted_ms": 2983.43,
+    "predicted_per_token_ms": 11.6540234375,
+    "predicted_per_second": 85.80727551844689
+  },
+  "complaint_guard": []
+}

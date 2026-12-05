@@ -1,0 +1,55 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Percopra\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"Kharish baad zyada kaan dikharti\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"Ulti nahi\",\n    \"Vazan kam nahi waqt\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Dicveran\",\n      \"strength\": \"unknown\",\"dose\": \"unknown\",\"frequency\": \"unknown\",\"duration\": \"unknown\",\"instructions\": \"unknown\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Risac 20 subah khali pait, do aath ko\",\n    \"Gaviscon ke do chamach chakkar. Mixte kam karein.\"\n  ],\"follow_up\": \"unknown\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "Percopra",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "Kharish baad zyada kaan dikharti",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "Ulti nahi",
+      "Vazan kam nahi waqt"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Dicveran",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "unknown"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Risac 20 subah khali pait, do aath ko",
+      "Gaviscon ke do chamach chakkar. Mixte kam karein."
+    ],
+    "follow_up": "unknown"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 100,
+    "prompt_ms": 60.408,
+    "prompt_per_token_ms": 0.6040800000000001,
+    "prompt_per_second": 1655.4098794861607,
+    "predicted_n": 286,
+    "predicted_ms": 2085.39,
+    "predicted_per_token_ms": 7.317157894736842,
+    "predicted_per_second": 136.66508422884928
+  },
+  "complaint_guard": []
+}

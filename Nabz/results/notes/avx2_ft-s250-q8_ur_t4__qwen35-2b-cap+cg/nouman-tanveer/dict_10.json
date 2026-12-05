@@ -1,0 +1,59 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"abdominal pain\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"diarrhea\",\n    \"penicillin allergy\",\n    \"zinc deficiency\"\n  ],\n  \"findings\": [\n    \"abdominal pain\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"zyrtec\",\n      \"strength\": \"10 mg\",\n      \"dose\": \"10 mg\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"10 days\",\n      \"instructions\": \"check with doctor after one month\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"octamycin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"consult doctor after one month\"\n  ],\n  \"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "abdominal pain",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "diarrhea",
+      "penicillin allergy",
+      "zinc deficiency"
+    ],
+    "findings": [
+      "abdominal pain"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "zyrtec",
+        "strength": "10 mg",
+        "dose": "10 mg",
+        "frequency": "twice daily",
+        "duration": "10 days",
+        "instructions": "check with doctor after one month"
+      }
+    ],
+    "drugs_to_avoid": [
+      "octamycin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "consult doctor after one month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 57.463,
+    "prompt_per_token_ms": 0.5085221238938054,
+    "prompt_per_second": 1966.4827802237962,
+    "predicted_n": 291,
+    "predicted_ms": 2232.404,
+    "predicted_per_token_ms": 7.697944827586207,
+    "predicted_per_second": 129.90480217738366
+  },
+  "complaint_guard": []
+}

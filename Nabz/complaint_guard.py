@@ -74,6 +74,22 @@ def guard(note, transcript):
     return note, moved
 
 
+def recover(note, transcript):
+    """Post hoc (added after the test run, RUN_NOTES): a grammar symptom the transcript only ever says with a
+    negation, and that the note does not mention at all, is added to the negatives."""
+    have = " ".join((note.get("negatives") or []) +
+                    [c.get("symptom") or "" for c in note.get("complaints") or []]).lower()
+    added = []
+    for en in EN_SYM:
+        if en in have or len(note["negatives"]) >= 10:
+            continue
+        ok, ev = negated_only(transcript, en)
+        if ok:
+            note["negatives"].append("no " + en)
+            added.append((en, ev))
+    return note, added
+
+
 def selftest():
     n = {"complaints": [{"symptom": "fever", "duration": None}, {"symptom": "cough", "duration": None},
                         {"symptom": "headache", "duration": "2 days"}], "negatives": []}
@@ -83,6 +99,8 @@ def selftest():
     n = {"complaints": [{"symptom": "fever", "duration": None}], "negatives": []}
     assert guard(n, "Bukhar hai. Kal bukhar nahi tha.")[0]["complaints"], "said once without negation: keep"
     assert guard({"complaints": [{"symptom": "dizziness"}], "negatives": []}, "Chakkar nahi aate.")[1]
+    n, added = recover({"complaints": [], "negatives": ["no cough"]}, "Bukhar nahi hai, khansi nahi. Sar dard hai.")
+    assert n["negatives"] == ["no cough", "no fever"], n
     from synth_notes import SYM_EN as GRAMMAR
     assert SYM_EN == GRAMMAR, "SYM_EN is out of date with synth_notes.py"
     print("selftest ok")
@@ -91,6 +109,7 @@ def selftest():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", nargs="+")
+    ap.add_argument("--recover", action="store_true", help="also add unmentioned negated symptoms (post hoc); -> +cgr")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args()
     if args.selftest:
@@ -104,10 +123,14 @@ def main():
             d["note"], moved = guard(d["note"], d.get("transcript") or "")
             d["complaint_guard"] = moved
             total += len(moved)
-            out = RESULTS / "notes" / (run + "+cg") / f.parent.name / f.name
+            if args.recover:
+                d["note"], added = recover(d["note"], d.get("transcript") or "")
+                d["negatives_recovered"] = added
+                total += len(added)
+            out = RESULTS / "notes" / (run + ("+cgr" if args.recover else "+cg")) / f.parent.name / f.name
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(json.dumps(d, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"{run}: {total} complaints moved to negatives")
+        print(f"{run}: {total} complaints moved / negatives added")
 
 
 if __name__ == "__main__":

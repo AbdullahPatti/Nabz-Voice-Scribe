@@ -1,0 +1,53 @@
+{
+  "transcript": "A: Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.\nB: خطون شبی سال دو دین سے پیشا میں جلن ہے اور بار بار آتا ہے بوخار نہیں کمر میں درد ہے پرگنن نہیں ہے سیپرو پانسو دین میں دو بار 3 دین پانیز یادا پیئے شاو کو ٹیشٹ کروالے 3 دین میں فرقنا پرے تو دبارا آئے",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dysuria\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"frequency\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"flank pain\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"pregnancy\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"urine test\"\n  ],\n  \"advice\": [\n    \"drink plenty of water in the evening\",\n    \"repeat urine test in 3 days\",\n    \"return if no improvement in 3 days\"\n  ],\n  \"follow_up\": \"3 days\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "dysuria",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "frequency",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "flank pain",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "pregnancy"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "urine test"
+    ],
+    "advice": [
+      "drink plenty of water in the evening",
+      "repeat urine test in 3 days",
+      "return if no improvement in 3 days"
+    ],
+    "follow_up": "3 days"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 200,
+    "prompt_ms": 93.719,
+    "prompt_per_token_ms": 0.468595,
+    "prompt_per_second": 2134.0389888923273,
+    "predicted_n": 248,
+    "predicted_ms": 2804.342,
+    "predicted_per_token_ms": 11.353611336032388,
+    "predicted_per_second": 88.07770236297854
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,99 @@
+{
+  "transcript": "Mareez mard, 28 saal. 5 din se test bukhar hai. Sar dard ho rukam. Zoi bilk hai. Kaan dard nahi raat. No cough. Thand lagna bhi. Ulti nahi hai. Dastan hai hai. Tafiqa test polisepoliti bhi hai. Exomex 500 rozana, ek goli 7 din. Paradol do goli din mein teen baar. jab bukhar ho. 3 din baad du baar aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 28\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"5 din\"\n    },\n    {\n      \"symptom\": \"dard\",\n      \"duration\": \"sar\"\n    },\n    {\n      \"symptom\": \"zoi\",\n      \"duration\": \"bilk\"\n    },\n    {\n      \"symptom\": \"kaan\",\n      \"duration\": \"dard nahi raat\"\n    },\n    {\n      \"symptom\": \"thand\",\n      \"duration\": \"lagna bhi\"\n    },\n    {\n      \"symptom\": \"ulti\",\n      \"duration\": \"nahi hai\"\n    },\n    {\n      \"symptom\": \"dastan\",\n      \"duration\": \"hai\"\n    },\n    {\n      \"symptom\": \"tafiqa\",\n      \"duration\": \"test polisepoliti bhi hai\"\n    },\n    {\n      \"symptom\": \"exomex\",\n      \"duration\": \"500 rozana, ek goli 7 din\"\n    },\n    {\n      \"symptom\": \"paradol\",\n      \"duration\": \"do goli din mein teen baar\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi hai\"\n  ],\n  \"findings\": [\n    \"5 din se test bukhar hai\",\n    \"sar dard ho rukam\",\n    \"Zoi bilk hai\",\n    \"Kaan dard nahi raat\",\n    \"No cough\",\n    \"Thand lagna bhi\",\n    \"Ulti nahi hai\",\n    \"Dastan hai hai\",\n    \"Tafiqa test polisepoliti bhi hai\",\n    \"Exomex 500 rozana, ek goli 7 din\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Paradol\",\n      \"strength\": \"do goli din mein teen baar\",\n      \"dose\": \"500 mg\",\n      \"frequency\": \"do goli din mein teen baar\",\n      \"duration\": \"500 mg\",\n      \"instructions\": \"do goli din mein teen baar\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"Tafiqa test polisepoliti\"\n  ],\n  \"advice\": [\n    \"Exomex 500 rozana, ek goli 7 din\"\n  ],\n  \"follow_up\": \"3 din baad du baar aayein\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 28
+    },
+    "complaints": [
+      {
+        "symptom": "bukhar",
+        "duration": "5 din"
+      },
+      {
+        "symptom": "dard",
+        "duration": "sar"
+      },
+      {
+        "symptom": "zoi",
+        "duration": "bilk"
+      },
+      {
+        "symptom": "kaan",
+        "duration": "dard nahi raat"
+      },
+      {
+        "symptom": "thand",
+        "duration": "lagna bhi"
+      },
+      {
+        "symptom": "ulti",
+        "duration": "nahi hai"
+      },
+      {
+        "symptom": "dastan",
+        "duration": "hai"
+      },
+      {
+        "symptom": "tafiqa",
+        "duration": "test polisepoliti bhi hai"
+      },
+      {
+        "symptom": "exomex",
+        "duration": "500 rozana, ek goli 7 din"
+      },
+      {
+        "symptom": "paradol",
+        "duration": "do goli din mein teen baar"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi hai"
+    ],
+    "findings": [
+      "5 din se test bukhar hai",
+      "sar dard ho rukam",
+      "Zoi bilk hai",
+      "Kaan dard nahi raat",
+      "No cough",
+      "Thand lagna bhi",
+      "Ulti nahi hai",
+      "Dastan hai hai",
+      "Tafiqa test polisepoliti bhi hai",
+      "Exomex 500 rozana, ek goli 7 din"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paradol",
+        "strength": "do goli din mein teen baar",
+        "dose": "500 mg",
+        "frequency": "do goli din mein teen baar",
+        "duration": "500 mg",
+        "instructions": "do goli din mein teen baar"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Tafiqa test polisepoliti"
+    ],
+    "advice": [
+      "Exomex 500 rozana, ek goli 7 din"
+    ],
+    "follow_up": "3 din baad du baar aayein"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 138,
+    "prompt_ms": 35.594,
+    "prompt_per_token_ms": 0.2579275362318841,
+    "prompt_per_second": 3877.057931111985,
+    "predicted_n": 657,
+    "predicted_ms": 3192.622,
+    "predicted_per_token_ms": 4.866801829268293,
+    "predicted_per_second": 205.4737454042477
+  },
+  "complaint_guard": []
+}

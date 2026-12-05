@@ -1,0 +1,68 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi pela balgham aur halka bukhar. Saans mein phoolta seene pet dexam ke dain. Talaft hawa zaroorat hai. Augmentin 625 din mein do baar. 5 din khansi kar seeraf do chamach din mein teen baar. Cigarette band karniye check up. Crest X-ray karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"khansi\",\n      \"duration\": \"1 hafte\"\n    },\n    {\n      \"symptom\": \"pela\",\n      \"duration\": \"1 hafte\"\n    },\n    {\n      \"symptom\": \"balgham\",\n      \"duration\": \"1 hafte\"\n    },\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"1 hafte\"\n    }\n  ],\n  \"negatives\": [\n    \"saans mein phoolta seene pet dexam ke dain\",\n    \"talaft hawa zaroorat hai\"\n  ],\n  \"findings\": [\n    \"khansi pela balgham aur halka bukhar\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"2 baar din mein\",\"frequency\": \"daily\",\"duration\": \"5 din\",\"instructions\": \"khansi kar seeraf do chamach din mein teen baar\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"cigarette\"\n  ],\n  \"investigations_ordered\": [\n    \"check up\",\n    \"Crest X-ray\"\n  ],\n  \"advice\": [\n    \"cigarette band karniye\"\n  ],\n  \"follow_up\": \"check up\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "khansi",
+        "duration": "1 hafte"
+      },
+      {
+        "symptom": "pela",
+        "duration": "1 hafte"
+      },
+      {
+        "symptom": "balgham",
+        "duration": "1 hafte"
+      },
+      {
+        "symptom": "bukhar",
+        "duration": "1 hafte"
+      }
+    ],
+    "negatives": [
+      "saans mein phoolta seene pet dexam ke dain",
+      "talaft hawa zaroorat hai"
+    ],
+    "findings": [
+      "khansi pela balgham aur halka bukhar"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 baar din mein",
+        "frequency": "daily",
+        "duration": "5 din",
+        "instructions": "khansi kar seeraf do chamach din mein teen baar"
+      }
+    ],
+    "drugs_to_avoid": [
+      "cigarette"
+    ],
+    "investigations_ordered": [
+      "check up",
+      "Crest X-ray"
+    ],
+    "advice": [
+      "cigarette band karniye"
+    ],
+    "follow_up": "check up"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 116,
+    "prompt_ms": 59.737,
+    "prompt_per_token_ms": 0.5149741379310345,
+    "prompt_per_second": 1941.8450876341294,
+    "predicted_n": 382,
+    "predicted_ms": 2544.312,
+    "predicted_per_token_ms": 6.677984251968503,
+    "predicted_per_second": 149.7457858941828
+  }
+}

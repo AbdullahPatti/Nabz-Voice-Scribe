@@ -1,0 +1,52 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months. Warsons years. No swelling. No fever. Panadolol 2 tablets twice a day. Larki exercises daily. Come back in one month.",
+  "witness": "ہمیں 60 ایرز نیپن فر 2 منز ورسن سکیرز نوز ویلن نو فیور پاندول 2 تبلرٹز 2 ایرز اگی لائی تکسرسیز دیلی کم بیکن 1 منگت",
+  "raw": "P female 60\nC knee pain|2 months\nN swelling\nN fever\nM Panadol|-|2 tablets|twice daily|-|-\nD light daily exercise\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "light daily exercise"
+    ],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 188,
+    "prompt_ms": 145.8,
+    "prompt_per_token_ms": 0.7755319148936171,
+    "prompt_per_second": 1289.4375857338819,
+    "predicted_n": 44,
+    "predicted_ms": 717.691,
+    "predicted_per_token_ms": 16.690488372093025,
+    "predicted_per_second": 59.91436425982769
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

@@ -1,0 +1,58 @@
+{
+  "transcript": "A: Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.\nB: مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no vomiting\"\n  ],\n  \"findings\": [\n    \"wheezing heard on auscultation\",\n    \"hemoglobin 8\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Nexum\",\n      \"strength\": \"2 puff\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"twice daily\",\"duration\": \"2 days\",\"instructions\": \"take 2 puffs twice daily for 2 days\"}\n    ],\n    \"drugs_to_avoid\": [\n      \"Amoxicillin\"\n    ],\"investigations_ordered\": [\n      \"CBC\"\n    ],\"advice\": [\n      \"avoid spicy food\",\n      \"avoid cold drinks\"\n    ],\"follow_up\": \"next day\"\n  }",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no vomiting"
+    ],
+    "findings": [
+      "wheezing heard on auscultation",
+      "hemoglobin 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Nexum",
+        "strength": "2 puff",
+        "dose": "twice daily",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take 2 puffs twice daily for 2 days"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Amoxicillin"
+    ],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "avoid spicy food",
+      "avoid cold drinks"
+    ],
+    "follow_up": "next day"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 190,
+    "prompt_ms": 90.289,
+    "prompt_per_token_ms": 0.47520526315789474,
+    "prompt_per_second": 2104.3537972510494,
+    "predicted_n": 261,
+    "predicted_ms": 3114.117,
+    "predicted_per_token_ms": 11.977373076923078,
+    "predicted_per_second": 83.49076158667128
+  },
+  "complaint_guard": []
+}

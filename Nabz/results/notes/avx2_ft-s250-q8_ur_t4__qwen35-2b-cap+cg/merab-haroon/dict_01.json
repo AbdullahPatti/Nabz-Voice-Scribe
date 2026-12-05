@@ -1,0 +1,86 @@
+{
+  "transcript": "Telford mard 25 saal, 5 din se test bukhar hai. Sar dard do kamzori bhi hai. Candai raatine bukhar ho. Gala dard bhi hai. Ulti nahi hai. Dast bhi nahi hai. Typhoid kaar. Cefspositi baad hai. Eziumx 500 rozana ek goli 7 din. Panadol do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 25\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"fatigue\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"fever at night\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"back pain\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"nausea\",\n    \"diarrhea\",\n    \"typhoid\",\n    \"cystitis\",\n    \"cystitis\",\n    \"cystitis\"\n  ],\n  \"findings\": [\n    \"fever\",\n    \"headache\",\n    \"fatigue\",\n    \"fever at night\",\n    \"back pain\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625 mg\",\n      \"dose\": \"1 tablet daily\",\n      \"frequency\": \"7 days\",\"duration\": \"7 days\",\"instructions\": \"take 3 days when fever occurs, then 2 days after fever subsides\"\n    },\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"500 mg\",\n      \"dose\": \"2 tablets\",\n      \"frequency\": \"3 times daily\",\n      \"duration\": \"3 days\",\"instructions\": \"take 3 days when fever occurs, then 2 days after fever subsides\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Augmentin 625 mg daily for 7 days\",\n    \"take Panadol 500 mg 2 tablets 3 times daily for 3 days when fever occurs, then 2 days after fever subsides\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 25
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "fatigue",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "fever at night",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "back pain",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "nausea",
+      "diarrhea",
+      "typhoid",
+      "cystitis",
+      "cystitis",
+      "cystitis"
+    ],
+    "findings": [
+      "fever",
+      "headache",
+      "fatigue",
+      "fever at night",
+      "back pain"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625 mg",
+        "dose": "1 tablet daily",
+        "frequency": "7 days",
+        "duration": "7 days",
+        "instructions": "take 3 days when fever occurs, then 2 days after fever subsides"
+      },
+      {
+        "name": "Panadol",
+        "strength": "500 mg",
+        "dose": "2 tablets",
+        "frequency": "3 times daily",
+        "duration": "3 days",
+        "instructions": "take 3 days when fever occurs, then 2 days after fever subsides"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take Augmentin 625 mg daily for 7 days",
+      "take Panadol 500 mg 2 tablets 3 times daily for 3 days when fever occurs, then 2 days after fever subsides"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 134,
+    "prompt_ms": 62.958,
+    "prompt_per_token_ms": 0.4698358208955224,
+    "prompt_per_second": 2128.4030623590334,
+    "predicted_n": 524,
+    "predicted_ms": 3368.739,
+    "predicted_per_token_ms": 6.4411835564053534,
+    "predicted_per_second": 155.25097076383773
+  },
+  "complaint_guard": []
+}

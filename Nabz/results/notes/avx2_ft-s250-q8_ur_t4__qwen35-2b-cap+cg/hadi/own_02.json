@@ -1,0 +1,43 @@
+{
+  "transcript": "Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"trotor fever\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"khansi nahi\",\n    \"kaafi saans kamisla nahi hai\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"metin baar garare karein\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"evlorothiazolide 3 din\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "trotor fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "khansi nahi",
+      "kaafi saans kamisla nahi hai"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "metin baar garare karein"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "evlorothiazolide 3 din"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 57.641,
+    "prompt_per_token_ms": 0.5942371134020619,
+    "prompt_per_second": 1682.8299300844885,
+    "predicted_n": 191,
+    "predicted_ms": 1426.416,
+    "predicted_per_token_ms": 7.507452631578947,
+    "predicted_per_second": 133.20097362901146
+  },
+  "complaint_guard": []
+}

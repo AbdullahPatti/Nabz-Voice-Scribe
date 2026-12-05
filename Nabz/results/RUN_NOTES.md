@@ -835,3 +835,41 @@ Paired, nn-0.8b-dual Q4_0 minus 4B Q4_0, test, 10,000 clip bootstrap (`stats_not
 
 The stock 0.8B/2B on the same transcripts (`rerun_notes.py small-ft`) and 4B with both transcripts (`pair`) are
 running; they are added below when done.
+
+**Error analysis of negatives (test, after the run of record; nothing tuned on it).** Using the answer key's keywords
+on transcript A: of 26 negated findings whose words appear in A with a negation nearby, 4B Q4_0 records 25 and
+Nabz-Note 19; of 12 not in A at all, Nabz-Note gets 4 (from the witness or the wording), 4B none; of 10 in A without a
+nearby negation, 4B 8, Nabz-Note 3. **The deficit is the small model dropping negatives it was given**, not ASR.
+A post-hoc fix in the gate (`complaint_guard.py --recover`: add "no X" when the transcript only says "X nahi" and the
+note is silent) does nothing on dev, moves Nabz-Note 50% -> 51% on test (4B 69% -> 77%), and one of its two additions
+crosses symptoms ("bukhar saans nahi" -> "no fever"). **Dropped**, not in the app. The likely cause is the synthetic
+grammar: 0-2 negatives per dictation, six fixed phrasings ("X nahi hai", ...), none like "chakkar nahi aate" or
+"X nahi, Y nahi" lists. Fixing it means a new corpus and model, which these three speakers can no longer test fairly.
+
+### Nabz-Note: stock baselines (5 December 2026, `rerun_notes.py small-ft`, `rerun_notes.py pair`)
+
+Same transcripts, same gate (+cg), capped JSON schema, llama-server on the GPU. `pair` gives stock 4B Q4_0 both
+transcripts with `prompts/note_system_pair.txt` (source `pair_ft-s250+base-q8`: A and B labelled in one text).
+
+| +cg | dev med | dev strength | dev neg | test med | test strength | test neg | test flips | test avoid | test extra | test right / wrong | wrong unflagged (cross-check) | gen. tokens | est. phone s p90 | notes within 30 s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| stock 0.8B (A) | 5% | 17% | 36% | 30% | 31% | 39% | 23 | 3 | 13 | 9 / 10 | 0 | 559 | 22.6 | 36/36 (3 invalid) |
+| stock 2B (A) | 23% | 14% | 49% | **54%** | 36% | 58% | 1 | 0 | 12 | 17 / 12 | 0 | 323 | 30.1 | 34/39 |
+| stock 4B Q4_0 (A) | 62% | 43% | 49% | 42% | 29% | 69% | 3 | 0 | 19 | 15 / 19 | 0 | 270 | 58.3 | 1/39 |
+| stock 4B Q4_0 (A + B) | 54% | 29% | 74% | 44% | 29% | **73%** | 2 | 1 | 23 | 14 / 22 | 0 | 290 | 55.2 | 0/39 |
+| **Nabz-Note 0.8B dual Q4_0** | 46% | 43% | 49% | 50% | **43%** | 50% | 4 | 0 | 24 | 16 / 24 | 0 | 59 | **4.5** | **39/39** |
+
+Paired, Nabz-Note minus stock 2B: test medicines -4 [-23, +15], strengths +7 [-21, +36], negatives -7 [-28, +13],
+extra medicines +12 [+2, +22]; all 39 clips: medicines +5 [-10, +19], extra +16 [+5, +28], flips 6 vs 1.
+
+**What this changes.**
+1. **Stock 2B is a strong baseline on the test speakers**, level with Nabz-Note on medicines, strengths and
+   negatives, with fewer extra medicines (significant over all 39 clips) and fewer flips. It is much weaker on the
+   dev speaker (23% medicines vs 46%). Over all 39 clips Nabz-Note is +5 points on medicines and +14 on strengths,
+   neither significant. The honest summary: **Nabz-Note is at parity with stock 2B and 4B on medicines and safety,
+   writes more (flagged) extra medicines than 2B, and is the only one comfortably within the phone budget**: p90 4.5 s
+   against 30 s (2B, at the limit; 5 of 39 notes over) and 58 s (4B).
+2. **Giving stock 4B the witness transcript does not help medicines** (test 44% vs 42%) and adds an avoid violation,
+   but gives the best negatives (73%). The witness helps the model trained to read it (dual vs single), not a
+   prompted stock model.
+3. Stock 0.8B is not usable (3 invalid notes, 23 flips, 3 avoid violations on test), as on reference text before.

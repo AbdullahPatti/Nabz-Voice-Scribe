@@ -1,0 +1,52 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "witness": "اتون تیشال پیرڈ کے پر جلد ہوتی ہے کھانے کے بارسیا تھا کہاں دیئے کرٹے دگار ہون دے نے اولٹی نہیں وزن کم نہیں ہوا ریسیک بھی سبا خالی پیرڈ دو ہفتے رات کو گیوی سون کے دو چمچے چائے اور مجھ کم کریں",
+  "raw": "P female 30\nC burning urination|-\nN itching\nN vomiting\nM Risek|-|2 teaspoons|-|2 weeks|on an empty stomach\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no itching",
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risek",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": null,
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 259,
+    "prompt_ms": 169.982,
+    "prompt_per_token_ms": 0.6563011583011583,
+    "prompt_per_second": 1523.6907437258064,
+    "predicted_n": 39,
+    "predicted_ms": 648.329,
+    "predicted_per_token_ms": 17.06128947368421,
+    "predicted_per_second": 58.612216945408896
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

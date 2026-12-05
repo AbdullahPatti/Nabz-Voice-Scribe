@@ -1,0 +1,58 @@
+{
+  "transcript": "Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Rahaat\",\n      \"duration\": \"unknown\"\n    },\n    {\n      \"symptom\": \"Saansi taki\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"Fucinec se siti ke waqt\",\n    \"Serti hai\",\n    \"Caprax thandi hai\",\n    \"Bukhar nahi\",\n    \"Ventolin hai leir\",\n    \"Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi\",\n    \"Zyrtecreg goli doloxin subah nahar subah nahar\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"unknown\",\n      \"duration\": \"unknown\",\"instructions\": \"subah nahar subah nahar\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Zyrtec subah nahar subah nahar\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "Rahaat",
+        "duration": "unknown"
+      },
+      {
+        "symptom": "Saansi taki",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "Fucinec se siti ke waqt",
+      "Serti hai",
+      "Caprax thandi hai",
+      "Bukhar nahi",
+      "Ventolin hai leir",
+      "Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi",
+      "Zyrtecreg goli doloxin subah nahar subah nahar"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "unknown",
+        "duration": "unknown",
+        "instructions": "subah nahar subah nahar"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Zyrtec subah nahar subah nahar"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 109,
+    "prompt_ms": 59.946,
+    "prompt_per_token_ms": 0.5499633027522935,
+    "prompt_per_second": 1818.3031394922098,
+    "predicted_n": 332,
+    "predicted_ms": 2386.661,
+    "predicted_per_token_ms": 7.210456193353474,
+    "predicted_per_second": 138.68748012390532
+  }
+}

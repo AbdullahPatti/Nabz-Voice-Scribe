@@ -1,0 +1,51 @@
+{
+  "transcript": "Khatoon, 30 saal. Pairat ke par jalan hoti hai. Kharish khane ke baad. Sercat ka karein. Kaafi deni. Ulti nahi. Warzankam nahi ho. Risek bhi subah khali pait, do hafte raat ko. Gavisod ke do chamche karein. Chai aur mirac kam karein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 30\n  },\n  \"complaints\": [\n    {\"symptom\": \"burning in the lower abdomen\", \"duration\": \"2 weeks\"},\n    {\"symptom\": \"heartburn\", \"duration\": \"2 weeks\"}\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"diarrhea\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [\n    \"tea\",\n    \"mirac\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take sercat\",\n    \"take 2 spoons\",\n    \"avoid eating on an empty stomach in the morning\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "burning in the lower abdomen",
+        "duration": "2 weeks"
+      },
+      {
+        "symptom": "heartburn",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "diarrhea"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [
+      "tea",
+      "mirac"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "take sercat",
+      "take 2 spoons",
+      "avoid eating on an empty stomach in the morning"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 73.729,
+    "prompt_per_token_ms": 0.6890560747663551,
+    "prompt_per_second": 1451.2606979614536,
+    "predicted_n": 205,
+    "predicted_ms": 2435.871,
+    "predicted_per_token_ms": 11.94054411764706,
+    "predicted_per_second": 83.74827731025164
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

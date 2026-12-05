@@ -1,0 +1,58 @@
+{
+  "transcript": "Woman 45 years, Khadzaiq & Ibupin for 1 week. BP 140/90. No problem. 5 saal. No vomiting. Pranadol 1000 injured. Erythrola sold. Depet check again after 1 week.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"1 week\"\n    }\n  ],\n  \"negatives\": [\n    \"vomiting\",\n    \"abdominal pain\"\n  ],\n  \"findings\": [\n    \"BP 140/90\"\n  ],\n  \"allergies\": [\n    \"pranadol\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"erythrola\",\n      \"strength\": \"sold\",\"dose\": \"not specified\",\"frequency\": \"not specified\",\"duration\": \"not specified\",\"instructions\": \"take after 1 week\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"pranadol\"\n  ],\n  \"investigations_ordered\": [\n    \"depet check again after 1 week\"\n  ],\"advice\": [\n    \"take erythrola after 1 week\"\n  ],\"follow_up\": \"depet check again after 1 week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [
+      "vomiting",
+      "abdominal pain"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [
+      "pranadol"
+    ],
+    "medications": [
+      {
+        "name": "erythrola",
+        "strength": "sold",
+        "dose": "not specified",
+        "frequency": "not specified",
+        "duration": "not specified",
+        "instructions": "take after 1 week"
+      }
+    ],
+    "drugs_to_avoid": [
+      "pranadol"
+    ],
+    "investigations_ordered": [
+      "depet check again after 1 week"
+    ],
+    "advice": [
+      "take erythrola after 1 week"
+    ],
+    "follow_up": "depet check again after 1 week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 80,
+    "prompt_ms": 58.193,
+    "prompt_per_token_ms": 0.7274125,
+    "prompt_per_second": 1374.7357929647897,
+    "predicted_n": 282,
+    "predicted_ms": 2232.141,
+    "predicted_per_token_ms": 7.943562277580072,
+    "predicted_per_second": 125.88810473890314
+  },
+  "complaint_guard": []
+}

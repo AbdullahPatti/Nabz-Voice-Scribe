@@ -1,0 +1,51 @@
+{
+  "transcript": "9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 935\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"thoracac fever\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"coughing\",\n    \"breathing problem\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"penadol\",\n      \"strength\": \"bandarilis\",\n      \"dose\": \"not specified\",\"frequency\": \"not specified\",\"duration\": \"3 days\",\"instructions\": \"for fever\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"continue gargling with Wansolv for 3 days\",\n    \"carbimex is not working\",\n    \"consult doctor if no improvement in 3 days\"\n  ],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 935
+    },
+    "complaints": [
+      {
+        "symptom": "thoracac fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "coughing",
+      "breathing problem"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "penadol",
+        "strength": "bandarilis",
+        "dose": "not specified",
+        "frequency": "not specified",
+        "duration": "3 days",
+        "instructions": "for fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "continue gargling with Wansolv for 3 days",
+      "carbimex is not working",
+      "consult doctor if no improvement in 3 days"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 73,
+    "prompt_ms": 59.17,
+    "prompt_per_token_ms": 0.8105479452054795,
+    "prompt_per_second": 1233.7333107993916,
+    "predicted_n": 255,
+    "predicted_ms": 1993.503,
+    "predicted_per_token_ms": 7.848437007874016,
+    "predicted_per_second": 127.41390406736284
+  }
+}

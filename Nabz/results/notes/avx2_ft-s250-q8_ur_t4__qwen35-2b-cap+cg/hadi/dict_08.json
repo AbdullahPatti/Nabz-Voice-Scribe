@@ -1,0 +1,50 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12. Bukhar nahi. Kamarim dard nahi. Plaquenil nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din wapas na pareta dobara hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dysuria\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"chest pain\",\n    \"abdominal pain\",\n    \"plaquenil\",\n    \"sipro\",\n    \"increased water intake\",\n    \"urine test\",\n    \"recurrence\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"drink more water\",\n    \"perform urine test\",\n    \"wait 3 days\",\n    \"repeat test if no improvement\"\n  ],\n  \"follow_up\": null\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "dysuria",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "chest pain",
+      "abdominal pain",
+      "plaquenil",
+      "sipro",
+      "increased water intake",
+      "urine test",
+      "recurrence"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink more water",
+      "perform urine test",
+      "wait 3 days",
+      "repeat test if no improvement"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 58.174,
+    "prompt_per_token_ms": 0.5436822429906542,
+    "prompt_per_second": 1839.3096572351908,
+    "predicted_n": 224,
+    "predicted_ms": 1612.7,
+    "predicted_per_token_ms": 7.2318385650224215,
+    "predicted_per_second": 138.27742295529237
+  },
+  "complaint_guard": []
+}

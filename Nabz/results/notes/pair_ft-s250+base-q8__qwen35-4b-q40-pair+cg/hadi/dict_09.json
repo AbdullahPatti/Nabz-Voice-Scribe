@@ -1,0 +1,76 @@
+{
+  "transcript": "A: Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.\nB: بیرد بائیش سال رات کو سانسی تکی فر سینے سے سیٹی کی یہ واضاتی ہے کہ بھر آٹ ہندی ہے وہ خار نہیں ونٹولی نے نحیلہ رضرورت پر دو پف دنے چار دمسی زیادہ نہیں رات کو زیٹیک ایک گولی دولوں دونے سے بچھیں",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"2 days\"},\n    {\"symptom\": \"chest tightness\", \"duration\": \"night\"}\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"sore throat\"\n  ],\n  \"findings\": [],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Ventolin\",\n      \"strength\": \"not specified\",\n      \"dose\": \"not specified\",\n      \"frequency\": \"not specified\",\n      \"duration\": \"not specified\",\n      \"instructions\": \"take at night\"\n    },\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"not specified\",\n      \"dose\": \"not specified\",\n      \"frequency\": \"morning and noon\",\n      \"duration\": \"not specified\",\n      \"instructions\": \"take morning and noon\"\n    },\n    {\n      \"name\": \"Doloxin\",\n      \"strength\": \"not specified\",\n      \"dose\": \"not specified\",\n      \"frequency\": \"morning and noon\",\n      \"duration\": \"not specified\",\n      \"instructions\": \"take morning and noon\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Hydroxychlorothiazin\",\n    \"Fucinec\",\n    \"Caprax\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Do not take Hydroxychlorothiazin\",\n    \"Do not take Fucinec\",\n    \"Do not take Caprax\"\n  ],\"follow_up\": \"not specified\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "chest tightness",
+        "duration": "night"
+      }
+    ],
+    "negatives": [
+      "fever",
+      "sore throat"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Ventolin",
+        "strength": "not specified",
+        "dose": "not specified",
+        "frequency": "not specified",
+        "duration": "not specified",
+        "instructions": "take at night"
+      },
+      {
+        "name": "Zyrtec",
+        "strength": "not specified",
+        "dose": "not specified",
+        "frequency": "morning and noon",
+        "duration": "not specified",
+        "instructions": "take morning and noon"
+      },
+      {
+        "name": "Doloxin",
+        "strength": "not specified",
+        "dose": "not specified",
+        "frequency": "morning and noon",
+        "duration": "not specified",
+        "instructions": "take morning and noon"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Hydroxychlorothiazin",
+      "Fucinec",
+      "Caprax"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Do not take Hydroxychlorothiazin",
+      "Do not take Fucinec",
+      "Do not take Caprax"
+    ],
+    "follow_up": "not specified"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 190,
+    "prompt_ms": 87.951,
+    "prompt_per_token_ms": 0.4629,
+    "prompt_per_second": 2160.2937999567944,
+    "predicted_n": 418,
+    "predicted_ms": 4623.612,
+    "predicted_per_token_ms": 11.087798561151079,
+    "predicted_per_second": 90.18922868095333
+  },
+  "complaint_guard": []
+}

@@ -1,0 +1,94 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 45\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"burning sensation in the chest\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of heaviness in the abdomen\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"difficulty breathing\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the neck\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the back\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the legs\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the arms\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the feet\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the stomach\",\n      \"duration\": \"for 45 days\"\n    },\n    {\n      \"symptom\": \"feeling of tightness in the throat\",\n      \"duration\": \"for 45 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"cigarette banding\",\n    \"CBC test check\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"twice daily for 5 days\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"5 days\",\n      \"instructions\": \"take twice daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"cigarette banding\"\n  ],\n  \"investigations_ordered\": [\n    \"CBC test\"\n  ],\n  \"advice\": [\n    \"avoid smoking\",\n    \"take Augmentin twice daily for 5 days\"\n  ],\n  \"follow_up\": \"CBC test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "burning sensation in the chest",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of heaviness in the abdomen",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "difficulty breathing",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the neck",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the back",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the legs",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the arms",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the feet",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the stomach",
+        "duration": "for 45 days"
+      },
+      {
+        "symptom": "feeling of tightness in the throat",
+        "duration": "for 45 days"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "cigarette banding",
+      "CBC test check"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "twice daily for 5 days",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": "take twice daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "cigarette banding"
+    ],
+    "investigations_ordered": [
+      "CBC test"
+    ],
+    "advice": [
+      "avoid smoking",
+      "take Augmentin twice daily for 5 days"
+    ],
+    "follow_up": "CBC test"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 111,
+    "prompt_ms": 35.388,
+    "prompt_per_token_ms": 0.3188108108108108,
+    "prompt_per_second": 3136.6564937266876,
+    "predicted_n": 601,
+    "predicted_ms": 2706.243,
+    "predicted_per_token_ms": 4.5104049999999996,
+    "predicted_per_second": 221.70958040353364
+  },
+  "complaint_guard": []
+}

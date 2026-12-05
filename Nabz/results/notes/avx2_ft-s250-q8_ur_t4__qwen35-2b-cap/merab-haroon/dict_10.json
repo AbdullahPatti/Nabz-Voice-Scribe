@@ -1,0 +1,65 @@
+{
+  "transcript": "Khatoon, 68 saal. Serafolov ke nahi hai. Pucrex twice koi raat sun waqt. Koi sargapak nahi. Bukhar nahi khansi nahi. Penicillin se allergy hai. Is liye augmentant nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 68\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"sera\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar\",\n    \"khansi\"\n  ],\n  \"findings\": [\n    \"penicillin allergy\"\n  ],\n  \"allergies\": [\n    \"penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"serafolov\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"twice a night\",\n      \"duration\": \"unknown\",\n      \"instructions\": \"stop\"\n    },\n    {\n      \"name\": \"zyrtec\",\n      \"strength\": \"unknown\",\n      \"dose\": \"unknown\",\n      \"frequency\": \"half a pill\",\n      \"duration\": \"unknown\",\n      \"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"penicillin\"\n  ],\n  \"investigations_ordered\": [\n    \"dastan\"\n  ],\n  \"advice\": [\n    \"dastan ek mahine baad dikhayein\"\n  ],\n  \"follow_up\": \"dastan\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "sera",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "bukhar",
+      "khansi"
+    ],
+    "findings": [
+      "penicillin allergy"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "medications": [
+      {
+        "name": "serafolov",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "twice a night",
+        "duration": "unknown",
+        "instructions": "stop"
+      },
+      {
+        "name": "zyrtec",
+        "strength": "unknown",
+        "dose": "unknown",
+        "frequency": "half a pill",
+        "duration": "unknown",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "penicillin"
+    ],
+    "investigations_ordered": [
+      "dastan"
+    ],
+    "advice": [
+      "dastan ek mahine baad dikhayein"
+    ],
+    "follow_up": "dastan"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 104,
+    "prompt_ms": 60.578,
+    "prompt_per_token_ms": 0.5824807692307693,
+    "prompt_per_second": 1716.7948760276006,
+    "predicted_n": 340,
+    "predicted_ms": 2478.197,
+    "predicted_per_token_ms": 7.31031563421829,
+    "predicted_per_second": 136.79299910378393
+  }
+}

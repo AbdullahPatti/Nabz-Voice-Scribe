@@ -1,0 +1,68 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 23\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"5 days\"},\n    {\"symptom\": \"headache\", \"duration\": \"5 days\"},\n    {\"symptom\": \"cold\", \"duration\": \"5 days\"}\n  ],\n  \"negatives\": [\n    \"no chest pain\",\n    \"no vomiting\",\n    \"no diarrhea\"\n  ],\n  \"findings\": [\n    \"pulse present\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Azamlac\",\n      \"strength\": \"5ml\",\n      \"dose\": \"once daily\",\n      \"frequency\": \"5 days\",\"duration\": \"7 days\",\"instructions\": \"take on empty stomach when fever occurs for 3 days, then repeat after 2 days\"\n    },\n    {\n      \"name\": \"Paradal\",\n      \"strength\": \"2\",\n      \"dose\": \"3 times\",\n      \"frequency\": \"twice daily\",\n      \"duration\": \"2 days\",\"instructions\": \"take when fever occurs for 3 days, then repeat after 2 days\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [],\"follow_up\": \"return if symptoms persist\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "cold",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no vomiting",
+      "no diarrhea"
+    ],
+    "findings": [
+      "pulse present"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Azamlac",
+        "strength": "5ml",
+        "dose": "once daily",
+        "frequency": "5 days",
+        "duration": "7 days",
+        "instructions": "take on empty stomach when fever occurs for 3 days, then repeat after 2 days"
+      },
+      {
+        "name": "Paradal",
+        "strength": "2",
+        "dose": "3 times",
+        "frequency": "twice daily",
+        "duration": "2 days",
+        "instructions": "take when fever occurs for 3 days, then repeat after 2 days"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "return if symptoms persist"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 132,
+    "prompt_ms": 75.12,
+    "prompt_per_token_ms": 0.5690909090909091,
+    "prompt_per_second": 1757.1884984025558,
+    "predicted_n": 337,
+    "predicted_ms": 3778.571,
+    "predicted_per_token_ms": 11.245747023809523,
+    "predicted_per_second": 88.92250535983048
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

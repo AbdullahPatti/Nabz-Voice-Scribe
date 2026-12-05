@@ -1,0 +1,117 @@
+{
+  "transcript": "Khatoon, 14 saal. 3 din se bukhar jism mein dard aur aankhone ke petye dard. Platelets 95 1000 hai. Bukharin se humni aara hai. Serafx panadol do goli din mein teen baar. Brufolone lena. Disprin bhi nahi. Paani zyada piyein. Kal mun ka test baad raat kharwa na hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 14\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dard aur petye dard\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"bukhar jism mein dard\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"aankhon ke petye dard\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"platelets 95-1000\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"bukharin se aara hai\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"serafx panadol do goli din mein teen baar\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"brufolone lena\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"disprin bhi nahi\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"paani zyada piyein\",\n      \"duration\": \"3 din se\"\n    },\n    {\n      \"symptom\": \"kal mun ka test baad raat kharwa na hai\",\n      \"duration\": \"3 din se\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"platelets 95-1000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"serafx panadol\",\n      \"strength\": \"do goli\",\n      \"dose\": \"din mein teen baar\",\n      \"frequency\": \"din mein teen baar\",\n      \"duration\": \"3 din se\",\n      \"instructions\": \"do goli\"\n    },\n    {\n      \"name\": \"brufolone\",\n      \"strength\": \"lena\",\n      \"dose\": \"3 din se\",\n      \"frequency\": \"3 din se\",\"duration\": \"3 din se\",\"instructions\": \"lena\"\n    },\n    {\n      \"name\": \"disprin\",\n      \"strength\": \"nahi\",\n      \"dose\": \"nahi\",\n      \"frequency\": \"nahi\",\n      \"duration\": \"3 din se\",\"instructions\": \"nahi\"\n    },\n    {\n      \"name\": \"paani\",\n      \"strength\": \"zaada piyein\",\n      \"dose\": \"zaada piyein\",\n      \"frequency\": \"zaada piyein\",\n      \"duration\": \"3 din se\",\"instructions\": \"zaada piyein\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"kal mun ka test\"\n  ],\n  \"advice\": [\n    \"paani zyada piyein\",\n    \"kal mun ka test baad raat kharwa na hai\"\n  ],\n  \"follow_up\": \"3 din se\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 14
+    },
+    "complaints": [
+      {
+        "symptom": "dard aur petye dard",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "bukhar jism mein dard",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "aankhon ke petye dard",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "platelets 95-1000",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "bukharin se aara hai",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "serafx panadol do goli din mein teen baar",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "brufolone lena",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "disprin bhi nahi",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "paani zyada piyein",
+        "duration": "3 din se"
+      },
+      {
+        "symptom": "kal mun ka test baad raat kharwa na hai",
+        "duration": "3 din se"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "platelets 95-1000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "serafx panadol",
+        "strength": "do goli",
+        "dose": "din mein teen baar",
+        "frequency": "din mein teen baar",
+        "duration": "3 din se",
+        "instructions": "do goli"
+      },
+      {
+        "name": "brufolone",
+        "strength": "lena",
+        "dose": "3 din se",
+        "frequency": "3 din se",
+        "duration": "3 din se",
+        "instructions": "lena"
+      },
+      {
+        "name": "disprin",
+        "strength": "nahi",
+        "dose": "nahi",
+        "frequency": "nahi",
+        "duration": "3 din se",
+        "instructions": "nahi"
+      },
+      {
+        "name": "paani",
+        "strength": "zaada piyein",
+        "dose": "zaada piyein",
+        "frequency": "zaada piyein",
+        "duration": "3 din se",
+        "instructions": "zaada piyein"
+      }
+    ],
+    "drugs_to_avoid": [
+      "disprin"
+    ],
+    "investigations_ordered": [
+      "kal mun ka test"
+    ],
+    "advice": [
+      "paani zyada piyein",
+      "kal mun ka test baad raat kharwa na hai"
+    ],
+    "follow_up": "3 din se"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 117,
+    "prompt_ms": 32.288,
+    "prompt_per_token_ms": 0.27596581196581194,
+    "prompt_per_second": 3623.6372646184345,
+    "predicted_n": 797,
+    "predicted_ms": 3378.349,
+    "predicted_per_token_ms": 4.2441570351758795,
+    "predicted_per_second": 235.6180489345535
+  },
+  "complaint_guard": []
+}

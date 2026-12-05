@@ -1,0 +1,67 @@
+{
+  "transcript": "Khatoon, 34 saal. 3 din se bukhar jism mein dard hai. HB 5. Aankh ho ke piye dard. Platelets 95 hazaar hai. Kaafi se khoon nahi aana. Serc paani do goli din mein teen baar. Brufen bilkul nahi lena. Disprin bhi nahi. Paani zyada piye. Kalofan ka test dobara karwana hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 34\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"3 days\"},\n    {\"symptom\": \"body pain\", \"duration\": \"3 days\"},\n    {\"symptom\": \"eye pain\", \"duration\": \"3 days\"}\n  ],\n  \"negatives\": [\n    \"no vomiting\",\n    \"no bleeding\"\n  ],\n  \"findings\": [\n    \"hemoglobin 5\",\n    \"platelets 95,000\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Serc\",\n      \"strength\": \"10\",\n      \"dose\": \"3 times daily\",\"frequency\": \"twice daily\",\"duration\": \"not specified\",\"instructions\": \"drink plenty of water\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Brufen\",\n    \"Disprin\"\n  ],\n  \"investigations_ordered\": [\n    \"repeat Kallafan test\"\n  ],\"advice\": [\n    \"drink plenty of water\"\n  ],\"follow_up\": \"repeat Kallafan test\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 34
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "body pain",
+        "duration": "3 days"
+      },
+      {
+        "symptom": "eye pain",
+        "duration": "3 days"
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no bleeding"
+    ],
+    "findings": [
+      "hemoglobin 5",
+      "platelets 95,000"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Serc",
+        "strength": "10",
+        "dose": "3 times daily",
+        "frequency": "twice daily",
+        "duration": "not specified",
+        "instructions": "drink plenty of water"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Brufen",
+      "Disprin"
+    ],
+    "investigations_ordered": [
+      "repeat Kallafan test"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "repeat Kallafan test"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 118,
+    "prompt_ms": 81.049,
+    "prompt_per_token_ms": 0.6868559322033899,
+    "prompt_per_second": 1455.9093881479105,
+    "predicted_n": 297,
+    "predicted_ms": 3482.656,
+    "predicted_per_token_ms": 11.76572972972973,
+    "predicted_per_second": 84.99260334641147
+  },
+  "complaint_guard": [],
+  "negatives_recovered": []
+}

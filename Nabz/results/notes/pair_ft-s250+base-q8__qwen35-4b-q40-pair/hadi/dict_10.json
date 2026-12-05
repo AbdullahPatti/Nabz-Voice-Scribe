@@ -1,0 +1,58 @@
+{
+  "transcript": "A: Khatoon, 68 saal. Serc a follow up ke liye aayein. Fexclinatobariz se koi raatz nahi hoa. Koi sitefax nahi. Bukhar nahi. Khansi nahi. Penicillin se allergy hai. Is liye augmentin nahi deni. Zyrtec aadhi goli raat ko. Dastan ek mahine baad dikhayein.\nB: خاتون ارتیس سال، صرف فالو آپ کے لئے آئی ہیں، فیسلی دوائیسے کوئی راش نہیں ہوا کوئی سائیٹ افیک نہیں بخارڈ نہیں خانسی نہیں، پینے سرن سے لڑی ہے ایسلیوں کو منتن نہیں دینی، سیٹے گادی گولی رات کو دستن ایک مینے بعد دکھے۔",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 68\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"follow up for Serc\",\n      \"duration\": null\n    }\n  ],\n  \"negatives\": [\n    \"fever\",\n    \"cough\",\n    \"allergic reaction to Fexclina\",\n    \"allergic reaction to Penicillin\"\n  ],\n  \"findings\": [\n    \"No allergic reaction to Fexclina\",\n    \"No allergic reaction to Penicillin\"\n  ],\n  \"allergies\": [\n    \"Penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": null,\n      \"dose\": \"half tablet\",\n      \"frequency\": \"night\",\"duration\": null,\n      \"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Augmentin\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"return in one month\"\n  ],\"follow_up\": \"1 month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 68
+    },
+    "complaints": [
+      {
+        "symptom": "follow up for Serc",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "fever",
+      "cough",
+      "allergic reaction to Fexclina",
+      "allergic reaction to Penicillin"
+    ],
+    "findings": [
+      "No allergic reaction to Fexclina",
+      "No allergic reaction to Penicillin"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "half tablet",
+        "frequency": "night",
+        "duration": null,
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "return in one month"
+    ],
+    "follow_up": "1 month"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 203,
+    "prompt_ms": 94.259,
+    "prompt_per_token_ms": 0.46433004926108373,
+    "prompt_per_second": 2153.640501172302,
+    "predicted_n": 283,
+    "predicted_ms": 3191.946,
+    "predicted_per_token_ms": 11.31895744680851,
+    "predicted_per_second": 88.3473592598371
+  }
+}

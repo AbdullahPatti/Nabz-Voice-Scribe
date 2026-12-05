@@ -1,0 +1,53 @@
+{
+  "transcript": "A: Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.\nB: میں این این این این این این این این این این این این این",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"fever\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"shortness of breath\"\n  ],\n  \"findings\": [\n    \"blood pressure 90/60\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadol\",\n      \"strength\": null,\n      \"dose\": null,\n      \"frequency\": \"when fever occurs\",\"duration\": null,\n      \"instructions\": \"take with warm water\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Dramyx\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take Evlorothiazolide for 3 days\"\n  ],\"follow_up\": \"return if symptoms recur\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "shortness of breath"
+    ],
+    "findings": [
+      "blood pressure 90/60"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": null,
+        "frequency": "when fever occurs",
+        "duration": null,
+        "instructions": "take with warm water"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Dramyx"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "take Evlorothiazolide for 3 days"
+    ],
+    "follow_up": "return if symptoms recur"
+  },
+  "timings": {
+    "cache_n": 272,
+    "prompt_n": 115,
+    "prompt_ms": 73.77,
+    "prompt_per_token_ms": 0.6414782608695652,
+    "prompt_per_second": 1558.8992815507659,
+    "predicted_n": 242,
+    "predicted_ms": 2835.692,
+    "predicted_per_token_ms": 11.766356846473029,
+    "predicted_per_second": 84.98807345790728
+  }
+}

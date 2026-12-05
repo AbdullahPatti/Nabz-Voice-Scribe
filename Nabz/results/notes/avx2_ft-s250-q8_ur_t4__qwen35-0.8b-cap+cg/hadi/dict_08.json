@@ -1,0 +1,102 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12. Bukhar nahi. Kamarim dard nahi. Plaquenil nahi hai. Sipro 500 din mein do baar, 3 din. Paani zyada piyein. Peshab ka test karwa lein. 3 din wapas na pareta dobara hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 26\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"pain in the lower back\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"high blood pressure\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"weight loss\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"night sweats\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"weight gain\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"fatigue\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"vomiting\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"dizziness\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"kamarim dard nahi\",\n    \"plaquenil nahi hai\",\n    \"sipro 500 din mein do baar\",\n    \"paani zyada piyein\",\n    \"peshab ka test karwa lein\",\n    \"3 din wapas na pareta dobara hai\"\n  ],\n  \"findings\": [\n    \"HBV DNA 12\",\n    \"HBV DNA 12\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Siprofloxacin\",\n      \"strength\": \"500 mg\",\n      \"dose\": \"3 times daily for 5 days\",\n      \"frequency\": \"3 times daily\",\n      \"duration\": \"5 days\",\n      \"instructions\": \"Take 3 times daily for 5 days\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"none\"\n  ],\n  \"investigations_ordered\": [\n    \"Peshab test\"\n  ],\n  \"advice\": [\n    \"Drink more water\",\n    \"Check Peshab test\",\n    \"Do not repeat the treatment\"\n  ],\n  \"follow_up\": \"3 days later\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "pain in the lower back",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "high blood pressure",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "weight loss",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "night sweats",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "weight gain",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "fatigue",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "nausea",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "vomiting",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "dizziness",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "kamarim dard nahi",
+      "plaquenil nahi hai",
+      "sipro 500 din mein do baar",
+      "paani zyada piyein",
+      "peshab ka test karwa lein",
+      "3 din wapas na pareta dobara hai",
+      "no fever"
+    ],
+    "findings": [
+      "HBV DNA 12",
+      "HBV DNA 12"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Siprofloxacin",
+        "strength": "500 mg",
+        "dose": "3 times daily for 5 days",
+        "frequency": "3 times daily",
+        "duration": "5 days",
+        "instructions": "Take 3 times daily for 5 days"
+      }
+    ],
+    "drugs_to_avoid": [
+      "none"
+    ],
+    "investigations_ordered": [
+      "Peshab test"
+    ],
+    "advice": [
+      "Drink more water",
+      "Check Peshab test",
+      "Do not repeat the treatment"
+    ],
+    "follow_up": "3 days later"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 107,
+    "prompt_ms": 31.044,
+    "prompt_per_token_ms": 0.29013084112149534,
+    "prompt_per_second": 3446.7207834042,
+    "predicted_n": 606,
+    "predicted_ms": 2643.265,
+    "predicted_per_token_ms": 4.369033057851239,
+    "predicted_per_second": 228.88359661252278
+  },
+  "complaint_guard": [
+    [
+      "fever",
+      "bukhar nahi"
+    ]
+  ]
+}

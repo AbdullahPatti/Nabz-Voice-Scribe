@@ -1,0 +1,65 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hyperglycemia\",\n      \"duration\": \"unknown\"\n    }\n  ],\n  \"negatives\": [\n    \"no fever\",\n    \"no cough\",\n    \"no abdominal pain\",\n    \"no nausea\",\n    \"no vomiting\",\n    \"no diarrhea\",\n    \"no constipation\",\n    \"no weight loss\",\n    \"no fatigue\",\n    \"no dizziness\"\n  ],\n  \"findings\": [\n    \"blood sugar 111 mg/dL\",\n    \"CBC normal\",\n    \"HBV status unknown\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"500 mg\",\n      \"dose\": \"twice daily\",\n      \"frequency\": \"for 7 days\",\"duration\": \"unknown\",\"instructions\": \"take after meals\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"fasting blood sugar test\"\n  ],\n  \"advice\": [\n    \"consult doctor for further management\",\n    \"do not stop medication without consulting doctor\"\n  ],\"follow_up\": \"unknown\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "hyperglycemia",
+        "duration": "unknown"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough",
+      "no abdominal pain",
+      "no nausea",
+      "no vomiting",
+      "no diarrhea",
+      "no constipation",
+      "no weight loss",
+      "no fatigue",
+      "no dizziness"
+    ],
+    "findings": [
+      "blood sugar 111 mg/dL",
+      "CBC normal",
+      "HBV status unknown"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "500 mg",
+        "dose": "twice daily",
+        "frequency": "for 7 days",
+        "duration": "unknown",
+        "instructions": "take after meals"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "fasting blood sugar test"
+    ],
+    "advice": [
+      "consult doctor for further management",
+      "do not stop medication without consulting doctor"
+    ],
+    "follow_up": "unknown"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 122,
+    "prompt_ms": 60.327,
+    "prompt_per_token_ms": 0.49448360655737705,
+    "prompt_per_second": 2022.3117343809574,
+    "predicted_n": 330,
+    "predicted_ms": 2385.115,
+    "predicted_per_token_ms": 7.249589665653494,
+    "predicted_per_second": 137.93884152336472
+  },
+  "complaint_guard": []
+}

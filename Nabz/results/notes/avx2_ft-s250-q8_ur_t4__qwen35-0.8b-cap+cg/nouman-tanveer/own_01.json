@@ -1,0 +1,95 @@
+{
+  "transcript": "Woman 60 years, knee pain for 2 months, wards, nostrils, no swelling, no fever. Pantor do tablets twice a day, lagatar. Suicide daily. Come back in one month.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"female\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"knee pain\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no swelling\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no fever\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no nasal congestion\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no respiratory distress\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no chest pain\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no shortness of breath\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no fatigue\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no dizziness\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no headache\",\n      \"duration\": \"2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"no swelling\",\n    \"no fever\",\n    \"no nasal congestion\",\n    \"no respiratory distress\",\n    \"no chest pain\",\n    \"no shortness of breath\",\n    \"no fatigue\",\n    \"no dizziness\",\n    \"no headache\"\n  ],\n  \"findings\": [\n    \"no swelling\",\n    \"no fever\",\n    \"no nasal congestion\",\n    \"no respiratory distress\",\n    \"no chest pain\",\n    \"no shortness of breath\",\n    \"no fatigue\",\n    \"no dizziness\",\n    \"no headache\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Pantor do tablets twice a day\",\n    \"lagatar\"\n  ],\n  \"follow_up\": \"one month\"\n}",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "knee pain",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no swelling",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no fever",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no nasal congestion",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no respiratory distress",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no chest pain",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no shortness of breath",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no fatigue",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no dizziness",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no headache",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever",
+      "no nasal congestion",
+      "no respiratory distress",
+      "no chest pain",
+      "no shortness of breath",
+      "no fatigue",
+      "no dizziness",
+      "no headache"
+    ],
+    "findings": [
+      "no swelling",
+      "no fever",
+      "no nasal congestion",
+      "no respiratory distress",
+      "no chest pain",
+      "no shortness of breath",
+      "no fatigue",
+      "no dizziness",
+      "no headache"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Pantor do tablets twice a day",
+      "lagatar"
+    ],
+    "follow_up": "one month"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 60,
+    "prompt_ms": 27.83,
+    "prompt_per_token_ms": 0.4638333333333333,
+    "prompt_per_second": 2155.9468199784405,
+    "predicted_n": 515,
+    "predicted_ms": 2241.676,
+    "predicted_per_token_ms": 4.361237354085603,
+    "predicted_per_second": 229.29272562136546
+  },
+  "complaint_guard": []
+}
