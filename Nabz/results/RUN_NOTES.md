@@ -824,7 +824,7 @@ Paired, nn-0.8b-dual Q4_0 minus 4B Q4_0, test, 10,000 clip bootstrap (`stats_not
 1. **On 26 held-out clips the 0.8B Nabz-Note is not distinguishable from stock Qwen3.5 4B on medicines, strengths or
    safety errors**, and is 13 times faster on the phone by the token estimate (p90 4.4 s vs 58 s; 39 of 39 notes
    within the 30 s budget vs 1 of 39). Every confidence interval includes zero; "matches" is the claim, not "beats".
-2. **Negatives are its weak point**: 50% vs 69%, every interval but one clip-count favouring 4B. Not significant at
+2. **Negatives are its weak point**: 50% vs 69%; 11 clips favour 4B and 4 favour Nabz-Note. Not significant at
    26 clips, but consistent on dev and on reference text. The complaint guard fixes flips, not missed negatives.
 3. **Safety holds**: 0 wrong medicines unflagged after the cross-check and 0 avoid violations, as for 4B Q4_0; and
    the gate flags fewer correct medicines (5 of 16 vs 7 of 15), so less confirming by hand.

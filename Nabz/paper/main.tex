@@ -22,7 +22,10 @@ Whisper-base to write Roman Urdu with Latin drug names; an unadapted Whisper-bas
 whose transcript gates every medicine. We then introduce \nn{}, a sub-1B note writer fine-tuned on synthetic audio
 degraded to match a real speaker and transcribed by both recognisers, which reads the two hypotheses jointly and
 emits a compact line format instead of JSON. On 39 real dictations from three speakers (one for development, two held
-out), \todo{headline: medicines in note, safety errors, seconds per note on a Pixel 8 Pro vs stock Qwen3.5 4B}.
+out), the 0.8B \nn{} puts 50\% of prescribed medicines into the note against 42\% for stock Qwen3.5-4B, with
+the same safety record after the gate (no wrong medicine unflagged, no avoided drug prescribed), and writes a note
+in an estimated 4\,s on a Pixel 8 Pro against 58\,s; the differences in note quality are within the confidence
+intervals of 26 clips, and negated findings are its weak point (50\% vs 69\%).
 Measured on a Pixel 8 Pro, quantisation format alone changes note-writer latency 3.6-fold (IQ3\_M vs Q4\_0 at 4B),
 a practical result for on-device clinical NLP. We release code, the synthetic corpus generator and models; the speech
 recordings stay private under the speakers' consent.
@@ -50,7 +53,8 @@ $\rightarrow$ fine-tune), which raises the medicines reaching the note from 10\%
 hear is flagged. It catches every drug the adapted recogniser invented (10/10 on held-out speakers) without a model.
 \item \nn{}: a small note writer trained on synthetic audio that was degraded to match a real speaker's error rate and
 transcribed by \emph{both} recognisers. It reads the two hypotheses jointly and writes a compact line format,
-\todo{cutting generated tokens 3$\times$ and fitting the 30\,s phone budget}.
+generating 4.5$\times$ fewer tokens than a JSON note and fitting the 30\,s phone budget where no stock model of
+usable quality does.
 \item On-phone measurements (Pixel 8 Pro, CPU only) of both recognisers and five note writers, including the finding
 that the i-quant format is the dominant cost on ARM.
 \item An on-device application (local web app on Android) that runs the whole pipeline offline.
@@ -78,7 +82,7 @@ than a transcript, and the model is trained only on synthetic audio.
 \paragraph{Real evaluation set.} Three speakers (aged 18--24; one female) each recorded ten scripted OPD dictations and
 three in their own words: 39 clips. One speaker (Hadi) is the development speaker; all choices are made on his 13
 clips, and the other two (26 clips) are run once. An answer key lists, per clip, the prescribed medicines and
-strengths, the drugs to avoid, and the negated findings. \todo{consent statement; recordings not released.}
+strengths, the drugs to avoid, and the negated findings. The recordings are not released (Ethics).
 \paragraph{Synthetic dictations.} A grammar produces OPD dictations in Roman Urdu: patient, complaints with durations,
 negated symptoms, a reading, 1--4 prescriptions (drawn uniformly from a 318-entry drug list), a drug to avoid,
 allergies, tests, advice, follow-up, and occasional English sentences, fillers and self-corrections. Any item that
@@ -110,7 +114,7 @@ matches the development speaker's (29\%). Both recognisers then transcribe every
 \paragraph{Two hypotheses in, compact note out.} The prompt holds both transcripts (``A:'' adapted, ``B:'' witness).
 The target is a NabzNote: one fact per line with a one-letter tag (e.g.\ \texttt{M Panadol|-|2 tablets|three times
 daily|-|-}), which converts exactly to the JSON note schema (round trip verified on all 8,000 notes) and needs
-\todo{74 vs 246} tokens per note.
+72 tokens per training note (median) against 196 for the same note as compact JSON and 302 as the indented JSON a stock model writes (Qwen3.5 tokenizer, 1,000 notes).
 \paragraph{Fine-tuning.} LoRA ($r{=}32$, $\alpha{=}64$) on every linear layer of Qwen3.5-0.8B or -2B, one epoch,
 learning rate $2\cdot10^{-4}$ with cosine decay, loss on the answer only.
 \paragraph{Ablations.} \emph{single}: adapted transcript only; \emph{clean}: trained on the gold dictation text
@@ -141,16 +145,70 @@ Urdu script, which a note writer cannot use (8--12\% of medicines reach the note
 \end{table}
 
 \subsection{Note writers}
-\todo{Table: dev and test, stock Qwen3.5 4B Q4\_0 (JSON, A only; and A+B), stock 0.8B/2B, \nn{} clean / single /
-dual 0.8B / dual 2B, with and without +lex; columns medicines, strength, negations, flips, avoid violations, extra
-medicines, wrong unflagged after the gate, generated tokens, phone seconds.}
+All note writers read the phone-runtime transcripts of Table~\ref{tab:asr} and pass through the same gate.
+The \nn{} variant was chosen on the development speaker by a rule fixed before training (fewest avoided drugs
+prescribed, then most medicines); the test speakers were run once with that choice, as a Q4\_0 GGUF through
+llama-server with the app's prompt. Table~\ref{tab:notes} gives the test speakers.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{llcccccccc}
+\toprule
+Note writer & reads & meds & strength & negatives & flips & avoid & wrong unflagged & tokens & phone s (p90)\\
+\midrule
+Qwen3.5-4B Q4\_0, stock base ASR & B & 8\% & 7\% & 37\% & 7 & 1 & 0 & -- & --\\
+Qwen3.5-4B IQ3\_M & A & 50\% & 21\% & 49\% & 3 & 1 & 0 & 272 & 157\\
+Qwen3.5-4B Q4\_0 & A & 42\% & 29\% & \textbf{69\%} & 3 & 0 & 0 & 270 & 58\\
+\midrule
+\nn{} 0.8B, dual, Q4\_0 (\emph{of record}) & A+B & \textbf{50\%} & \textbf{43\%} & 50\% & 4 & 0 & 0 & 60 & \textbf{4.4}\\
+\quad same, bf16 & A+B & 54\% & 43\% & 46\% & 6 & 0 & 0 & 60 & --\\
+\quad single (A only) & A & 48\% & 29\% & 47\% & 6 & 0 & 0 & 60 & --\\
+\quad clean (trained on gold text) & A & 62\% & 50\% & 47\% & 5 & 1 & 0 & 78 & --\\
+\quad 2B, dual & A+B & 52\% & 36\% & 53\% & 5 & 0 & 0 & 62 & 9.7\\
+\bottomrule
+\end{tabular}
+\caption{Note writers on the held-out speakers (26 clips). A = adapted recogniser, B = stock witness. \emph{meds}
+and \emph{strength}: prescribed medicines (and their strengths) in the note; \emph{negatives}: negated findings
+recorded as negatives; \emph{flips}: negated findings written as complaints; \emph{avoid}: drugs the doctor said not
+to give that appear as prescribed; \emph{wrong unflagged}: wrong medicines the gate passed. Tokens: median generated
+per note. Phone seconds: estimated from each note's token counts and the throughput measured on a Pixel 8 Pro for
+the same model size (\S\ref{sec:phone}).}
+\label{tab:notes}
+\end{table*}
+
+\paragraph{\nn{} matches the 5$\times$ larger model at a fraction of the cost.} Against stock Qwen3.5-4B Q4\_0, the
+chosen \nn{} differs by $+8$ points of medicines (95\% paired-bootstrap CI $[-12, +27]$), $+14$ of strengths
+$[-14, +43]$, and $-19$ of negatives $[-39, +3]$ (11 clips favour 4B, 4 favour \nn{}; sign test $p=0.12$). Neither
+prescribes an avoided drug and neither lets a wrong medicine through the gate. We read this as parity on medicines
+and safety with a likely deficit on negatives, at a 13-fold lower note latency.
+\paragraph{Reading the witness helps.} With the same training data, reading both transcripts beats reading only the
+adapted one on strengths (43\% vs 29\%) and medicines (54\% vs 48\%, bf16), on the development speaker as well
+(50\% vs 42\%).
+\paragraph{Training inputs must look like deployment.} Trained on the gold text, the same model finds the most
+medicines (62\%) but copies every drug-like token the recogniser wrote: 56 extra medicines against 21, and the only
+avoided drug prescribed among the \nn{} variants. It is perfect on reference transcripts (100\% medicines and
+strengths), which shows how little reference-text scores say about deployment.
+\paragraph{Bigger is not better here.} The 2B model fits the synthetic data slightly better (validation loss 0.29 vs
+0.30) but is no better on real speech (dev 38\% vs 50\% medicines; test 52\% vs 54\%).
+\paragraph{Constraining drug names to the lexicon is unsafe.} With a grammar restricting medicine names to the drug
+list, \nn{} lost 11 points of medicines on the development speaker, and in one clip turned ``Risac'' (for Risek,
+flagged by the gate as an unknown name) into Risperdal, an antipsychotic that passes the lexicon check. We do not use
+it.
 
 \subsection{Safety gate}
-\todo{wrong medicines reaching the note unflagged, before and after the witness; right medicines flagged (the cost).}
+Every wrong medicine that reached a note on the held-out speakers was flagged, for every note writer in
+Table~\ref{tab:notes}: the lexicon check catches unknown names and the witness catches real drug names the adapted
+recogniser invented. The cost is correct medicines flagged for confirmation: 5 of 16 for \nn{}, 7 of 15 for 4B
+Q4\_0. The complaint guard moved 2 complaints to the negatives on the development speaker, both correct, and on
+reference transcripts cut the noise-trained models' flips from 13 to 4.
 
-\subsection{On the phone}
-\todo{Pixel 8 Pro: ASR 24.2\,s worst case for both recognisers; note writers measured (0.8B 13.4\,s, 2B 31.4\,s,
-4B IQ3\_M 218\,s, Q4\_0 60\,s, Q4\_K\_M 87\,s per 360-token JSON note); \nn{} estimated from tokens.}
+\subsection{On the phone}\label{sec:phone}
+On a Pixel 8 Pro (Tensor G3, CPU only, 4 threads; whisper.cpp and llama.cpp built in Termux), both recognisers
+together take 24.2\,s on the longest (37.6\,s) dictation, within a 30\,s budget. Measured note-writer throughput
+(llama-bench, 400 prompt and 360 generated tokens) gives 13.4\,s per JSON-length note for Qwen3.5-0.8B, 31.4\,s for
+2B, and 60, 87 and 218\,s for 4B in Q4\_0, Q4\_K\_M and IQ3\_M: on ARM the i-quant format alone costs 3.6$\times$
+against Q4\_0 at the same size. \nn{}'s short outputs and the 0.8B throughput give an estimated 3.6\,s median and
+4.4\,s p90 per note. \todo{replace with the on-phone measurement of the app.}
 
 \section{Discussion and limitations}
 Three young speakers reading partly scripted dictations are not an OPD. Every speaker read the same ten scripts; the
