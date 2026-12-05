@@ -1,0 +1,48 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": "اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "P female 60\nC swelling|-\nC constipation|2 days\nC numbness in feet|2 months\nM Paracetamol|20|1 sachet|once daily|-|-\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": null
+      },
+      {
+        "symptom": "constipation",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "numbness in feet",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "strength": "20",
+        "dose": "1 sachet",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 214,
+    "predicted_n": 48,
+    "gpu_wall_s": 0.47
+  },
+  "complaint_guard": []
+}

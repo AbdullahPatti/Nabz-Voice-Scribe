@@ -1,0 +1,82 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 23\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"fatigue\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"headache\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"5 days\"\n    }\n  ],\n  \"negatives\": [\n    \"cough\",\n    \"chest pain\",\n    \"diarrhea\",\n    \"abdominal pain\",\n    \"itching\",\n    \"rash\",\n    \"lymphadenopathy\",\n    \"abdominal tenderness\",\n    \"abdominal distension\",\n    \"abdominal pain on palpation\"\n  ],\n  \"findings\": [\n    \"pulse\",\n    \"temperature\",\n    \"blood pressure\",\n    \"respiratory rate\",\n    \"heart rate\",\n    \"blood pressure\",\n    \"respiratory rate\",\n    \"heart rate\",\n    \"blood pressure\",\n    \"respiratory rate\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"azamalic\",\n      \"strength\": \"5 ml\",\n      \"dose\": \"daily\",\n      \"frequency\": \"7 days\",\"duration\": \"7 days\",\"instructions\": \"take daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"take azamalic 5 ml daily for 7 days\",\n    \"take 2 tablets 3 times daily when fever occurs for 3 days\",\n    \"take 2 tablets 3 times daily after fever subsides\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "fatigue",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "headache",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "nausea",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "cough",
+      "chest pain",
+      "diarrhea",
+      "abdominal pain",
+      "itching",
+      "rash",
+      "lymphadenopathy",
+      "abdominal tenderness",
+      "abdominal distension",
+      "abdominal pain on palpation"
+    ],
+    "findings": [
+      "pulse",
+      "temperature",
+      "blood pressure",
+      "respiratory rate",
+      "heart rate",
+      "blood pressure",
+      "respiratory rate",
+      "heart rate",
+      "blood pressure",
+      "respiratory rate"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "azamalic",
+        "strength": "5 ml",
+        "dose": "daily",
+        "frequency": "7 days",
+        "duration": "7 days",
+        "instructions": "take daily"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "take azamalic 5 ml daily for 7 days",
+      "take 2 tablets 3 times daily when fever occurs for 3 days",
+      "take 2 tablets 3 times daily after fever subsides"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 363,
+    "prompt_ms": 141.663,
+    "prompt_per_token_ms": 0.39025619834710745,
+    "prompt_per_second": 2562.419262616209,
+    "predicted_n": 463,
+    "predicted_ms": 3149.266,
+    "predicted_per_token_ms": 6.816593073593074,
+    "predicted_per_second": 146.70085029336997
+  }
+}

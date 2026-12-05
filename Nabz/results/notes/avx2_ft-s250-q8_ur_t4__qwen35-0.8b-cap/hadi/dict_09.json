@@ -1,0 +1,95 @@
+{
+  "transcript": "Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 22\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Rahaat ko\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Saansi taki hai\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Fucinec se siti ke waqt\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Serti hai\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Caprax thandi hai\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Bukhar nahi\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Ventolin hai leir\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi\",\n      \"duration\": \"2 saal\"\n    },\n    {\n      \"symptom\": \"Zyrtecreg goli doloxin subah nahar subah nahar\",\n      \"duration\": \"2 saal\"\n    }\n  ],\n  \"negatives\": [\n    \"Bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Caprax thandi hai\",\n    \"Ventolin hai leir\",\n    \"Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Augmentin\",\n      \"strength\": \"625\",\n      \"dose\": \"5 din mein 4 chamach zyada nahi\",\n      \"frequency\": \"5 din mein\",\n      \"duration\": \"5 din\",\n      \"instructions\": \"4 chamach zyada nahi\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Zyrtecreg goli doloxin subah nahar subah nahar\"\n  ],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Rahaat ko\",\n    \"Saansi taki hai\",\n    \"Fucinec se siti ke waqt\",\n    \"Serti hai\",\n    \"Caprax thandi hai\",\n    \"Bukhar nahi\",\n    \"Ventolin hai leir\",\n    \"Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi\",\n    \"Zyrtecreg goli doloxin subah nahar subah nahar\"\n  ],\n  \"follow_up\": \"5 din\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "Rahaat ko",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Saansi taki hai",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Fucinec se siti ke waqt",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Serti hai",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Caprax thandi hai",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Bukhar nahi",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Ventolin hai leir",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi",
+        "duration": "2 saal"
+      },
+      {
+        "symptom": "Zyrtecreg goli doloxin subah nahar subah nahar",
+        "duration": "2 saal"
+      }
+    ],
+    "negatives": [
+      "Bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "Caprax thandi hai",
+      "Ventolin hai leir",
+      "Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "5 din mein 4 chamach zyada nahi",
+        "frequency": "5 din mein",
+        "duration": "5 din",
+        "instructions": "4 chamach zyada nahi"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Zyrtecreg goli doloxin subah nahar subah nahar"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "Rahaat ko",
+      "Saansi taki hai",
+      "Fucinec se siti ke waqt",
+      "Serti hai",
+      "Caprax thandi hai",
+      "Bukhar nahi",
+      "Ventolin hai leir",
+      "Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi",
+      "Zyrtecreg goli doloxin subah nahar subah nahar"
+    ],
+    "follow_up": "5 din"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 109,
+    "prompt_ms": 30.944,
+    "prompt_per_token_ms": 0.2838899082568807,
+    "prompt_per_second": 3522.492244053775,
+    "predicted_n": 680,
+    "predicted_ms": 2836.491,
+    "predicted_per_token_ms": 4.177453608247423,
+    "predicted_per_second": 239.38027654591536
+  }
+}

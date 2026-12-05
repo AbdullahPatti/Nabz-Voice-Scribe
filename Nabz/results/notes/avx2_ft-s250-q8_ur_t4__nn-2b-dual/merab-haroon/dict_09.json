@@ -1,0 +1,67 @@
+{
+  "transcript": "Mard, 22 saal. HB 8. Kulsaans ke taki. Pursune se silti ke eva. Zartem jab gabrahat ko. Amitriax bukhar ho. Nexum mentolin inhaler buzirorat par do puff din mein kaar. Deface zytoxane raat ko. Zartek ek goli doodh aur doodh se doofene se baqqin.",
+  "witness": "مرد بائسان رات کو سانس کی تکلی پر سینے سے سیٹی کی اوازاتی ہے کہ براوٹ ہون دی گے وہ ہارڈ میں این ہیلار ضرورک پر دو پف دین میں چارڈ دفع سے زادہنے رات کو زرٹیک اگلی دوڑ اور دنے سے بچیں",
+  "raw": "P male 22\nC shortness of breath|-\nF Hb 8\nM Zetro|-|1 tablet|three times daily|-|-\nM Ventolin|-|2 puffs|twice daily|-|-\nM Zentel|-|1 tablet|once daily|-|-\nM Amitriptyline|100|1 puff|as needed|-|when fever\nD reduce dairy",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      }
+    ],
+    "negatives": [],
+    "findings": [
+      "Hb 8"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zetro",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Ventolin",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Zentel",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "once daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Amitriptyline",
+        "strength": "100",
+        "dose": "1 puff",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 254,
+    "predicted_n": 85,
+    "gpu_wall_s": 0.6
+  }
+}

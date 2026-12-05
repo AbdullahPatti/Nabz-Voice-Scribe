@@ -1,0 +1,56 @@
+{
+  "transcript": "Mard, 22 saal. raat ko. Saans ke takbef aur seene se siti ke waqt. Acycd hai. Cbc raat hoondi hai. Bukhar nahi. Valantolix inhaler zaroorat par do puff din mein 4 dafasar. Zyada nahi raat ko. Erythrax ek goli dolorodium se backein.",
+  "witness": "مارض بائیس آل رات کو ساتھ کی تقلیف اور سیننے سے سیٹی کی آس آتی ہے کہ براہد ہون دیگے بخار نہیں ویلنٹولی انہیلر ضرورت پر دو پف دین میں چارد فاصر زیادہ نہیں رات کو رٹک ایک گولی دول ہور دوے سے بچے",
+  "raw": "P male 22\nC shortness of breath|-\nC heartburn|-\nN fever\nM Valproate|-|2 puffs|twice daily|4 days|-\nM Erythrocin|-|1 tablet|twice daily|-|-\nD rest",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      },
+      {
+        "symptom": "heartburn",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Valproate",
+        "strength": null,
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "4 days",
+        "instructions": null
+      },
+      {
+        "name": "Erythrocin",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "rest"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 251,
+    "predicted_n": 57,
+    "gpu_wall_s": 0.51
+  },
+  "complaint_guard": []
+}

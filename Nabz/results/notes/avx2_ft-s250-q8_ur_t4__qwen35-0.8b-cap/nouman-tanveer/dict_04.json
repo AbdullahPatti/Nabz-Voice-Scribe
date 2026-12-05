@@ -1,0 +1,96 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"hypertension\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    },\n    {\n      \"symptom\": \"pain\",\n      \"duration\": \"10 years\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"8 BP 118 for 100 ayaan\",\n    \"Sarbhabi lehatta hai\",\n    \"Chakkar nahi\",\n    \"Atenc se seene mein dard nahi hai\",\n    \"Novorak 5 raat ko\",\n    \"Egoli shurukardhi hai\",\n    \"Namak kam karna hai\",\n    \"Do hafte baad\",\n    \"Bipid baad acha karni hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorak\",\n      \"strength\": \"5\",\n      \"dose\": \"raat ko\",\n      \"frequency\": \"5 raat ko\",\n      \"duration\": \"5 raat ko\",\"instructions\": \"5 raat ko\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"Namak kam karna hai\",\n    \"Do hafte baad\"\n  ],\n  \"follow_up\": \"Bipid baad acha karni hai\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "hypertension",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      },
+      {
+        "symptom": "pain",
+        "duration": "10 years"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "8 BP 118 for 100 ayaan",
+      "Sarbhabi lehatta hai",
+      "Chakkar nahi",
+      "Atenc se seene mein dard nahi hai",
+      "Novorak 5 raat ko",
+      "Egoli shurukardhi hai",
+      "Namak kam karna hai",
+      "Do hafte baad",
+      "Bipid baad acha karni hai"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorak",
+        "strength": "5",
+        "dose": "raat ko",
+        "frequency": "5 raat ko",
+        "duration": "5 raat ko",
+        "instructions": "5 raat ko"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "Namak kam karna hai",
+      "Do hafte baad"
+    ],
+    "follow_up": "Bipid baad acha karni hai"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 108,
+    "prompt_ms": 31.271,
+    "prompt_per_token_ms": 0.2895462962962963,
+    "prompt_per_second": 3453.679127626235,
+    "predicted_n": 598,
+    "predicted_ms": 2907.098,
+    "predicted_per_token_ms": 4.869510887772194,
+    "predicted_per_second": 205.35943404728704
+  }
+}

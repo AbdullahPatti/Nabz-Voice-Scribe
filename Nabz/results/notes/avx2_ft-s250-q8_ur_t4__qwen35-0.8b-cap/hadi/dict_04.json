@@ -1,0 +1,72 @@
+{
+  "transcript": "Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Bukhar\",\n      \"duration\": \"7 hazaar\"\n    },\n    {\n      \"symptom\": \"Dard\",\n      \"duration\": \"None\"\n    },\n    {\n      \"symptom\": \"Novorapid\",\n      \"duration\": \"5 raat\"\n    },\n    {\n      \"symptom\": \"Goli\",\n      \"duration\": \"Ek\"\n    },\n    {\n      \"symptom\": \"Bukhar\",\n      \"duration\": \"Doft baad\"\n    }\n  ],\n  \"negatives\": [\n    \"Cbc\",\n    \"Atencine\",\n    \"Dard\"\n  ],\n  \"findings\": [\n    \"Bukhar\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Novorapid\",\n      \"strength\": \"5 raat\",\n      \"dose\": \"None\",\n      \"frequency\": \"None\",\n      \"duration\": \"None\",\"instructions\": \"None\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"None\"\n  ],\n  \"investigations_ordered\": [\n    \"None\"\n  ],\n  \"advice\": [\n    \"None\"\n  ],\n  \"follow_up\": \"None\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "Bukhar",
+        "duration": "7 hazaar"
+      },
+      {
+        "symptom": "Dard",
+        "duration": "None"
+      },
+      {
+        "symptom": "Novorapid",
+        "duration": "5 raat"
+      },
+      {
+        "symptom": "Goli",
+        "duration": "Ek"
+      },
+      {
+        "symptom": "Bukhar",
+        "duration": "Doft baad"
+      }
+    ],
+    "negatives": [
+      "Cbc",
+      "Atencine",
+      "Dard"
+    ],
+    "findings": [
+      "Bukhar"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5 raat",
+        "dose": "None",
+        "frequency": "None",
+        "duration": "None",
+        "instructions": "None"
+      }
+    ],
+    "drugs_to_avoid": [
+      "None"
+    ],
+    "investigations_ordered": [
+      "None"
+    ],
+    "advice": [
+      "None"
+    ],
+    "follow_up": "None"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 30.591,
+    "prompt_per_token_ms": 0.31537113402061856,
+    "prompt_per_second": 3170.867248537151,
+    "predicted_n": 359,
+    "predicted_ms": 1824.689,
+    "predicted_per_token_ms": 5.096896648044693,
+    "predicted_per_second": 196.1978178199134
+  }
+}

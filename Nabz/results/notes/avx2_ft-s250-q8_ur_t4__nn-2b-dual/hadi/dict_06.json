@@ -1,0 +1,57 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": "خاتون تیس سال پیٹ کیوں پر جلن ہوتی ہے کھانے گواتھ زیادہ کندی یہ کھٹے دکھا ہر اندے نے اولٹی نہیں وزن کم نہیں ہوا ریسک بھی سبہ خری پیٹ دو تیر آت کو گیویس کون کے دو چھاہر میچ کم کریں",
+  "raw": "P female 30\nC heartburn|-\nC itching|-\nN vomiting\nM Risod|20|1 sachet|in the morning|2 weeks|on an empty stomach\nM Gaviscon|-|2 teaspoons|as needed|-|-\nX Dettol\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "heartburn",
+        "duration": null
+      },
+      {
+        "symptom": "itching",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risod",
+        "strength": "20",
+        "dose": "1 sachet",
+        "frequency": "in the morning",
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [
+      "Dettol"
+    ],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 250,
+    "predicted_n": 63,
+    "gpu_wall_s": 0.5
+  }
+}

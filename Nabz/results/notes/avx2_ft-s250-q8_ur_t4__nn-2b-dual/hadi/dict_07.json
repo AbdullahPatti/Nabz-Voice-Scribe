@@ -1,0 +1,57 @@
+{
+  "transcript": "Mard, 45 saal. Ek hafte se khansi. Pila balgham ho raha. Bukhar saans nahi. Fulta sinegi dain. Terafax baad aadhi hai. Augmentin 625 din mein do baar. 5 din khansi raat do chamach din mein teen baar. Cigarette band karni hai. Cbc test check karwa lein.",
+  "witness": "مرت پنتالی سالے ایک ہفتے سے خانسی پیلہ بلگہ مرحل کا بہار سانس نہیں پھولتا سینے کے دائیتر پو آدہ رہی ہے اب مینڈن چھے سو پڑچش دین میں دو بار پانچ دین خانسی کا صرف دو چمجھ دین میں تین بار سیڑٹ بند کر نہیں ہے چیسٹ ایک سیڑٹ کرو آلیں",
+  "raw": "P male 45\nC cough|1 week\nC sputum|-\nN shortness of breath\nM Augmentin|625|2 puffs|twice daily|5 days|-\nM Ceftriaxone|-|2 teaspoons|three times daily|-|-\nI CBC\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      },
+      {
+        "symptom": "sputum",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no shortness of breath"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Augmentin",
+        "strength": "625",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Ceftriaxone",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 279,
+    "predicted_n": 68,
+    "gpu_wall_s": 0.5
+  }
+}

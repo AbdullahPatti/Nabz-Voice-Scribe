@@ -1,0 +1,89 @@
+{
+  "transcript": "مرد پنطالی سال ایک افتے سے کنسی پیلا بلگم اور خلقہ بخار سا سنحی پھولتا سینن کی دائی طرف اواز آر ہی ہے اوثا مٹین چیسو پنجی دین میں دو بار پانچ دین کنسی کا سی رب دو چھمچ دین میں تین بار سیگر ادھا کرنی ہے چیسٹ ایک سرے کرو آیا کرو آلے\nاگر اگر اگر اگر اگر اگر اگر اگر اگر",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\"symptom\": \"cough\", \"duration\": \"2 days\"},\n    {\"symptom\": \"yellowish sputum\", \"duration\": \"2 days\"},\n    {\"symptom\": \"chest pain\", \"duration\": \"2 days\"},\n    {\"symptom\": \"fever\", \"duration\": \"2 days\"}\n  ],\n  \"negatives\": [\n    \"no chest tightness\",\n    \"no shortness of breath\",\n    \"no wheezing\",\n    \"no chest swelling\",\n    \"no chest redness\",\n    \"no chest bruising\",\n    \"no chest lumps\",\n    \"no chest bleeding\",\n    \"no chest numbness\",\n    \"no chest palpitations\"\n  ],\n  \"findings\": [\n    \"crackles heard on the right side of the chest\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Cefixime\",\n      \"strength\": \"100\",\n      \"dose\": \"1 tablet twice daily for 5 days\",\n      \"frequency\": \"twice daily\",\"duration\": \"5 days\",\"instructions\": \"take with food\"\n    },\n    {\n      \"name\": \"Paracetamol\",\n      \"strength\": \"500\",\n      \"dose\": \"1 tablet three times daily\",\n      \"frequency\": \"three times daily\",\n      \"duration\": \"as needed\",\n      \"instructions\": \"take half a tablet\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"rest\",\n    \"drink plenty of fluids\",\n    \"avoid smoking\",\n    \"avoid alcohol\",\n    \"avoid spicy food\",\n    \"avoid cold drinks\",\n    \"avoid cold food\",\n    \"avoid fried food\",\n    \"avoid oily food\",\n    \"avoid sugary food\"\n  ],\"follow_up\": \"return if symptoms worsen or fever persists\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "cough",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "yellowish sputum",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "chest pain",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no chest tightness",
+      "no shortness of breath",
+      "no wheezing",
+      "no chest swelling",
+      "no chest redness",
+      "no chest bruising",
+      "no chest lumps",
+      "no chest bleeding",
+      "no chest numbness",
+      "no chest palpitations"
+    ],
+    "findings": [
+      "crackles heard on the right side of the chest"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cefixime",
+        "strength": "100",
+        "dose": "1 tablet twice daily for 5 days",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": "take with food"
+      },
+      {
+        "name": "Paracetamol",
+        "strength": "500",
+        "dose": "1 tablet three times daily",
+        "frequency": "three times daily",
+        "duration": "as needed",
+        "instructions": "take half a tablet"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "rest",
+      "drink plenty of fluids",
+      "avoid smoking",
+      "avoid alcohol",
+      "avoid spicy food",
+      "avoid cold drinks",
+      "avoid cold food",
+      "avoid fried food",
+      "avoid oily food",
+      "avoid sugary food"
+    ],
+    "follow_up": "return if symptoms worsen or fever persists"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 123,
+    "prompt_ms": 79.554,
+    "prompt_per_token_ms": 0.6467804878048781,
+    "prompt_per_second": 1546.119616864017,
+    "predicted_n": 495,
+    "predicted_ms": 5399.594,
+    "predicted_per_token_ms": 10.930352226720649,
+    "predicted_per_second": 91.48836005077419
+  },
+  "complaint_guard": []
+}

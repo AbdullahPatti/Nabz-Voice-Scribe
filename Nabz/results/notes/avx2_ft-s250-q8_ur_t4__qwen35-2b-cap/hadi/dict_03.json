@@ -1,0 +1,65 @@
+{
+  "transcript": "Mard, 44 saal. Kal raat le dast lagar hai. 8 raat neendafavogcuk hai. Dast mahul nahi hai. Jismetoril paani khali kami hai. HB 10. Quadroxeras karein. Glastrofax lagzal 400 din mein teen baar, 5 din. Dulcolax farq liye cheezein band. Dagrabexaxab kam hojit. Foran wapas nahi.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 44\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"dast\",\n      \"duration\": \"8 nights\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 10\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"quadroxeras\",\n      \"strength\": \"unknown\",\"dose\": \"to be taken\",\"frequency\": \"daily\",\"duration\": \"40 days\",\"instructions\": \"take 3 times daily\"\n    },\n    {\n      \"name\": \"glastrofax\",\n      \"strength\": \"400\",\n      \"dose\": \"daily\",\n      \"frequency\": \"3 times daily\",\n      \"duration\": \"40 days\",\"instructions\": \"take 5 times daily\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"dulcolax\",\n    \"farq liye cheezein\",\n    \"dagrabexaxab\"\n  ],\n  \"investigations_ordered\": [\n    \"quadroxeras\"\n  ],\n  \"advice\": [\n    \"dast wapas nahi\"\n  ],\"follow_up\": null}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 44
+    },
+    "complaints": [
+      {
+        "symptom": "dast",
+        "duration": "8 nights"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "HB 10"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "quadroxeras",
+        "strength": "unknown",
+        "dose": "to be taken",
+        "frequency": "daily",
+        "duration": "40 days",
+        "instructions": "take 3 times daily"
+      },
+      {
+        "name": "glastrofax",
+        "strength": "400",
+        "dose": "daily",
+        "frequency": "3 times daily",
+        "duration": "40 days",
+        "instructions": "take 5 times daily"
+      }
+    ],
+    "drugs_to_avoid": [
+      "dulcolax",
+      "farq liye cheezein",
+      "dagrabexaxab"
+    ],
+    "investigations_ordered": [
+      "quadroxeras"
+    ],
+    "advice": [
+      "dast wapas nahi"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 127,
+    "prompt_ms": 60.647,
+    "prompt_per_token_ms": 0.47753543307086616,
+    "prompt_per_second": 2094.0854452817125,
+    "predicted_n": 339,
+    "predicted_ms": 2489.756,
+    "predicted_per_token_ms": 7.366142011834319,
+    "predicted_per_second": 135.75627491207973
+  }
+}

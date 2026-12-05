@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 30 saal. Pait ke upar jalan hoti hai, khane ke baad zyada. Kehndi ae khatte dakaar aunde ne. Ulti nahi, wazan kam nahi hua. Risek 20 subah khali pait, do hafte. Raat ko Gaviscon ke do chamach. Chai aur mirch kam karein.",
+  "witness": "Khatoon, 30 saal. Pait ke upar jalan hoti hai, khane ke baad zyada. Kehndi ae khatte dakaar aunde ne. Ulti nahi, wazan kam nahi hua. Risek 20 subah khali pait, do hafte. Raat ko Gaviscon ke do chamach. Chai aur mirch kam karein.",
+  "raw": "P female 30\nC heartburn|-\nN vomiting\nN loss of appetite\nM Risek|20|1 teaspoon|in the morning|2 weeks|on an empty stomach\nM Gaviscon|-|2 teaspoons|at night|-|-\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "heartburn",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no loss of appetite"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risek",
+        "strength": "20",
+        "dose": "1 teaspoon",
+        "frequency": "in the morning",
+        "duration": "2 weeks",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Gaviscon",
+        "strength": null,
+        "dose": "2 teaspoons",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 267,
+    "predicted_n": 58,
+    "gpu_wall_s": 0.58
+  },
+  "complaint_guard": []
+}

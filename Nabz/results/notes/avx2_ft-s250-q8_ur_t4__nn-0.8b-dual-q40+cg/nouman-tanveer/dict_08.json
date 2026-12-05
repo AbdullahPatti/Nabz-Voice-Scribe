@@ -1,0 +1,61 @@
+{
+  "transcript": "Khatoon, 26 saal. 2 din se peshab mein jalan hai. HB 12 baar. Atax hai. Bukhar nahi. Kamar mein dard hai. Pregnant nahi hai. Cipro 500 din mein do baar, 3 din. Paani zyada piye shaam ko. Tast karwa lein. 3 din mein farq na pare to do baar. Aayein.",
+  "witness": "خطون شبی سال دو دین سے پیشا میں جلن ہے اور بار بار آتا ہے بوخار نہیں کمر میں درد ہے پرگنن نہیں ہے سیپرو پانسو دین میں دو بار 3 دین پانیز یادا پیئے شاو کو ٹیشٹ کروالے 3 دین میں فرقنا پرے تو دبارا آئے",
+  "raw": "P female 26\nC burning urination|2 days\nC back pain|-\nC diarrhoea|-\nN fever\nN pregnant\nM Cipro|500|2 puffs|twice daily|3 days|-\nI ultrasound\nD drink plenty of water\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 26
+    },
+    "complaints": [
+      {
+        "symptom": "burning urination",
+        "duration": "2 days"
+      },
+      {
+        "symptom": "back pain",
+        "duration": null
+      },
+      {
+        "symptom": "diarrhoea",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no pregnant"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Cipro",
+        "strength": "500",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "3 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "ultrasound"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 264,
+    "prompt_ms": 189.612,
+    "prompt_per_token_ms": 0.7182272727272727,
+    "prompt_per_second": 1392.3169419656983,
+    "predicted_n": 67,
+    "predicted_ms": 1138.579,
+    "predicted_per_token_ms": 17.25119696969697,
+    "predicted_per_second": 57.96699218938695
+  },
+  "complaint_guard": []
+}

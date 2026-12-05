@@ -1,0 +1,46 @@
+{
+  "transcript": "Aurat, 45 saal. Shabgat hai. Deltacac hafte se BP 140. Xobar 90 aayein. Seretimil koi mascar nahi. HB 9. Novorapid penadol jab zaroorat karein. Namak kam karein. BP ek hafte baad ke check karwa hai.",
+  "witness": "او رہت پنتالیس سال شام کے ٹیم ایٹے کے کفتے سے بیپی 140/90 ایسیٹ میں کوئی مسرہ نہیں ہی او نو علٹی اینا دول جب ضرورت پڑے اور نمگ کام کائیں بیپی ایک کفتے بعد پھر چیک کرویں",
+  "raw": "P female 45\nC constipation|2 weeks\nN swelling\nF BP 140/90\nM Novorapid|-|1 puff|as needed|-|when fever\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": "2 weeks"
+      }
+    ],
+    "negatives": [
+      "no swelling"
+    ],
+    "findings": [
+      "BP 140/90"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": null,
+        "dose": "1 puff",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 240,
+    "predicted_n": 51,
+    "gpu_wall_s": 0.51
+  },
+  "complaint_guard": []
+}

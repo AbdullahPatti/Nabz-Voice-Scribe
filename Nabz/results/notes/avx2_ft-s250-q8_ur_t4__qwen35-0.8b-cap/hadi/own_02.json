@@ -1,0 +1,16 @@
+{
+  "transcript": "Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 35\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"fever\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    },\n    {\n      \"symptom\": \"nausea\",\n      \"duration\": \"2 days\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 9\",\n    \"Kaafi saans kamisla nahi hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Panadol\",\n      \"strength\": \"15 din\",\n      \"dose\": \"15 din\",\n      \"frequency\": \"bar\",\n      \"duration\": \"3 din\",\n      \"instructions\": \"garare karein\"\n    },\n    {\n      \"name\": \"Evlorothiazolide\",\n      \"strength\": \"3 din\",\n      \"dose\": \"3 din\",\n      \"frequency\": \"bar\",\n      \"duration\": \"3 din\",\n      \"instructions\": \"garare karein\"\n    },\n    {\n      \"name\": \"Dramyx\",\n      \"strength\": \"wapas nahi\",\n      \"dose\": \"wapas nahi\",\n      \"frequency\": \"wapas nahi\",\n      \"duration\": \"wapas nahi\",\n      \"instructions\": \"wapas nahi\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Dramyx\"\n  ],\n  \"investigations_ordered\": [\n    \"HBV DNA\"\n  ],\n  \"advice\": [\n    \"Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.\"\n  ],\n  \"follow_up\": \"Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas",
+  "note": null,
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 97,
+    "prompt_ms": 29.951,
+    "prompt_per_token_ms": 0.30877319587628865,
+    "prompt_per_second": 3238.6230843711396,
+    "predicted_n": 800,
+    "predicted_ms": 3452.125,
+    "predicted_per_token_ms": 4.3205569461827285,
+    "predicted_per_second": 231.45164210450085
+  }
+}

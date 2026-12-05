@@ -1,0 +1,111 @@
+{
+  "transcript": "Mard, 55 saal. Sugar ka praanam arse. Nexat mo chugarexasas se aur khane ke baad. Doverfax harto paani. Glucophage 500 din mein do baar lena. Hath aadlucophage 1000 din mein do baar. Khane ke saath, 3 mahine waqt. Sugar test karwa hai. Pairon mein sun ho na nahi hai.\nMareeza.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 55\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Insomnia\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Weight loss\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Fatigue\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Nausea\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Dizziness\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Headache\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Sleeplessness\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Insomnia\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Weight loss\",\n      \"duration\": \"3 months\"\n    },\n    {\n      \"symptom\": \"Fatigue\",\n      \"duration\": \"3 months\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"Nexat mo chugarexasas se aur khane ke baad\",\n    \"Doverfax harto paani\",\n    \"Glucophage 500 din mein do baar lena\",\n    \"Hath aadlucophage 1000 din mein do baar\",\n    \"Khane ke saath, 3 mahine waqt\",\n    \"Sugar test karwa hai\",\n    \"Pairon mein sun ho na nahi hai\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Nexat\",\n      \"strength\": \"mo chugarexasas se\",\n      \"dose\": \"3 mahine waqt\",\n      \"frequency\": \"do baar\",\n      \"duration\": \"3 months\",\n      \"instructions\": \"Doverfax harto paani\"\n    },\n    {\n      \"name\": \"Glucophage\",\n      \"strength\": \"500 din mein do baar\",\n      \"dose\": \"1000 din mein do baar\",\n      \"frequency\": \"do baar\",\n      \"duration\": \"3 months\",\n      \"instructions\": \"Khane ke saath\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Pairon\"\n  ],\n  \"investigations_ordered\": [\n    \"Sugar test\"\n  ],\n  \"advice\": [\n    \"Nexat mo chugarexasas se aur khane ke baad\",\n    \"Doverfax harto paani\",\n    \"Glucophage 500 din mein do baar lena\",\n    \"Hath aadlucophage 1000 din mein do baar\",\n    \"Khane ke saath, 3 mahine waqt\",\n    \"Sugar test karwa hai\",\n    \"Pairon mein sun ho na nahi hai\"\n  ],\n  \"follow_up\": \"3 months\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "Insomnia",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Weight loss",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Fatigue",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Nausea",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Dizziness",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Headache",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Sleeplessness",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Insomnia",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Weight loss",
+        "duration": "3 months"
+      },
+      {
+        "symptom": "Fatigue",
+        "duration": "3 months"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "Nexat mo chugarexasas se aur khane ke baad",
+      "Doverfax harto paani",
+      "Glucophage 500 din mein do baar lena",
+      "Hath aadlucophage 1000 din mein do baar",
+      "Khane ke saath, 3 mahine waqt",
+      "Sugar test karwa hai",
+      "Pairon mein sun ho na nahi hai"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Nexat",
+        "strength": "mo chugarexasas se",
+        "dose": "3 mahine waqt",
+        "frequency": "do baar",
+        "duration": "3 months",
+        "instructions": "Doverfax harto paani"
+      },
+      {
+        "name": "Glucophage",
+        "strength": "500 din mein do baar",
+        "dose": "1000 din mein do baar",
+        "frequency": "do baar",
+        "duration": "3 months",
+        "instructions": "Khane ke saath"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Pairon"
+    ],
+    "investigations_ordered": [
+      "Sugar test"
+    ],
+    "advice": [
+      "Nexat mo chugarexasas se aur khane ke baad",
+      "Doverfax harto paani",
+      "Glucophage 500 din mein do baar lena",
+      "Hath aadlucophage 1000 din mein do baar",
+      "Khane ke saath, 3 mahine waqt",
+      "Sugar test karwa hai",
+      "Pairon mein sun ho na nahi hai"
+    ],
+    "follow_up": "3 months"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 123,
+    "prompt_ms": 33.059,
+    "prompt_per_token_ms": 0.2687723577235772,
+    "prompt_per_second": 3720.6207084303824,
+    "predicted_n": 782,
+    "predicted_ms": 3321.719,
+    "predicted_per_token_ms": 4.253161331626121,
+    "predicted_per_second": 235.11922591886912
+  }
+}

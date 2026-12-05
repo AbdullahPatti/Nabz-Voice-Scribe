@@ -1,0 +1,53 @@
+{
+  "transcript": "Khatoon, 55 saal. 8 BP 118 for 100 ayaan. Sarbhabi lehatta hai. Chakkar nahi. Atenc se seene mein dard nahi hai. Novorak 5 raat ko. Egoli shurukardhi hai. Namak kam karna hai. Do hafte baad. Bipid baad acha karni hai.",
+  "witness": "خاتون پچپل سال آج بیپی ایک سو ساتھ اور سو آیا ہے سر بھاری رہتا ہے چکل نہیں آتے سینے میں درد نہیں ہے نو رکھ فائف رات کو ایک گلی شروع کر دی ہے نمکم کرنا ہے دو ہفتے بات بیپی دبارا چکر میں",
+  "raw": "P female 55\nC headache|-\nN dizziness\nN chest pain\nF BP 118/100\nM Novorapid|5|10 ml|at night|-|-\nD reduce salt\nU after 2 weeks",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "headache",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no dizziness",
+      "no chest pain"
+    ],
+    "findings": [
+      "BP 118/100"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "10 ml",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 2 weeks"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 248,
+    "prompt_ms": 179.464,
+    "prompt_per_token_ms": 0.7236451612903225,
+    "prompt_per_second": 1381.892747291936,
+    "predicted_n": 55,
+    "predicted_ms": 915.673,
+    "predicted_per_token_ms": 16.956907407407407,
+    "predicted_per_second": 58.9730176602346
+  },
+  "complaint_guard": []
+}

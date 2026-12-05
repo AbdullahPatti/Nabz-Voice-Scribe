@@ -1,0 +1,47 @@
+{
+  "transcript": "Mareem, 35 saal. Trotor fever for 2 days. Khansi nahi. HB 9. Kaafi saans kamisla nahi hai. Panadol jab pi fever ho. Warms hot water 15 din. Metin baar garare karein. Evlorothiazolide 3 din. Dramyx wapas nahi.",
+  "witness": "میں این این این این این این این این این این این این این",
+  "raw": "P female 35\nC fever|2 days\nN cough\nN shortness of breath\nF Hb 9\nM Panadol|-|1 puff|as needed|-|when fever\nD warm salt-water gargles\nU after 13 days",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 35
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no cough",
+      "no shortness of breath"
+    ],
+    "findings": [
+      "Hb 9"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Panadol",
+        "strength": null,
+        "dose": "1 puff",
+        "frequency": "as needed",
+        "duration": null,
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "warm salt-water gargles"
+    ],
+    "follow_up": "after 13 days"
+  },
+  "timings": {
+    "prompt_n": 179,
+    "predicted_n": 55,
+    "gpu_wall_s": 0.47
+  },
+  "complaint_guard": []
+}

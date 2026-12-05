@@ -1,0 +1,65 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 60\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"no swelling\",\n      \"duration\": \"2 months\"\n    },\n    {\n      \"symptom\": \"no fever\",\n      \"duration\": \"2 months\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"no swelling\",\n    \"no fever\"\n  ],\n  \"allergies\": [],\n  \"medications\": [\n    {\n      \"name\": \"Dexamine\",\n      \"strength\": \"625\",\n      \"dose\": \"doalka do\",\n      \"frequency\": \"do\",\n      \"duration\": \"do\",\"instructions\": \"do\"\n    }\n  ],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [],\n  \"advice\": [\n    \"no antibiotics\",\n    \"no steroids\",\n    \"no NSAIDs\",\n    \"no aspirin\",\n    \"no ibuprofen\",\n    \"no paracetamol\",\n    \"no acetaminophen\",\n    \"no antacids\",\n    \"no laxatives\",\n    \"no diuretics\"\n  ],\n  \"follow_up\": \"next week\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "no swelling",
+        "duration": "2 months"
+      },
+      {
+        "symptom": "no fever",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "no swelling",
+      "no fever"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Dexamine",
+        "strength": "625",
+        "dose": "doalka do",
+        "frequency": "do",
+        "duration": "do",
+        "instructions": "do"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "no antibiotics",
+      "no steroids",
+      "no NSAIDs",
+      "no aspirin",
+      "no ibuprofen",
+      "no paracetamol",
+      "no acetaminophen",
+      "no antacids",
+      "no laxatives",
+      "no diuretics"
+    ],
+    "follow_up": "next week"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 79,
+    "prompt_ms": 31.442,
+    "prompt_per_token_ms": 0.398,
+    "prompt_per_second": 2512.5628140703516,
+    "predicted_n": 338,
+    "predicted_ms": 1802.633,
+    "predicted_per_token_ms": 5.349059347181009,
+    "predicted_per_second": 186.948757733826
+  }
+}

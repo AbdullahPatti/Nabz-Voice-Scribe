@@ -1,0 +1,106 @@
+{
+  "transcript": "Khatoon, 38 saal. Serc aadhi goli hai. Pesicide farq se koi dard nahi hoa. Koi shaar. Diflucan nahi bukhar nahi. Cranci nahi. Penicillin se allergy hai. Is liye octamacin nahi deni. Zyrtec aadhi goli raat ko, 10 din. Ek mahine baad dikhayein.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 38\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"no pain\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no fever\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no cough\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no throat pain\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    },\n    {\n      \"symptom\": \"no sore throat\",\n      \"duration\": \"no pain\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\",\n    \"cranci nahi\",\n    \"penicillin se allergy hai\",\n    \"octamacin nahi deni\"\n  ],\n  \"findings\": [\n    \"Zyrtec aadhi goli raat ko, 10 din\",\n    \"Ek mahine baad dikhayein\"\n  ],\n  \"allergies\": [\n    \"Penicillin\"\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Zyrtec\",\n      \"strength\": \"10 days\",\n      \"dose\": \"10 days\",\n      \"frequency\": \"daily\",\n      \"duration\": \"10 days\",\n      \"instructions\": \"take at night\"\n    }\n  ],\n  \"drugs_to_avoid\": [\n    \"Augmentin\"\n  ],\n  \"investigations_ordered\": [\n    \"none\"\n  ],\n  \"advice\": [\n    \"no pain\",\n    \"no fever\",\n    \"no cough\",\n    \"no throat pain\",\n    \"no sore throat\",\n    \"no sore throat\",\n    \"no sore throat\",\n    \"no sore throat\",\n    \"no sore throat\",\n    \"no sore throat\"\n  ],\n  \"follow_up\": \"next day\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 38
+    },
+    "complaints": [
+      {
+        "symptom": "no pain",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no fever",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no cough",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no throat pain",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      },
+      {
+        "symptom": "no sore throat",
+        "duration": "no pain"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi",
+      "cranci nahi",
+      "penicillin se allergy hai",
+      "octamacin nahi deni"
+    ],
+    "findings": [
+      "Zyrtec aadhi goli raat ko, 10 din",
+      "Ek mahine baad dikhayein"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": "10 days",
+        "dose": "10 days",
+        "frequency": "daily",
+        "duration": "10 days",
+        "instructions": "take at night"
+      }
+    ],
+    "drugs_to_avoid": [
+      "Augmentin"
+    ],
+    "investigations_ordered": [
+      "none"
+    ],
+    "advice": [
+      "no pain",
+      "no fever",
+      "no cough",
+      "no throat pain",
+      "no sore throat",
+      "no sore throat",
+      "no sore throat",
+      "no sore throat",
+      "no sore throat",
+      "no sore throat"
+    ],
+    "follow_up": "next day"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 113,
+    "prompt_ms": 32.156,
+    "prompt_per_token_ms": 0.2845663716814159,
+    "prompt_per_second": 3514.1186714765518,
+    "predicted_n": 618,
+    "predicted_ms": 2733.544,
+    "predicted_per_token_ms": 4.43037925445705,
+    "predicted_per_second": 225.71431079946035
+  }
+}

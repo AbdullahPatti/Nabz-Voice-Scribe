@@ -1,0 +1,106 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 23\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"bukhar\",\n      \"duration\": \"5 days\"\n    },\n    {\n      \"symptom\": \"kamzori\",\n      \"duration\": \"daily\"\n    },\n    {\n      \"symptom\": \"dard\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"rahat\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"bhook\",\n      \"duration\": \"nightly\"\n    },\n    {\n      \"symptom\": \"ulti\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"dastry\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"typhoid\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"pait\",\n      \"duration\": \"none\"\n    },\n    {\n      \"symptom\": \"pulse\",\n      \"duration\": \"none\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar\",\n    \"kamzori\",\n    \"dard\",\n    \"rahat\",\n    \"bhook\",\n    \"ulti\",\n    \"dastry\",\n    \"typhoid\",\n    \"pait\",\n    \"pulse\"\n  ],\n  \"findings\": [\n    \"pait\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\",\n    \"blood test\"\n  ],\n  \"advice\": [\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\",\n    \"no\"\n  ],\n  \"follow_up\": \"none\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "bukhar",
+        "duration": "5 days"
+      },
+      {
+        "symptom": "kamzori",
+        "duration": "daily"
+      },
+      {
+        "symptom": "dard",
+        "duration": "none"
+      },
+      {
+        "symptom": "rahat",
+        "duration": "none"
+      },
+      {
+        "symptom": "bhook",
+        "duration": "nightly"
+      },
+      {
+        "symptom": "ulti",
+        "duration": "none"
+      },
+      {
+        "symptom": "dastry",
+        "duration": "none"
+      },
+      {
+        "symptom": "typhoid",
+        "duration": "none"
+      },
+      {
+        "symptom": "pait",
+        "duration": "none"
+      },
+      {
+        "symptom": "pulse",
+        "duration": "none"
+      }
+    ],
+    "negatives": [
+      "bukhar",
+      "kamzori",
+      "dard",
+      "rahat",
+      "bhook",
+      "ulti",
+      "dastry",
+      "typhoid",
+      "pait",
+      "pulse"
+    ],
+    "findings": [
+      "pait"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test",
+      "blood test"
+    ],
+    "advice": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "follow_up": "none"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 363,
+    "prompt_ms": 1023.935,
+    "prompt_per_token_ms": 2.820757575757576,
+    "prompt_per_second": 354.51469087393247,
+    "predicted_n": 540,
+    "predicted_ms": 2547.312,
+    "predicted_per_token_ms": 4.72599628942486,
+    "predicted_per_second": 211.59559567104463
+  }
+}

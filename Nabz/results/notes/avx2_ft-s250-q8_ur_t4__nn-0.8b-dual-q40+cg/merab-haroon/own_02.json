@@ -1,0 +1,51 @@
+{
+  "transcript": "9.35 saal. Throxacan fever for 2 days. No coughing. No breathing problem. Penadol bandarilis fever. Wansolv to water gargals, 3 din. Carbimaxe kam back. Is not better in 3 days.",
+  "witness": "انہیں 30 سورٹورکہ پر کچھ دوڑیس میں پر کچھ کچھ پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر کچھ دیڈیس میں پر",
+  "raw": "P male 9\nC common cold|2 days\nN fever\nN cough\nM Penicillin|-|1 teaspoon|as needed|1 month|when fever\nD reduce dairy\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 9
+    },
+    "complaints": [
+      {
+        "symptom": "common cold",
+        "duration": "2 days"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no cough"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Penicillin",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "as needed",
+        "duration": "1 month",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce dairy"
+    ],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 260,
+    "prompt_ms": 147.515,
+    "prompt_per_token_ms": 0.5673653846153845,
+    "prompt_per_second": 1762.5326238009698,
+    "predicted_n": 46,
+    "predicted_ms": 741.747,
+    "predicted_per_token_ms": 16.483266666666665,
+    "predicted_per_second": 60.66758611763849
+  },
+  "complaint_guard": []
+}

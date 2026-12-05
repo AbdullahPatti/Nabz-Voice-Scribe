@@ -1,0 +1,74 @@
+{
+  "transcript": "Mardapam, 45 saal. Ek hafte se khansi piye balgham aur halka. Bukhar saans raha. Fulta Sinenec ek daane tarar. Avvaz aadhi hai. Ottermectin 625 din mein do baar, 5 din. Khansi gasi raat do chamach din mein teen baar. Sugar band karni hai. Crest X se karewa aayein. Cbc karwa lein.\nDekk.",
+  "witness": "مرد پنطالی سال ایک افتے سے کنسی پیلا بلگم اور خلقہ بخار سا سنحی پھولتا سینن کی دائی طرف اواز آر ہی ہے اوثا مٹین چیسو پنجی دین میں دو بار پانچ دین کنسی کا سی رب دو چھمچ دین میں تین بار سیگر ادھا کرنی ہے چیسٹ ایک سرے کرو آیا کرو آلے\nاگر اگر اگر اگر اگر اگر اگر اگر اگر",
+  "raw": "P male 45\nC sputum|-\nC shortness of breath|-\nC cough|1 week\nM Avil|-|1 teaspoon|twice daily|5 days|-\nM Cipro|625|2 teaspoons|three times daily|-|-\nM Otosporin|625|5 ml|twice daily|5 days|-\nI CBC\nD stop smoking",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 45
+    },
+    "complaints": [
+      {
+        "symptom": "sputum",
+        "duration": null
+      },
+      {
+        "symptom": "shortness of breath",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": "1 week"
+      }
+    ],
+    "negatives": [],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Avil",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      },
+      {
+        "name": "Cipro",
+        "strength": "625",
+        "dose": "2 teaspoons",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Otosporin",
+        "strength": "625",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "CBC"
+    ],
+    "advice": [
+      "stop smoking"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 300,
+    "prompt_ms": 148.437,
+    "prompt_per_token_ms": 0.49479000000000006,
+    "prompt_per_second": 2021.0594393581114,
+    "predicted_n": 86,
+    "predicted_ms": 1501.211,
+    "predicted_per_token_ms": 17.66130588235294,
+    "predicted_per_second": 56.62095468258626
+  },
+  "complaint_guard": []
+}

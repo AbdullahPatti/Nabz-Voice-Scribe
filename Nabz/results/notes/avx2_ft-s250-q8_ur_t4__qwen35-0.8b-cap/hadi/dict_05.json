@@ -1,0 +1,57 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "raw": "{\n  \"patient\": {\n    \"sex\": \"male\",\n    \"age_years\": 50\n  },\n  \"complaints\": [\n    {\n      \"symptom\": \"Sugar Kaafi rana\",\n      \"duration\": \"200 saal\"\n    },\n    {\n      \"symptom\": \"Pairlil Glucophage paanch ml mein do baar\",\n      \"duration\": \"7 din mein do baar\"\n    },\n    {\n      \"symptom\": \"Cbc khane ka saal\",\n      \"duration\": \"3 meinye walaam\"\n    },\n    {\n      \"symptom\": \"Paramix sun ho na nahi hai\",\"duration\": \"null\"\n    }\n  ],\n  \"negatives\": [\n    \"bukhar nahi\",\n    \"ulti nahi\"\n  ],\n  \"findings\": [\n    \"HB 7\",\n    \"Glucophage 7 din mein do baar\"\n  ],\n  \"allergies\": [],\n  \"medications\": [],\n  \"drugs_to_avoid\": [],\n  \"investigations_ordered\": [\n    \"Sugar test karwana hai\"\n  ],\n  \"advice\": [\n    \"Cbc khane ka saal\"\n  ],\n  \"follow_up\": \"7 din mein do baar\"\n}",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "Sugar Kaafi rana",
+        "duration": "200 saal"
+      },
+      {
+        "symptom": "Pairlil Glucophage paanch ml mein do baar",
+        "duration": "7 din mein do baar"
+      },
+      {
+        "symptom": "Cbc khane ka saal",
+        "duration": "3 meinye walaam"
+      },
+      {
+        "symptom": "Paramix sun ho na nahi hai",
+        "duration": "null"
+      }
+    ],
+    "negatives": [
+      "bukhar nahi",
+      "ulti nahi"
+    ],
+    "findings": [
+      "HB 7",
+      "Glucophage 7 din mein do baar"
+    ],
+    "allergies": [],
+    "medications": [],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "Sugar test karwana hai"
+    ],
+    "advice": [
+      "Cbc khane ka saal"
+    ],
+    "follow_up": "7 din mein do baar"
+  },
+  "timings": {
+    "cache_n": 231,
+    "prompt_n": 122,
+    "prompt_ms": 34.615,
+    "prompt_per_token_ms": 0.2837295081967213,
+    "prompt_per_second": 3524.483605373393,
+    "predicted_n": 316,
+    "predicted_ms": 1547.21,
+    "predicted_per_token_ms": 4.911777777777778,
+    "predicted_per_second": 203.59227254218882
+  }
+}

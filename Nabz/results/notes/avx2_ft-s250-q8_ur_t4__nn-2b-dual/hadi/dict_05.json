@@ -1,0 +1,59 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": "مرد 50 ساتھ شوگر کا پر آنہ مریس نہار موش شوگر ایک سو اصیر کھانے گا دوستہ ساتھ پہلے گلوکو فیج پانس دین میں دو بار لے رہا تھا پلوکو فیجھا چاہد دین میں دو بار کھانے گے چاہد تھا تین مینے والا شوگر ٹیسٹ کروان ہے پیروں میں سون ہونہ نہیں ہے",
+  "raw": "P male 50\nC constipation|-\nC runny nose|-\nN numbness in feet\nF blood sugar 111\nM Glucophage|200|5 ml|twice daily|7 days|-\nM Ceftriaxone|-|1 teaspoon|three times daily|-|-\nI blood sugar\nD drink plenty of water",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "constipation",
+        "duration": null
+      },
+      {
+        "symptom": "runny nose",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no numbness in feet"
+    ],
+    "findings": [
+      "blood sugar 111"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "200",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "7 days",
+        "instructions": null
+      },
+      {
+        "name": "Ceftriaxone",
+        "strength": null,
+        "dose": "1 teaspoon",
+        "frequency": "three times daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 292,
+    "predicted_n": 77,
+    "gpu_wall_s": 0.5
+  }
+}

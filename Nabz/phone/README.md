@@ -61,9 +61,10 @@ It benchmarks every `Qwen*.gguf` in the folder (or only the files named as argum
 Runs the whole pipeline on the phone: record in Chrome, both Whisper models, the Nabz-Note note writer and the
 safety gate, offline. After `termux_bench.sh` has run once:
 
-1. Download the app bundle into `Download/nabz/` (the exact command is in `results/PROGRESS.md` once the model is
-   published; it contains `app/`, `nabzlib.py`, `nabznote.py`, `drug_check.py`, `negation_guard.py`, `lexicon.txt`,
-   `start_nabz.sh` and `nabz-note-0.8b-q4_0.gguf`).
+1. Copy `phone_bundle/nabz/` from the PC again (staged 5 Dec 2026: it now also holds `app/`, the gate scripts,
+   `lexicon.txt`, `start_nabz.sh` and `nabz-note-0.8b-q4_0.gguf`, the 0.8B dual Nabz-Note, 501 MB).
+   To measure its raw speed first: `bash ~/storage/downloads/nabz/termux_bench_llm.sh nabz-note-0.8b-q4_0.gguf`
+   (same 400/360-token settings as the other note writers; send back `nabz-phone-results-llm.txt`).
 2. In Termux: `bash ~/storage/downloads/nabz/start_nabz.sh`. The first start builds `llama-server` (a few minutes).
 3. Chrome opens http://127.0.0.1:8765. Allow the microphone, tap Record, dictate, tap Stop. The page shows the
    note, a status per medicine, and the seconds each stage took. Send those timings back.
