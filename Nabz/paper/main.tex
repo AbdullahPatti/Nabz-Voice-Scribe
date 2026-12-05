@@ -179,6 +179,16 @@ the same model size (\S\ref{sec:phone}).}
 \label{tab:notes}
 \end{table*}
 
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_tradeoff.pdf}
+\caption{Medicines in the note on the held-out speakers against estimated seconds per note on a Pixel 8 Pro
+(p90; each note's token counts times the throughput measured on the phone for that model size). Vertical
+differences between systems are within the 95\% confidence intervals of 26 clips (about $\pm$20 points); the
+horizontal ones are not. Only \nn{} keeps every note within the 30\,s budget.}
+\label{fig:tradeoff}
+\end{figure}
+
 \paragraph{Parity with larger stock models, within the phone budget.} Against stock Qwen3.5-4B Q4\_0, the chosen
 \nn{} differs by $+8$ points of medicines (95\% paired-bootstrap CI $[-12, +27]$), $+14$ of strengths
 $[-14, +43]$, and $-19$ of negatives $[-39, +3]$ (11 clips favour 4B, 4 favour \nn{}; sign test $p=0.12$). Against
