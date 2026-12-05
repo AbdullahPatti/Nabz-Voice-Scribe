@@ -62,6 +62,11 @@ FOLLOW_EN = {"{n} din baad dobara aayein": "after {n} days", "ek hafte baad dikh
              "do hafte baad check up": "after 2 weeks"}
 READ_EN = {"BP": "BP {a}/{b}", "sugar": "blood sugar {a}", "temperature": "temperature {a} F", "pulse": "pulse {a}",
            "oxygen": "SpO2 {a}%", "weight": "weight {a} kg", "platelets": "platelets {a},000", "HB": "Hb {a}"}
+# v2 (RUN_NOTES "Nabz-Note v2"): more negatives per dictation, more phrasings, negatives said as one list
+NEG_V2 = NEG + ["{s} ki koi shikayat nahi", "{s} nahi hota", "{s} nahi hua", "{s} wagaira nahi", "na hi {s} hai",
+                "{s} ka masla nahi", "no {s}", "{s} nahi aate"]
+LIST_V2 = ["{a} nahi, {b} nahi", "na {a} hai na {b}", "{a} aur {b} nahi hai"]
+V2 = False
 FILLERS = ["acha", "theek hai", "haan ji", "dekhein", "to", "ji", "okay"]
 
 
@@ -88,9 +93,19 @@ def item(drugs):
             history.append(f"{cap(s)} hai.")
             note["complaints"].append({"symptom": SYM_EN[s], "duration": None})
     present = {c["symptom"] for c in note["complaints"]}
-    for s in random.sample([s for s in SYMPTOMS if SYM_EN[s] not in present], random.choice([0, 1, 1, 2])):
-        history.append(cap(random.choice(NEG).format(s=s)) + ".")
-        note["negatives"].append("no " + SYM_EN[s])
+    if not V2:
+        for s in random.sample([s for s in SYMPTOMS if SYM_EN[s] not in present], random.choice([0, 1, 1, 2])):
+            history.append(cap(random.choice(NEG).format(s=s)) + ".")
+            note["negatives"].append("no " + SYM_EN[s])
+    else:
+        negs = random.sample([s for s in SYMPTOMS if SYM_EN[s] not in present], random.choice([0, 1, 1, 2, 2, 3, 3, 4]))
+        note["negatives"] += ["no " + SYM_EN[s] for s in negs]
+        while negs:
+            if len(negs) >= 2 and r() < 0.5:
+                a, b = negs.pop(0), negs.pop(0)
+                history.append(cap(random.choice(LIST_V2).format(a=a, b=b)) + ".")
+            else:
+                history.append(cap(random.choice(NEG_V2).format(s=negs.pop(0))) + ".")
     if r() < 0.5:
         t, ra, rb = random.choice(READINGS)
         a, b = random.randint(*ra), (random.randint(*rb) if rb else "")
@@ -152,7 +167,10 @@ def main():
     ap.add_argument("--n", type=int, default=8000)
     ap.add_argument("--seed", type=int, default=29)
     ap.add_argument("--out", default="data/synth_notes/items.jsonl")
+    ap.add_argument("--v2", action="store_true", help="richer negation (RUN_NOTES, Nabz-Note v2)")
     args = ap.parse_args()
+    global V2
+    V2 = args.v2
     random.seed(args.seed)
     drugs, grams = drug_names(), ref_ngrams()
     out = ROOT / args.out
