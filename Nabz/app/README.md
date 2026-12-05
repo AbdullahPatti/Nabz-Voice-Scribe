@@ -17,7 +17,16 @@ microphone ─► 16 kHz WAV ─► whisper.cpp, fine-tuned base (A) ─┐
 - `config.json` (PC) / `config.phone.json` (Termux): binary and model paths.
 
 Nothing is auto-accepted: a medicine the gate flags is shown with its reason, and a medicine said with a negation is
-moved to "do not give - confirm".
+moved to "do not give - confirm". A complaint the transcript only ever says with a negation ("bukhar nahi") is moved
+to the negatives, labelled "moved from complaints - confirm" (`complaint_guard.py`).
+
+Config options (`config.json`): `note_input` `dual` (default: the note writer reads A and B; for nn-0.8b-dual, the
+model of record) or `single` (A only, for single/clean models); `lex_grammar` (default false): constrain medicine
+names to `lexicon.txt` with a GBNF grammar. Leave it off: on the dev speaker it lost 11 points of medicines and turned
+a garbled "Risac" into Risperdal (RUN_NOTES).
+
+Measured on the PC (CPU-only llama-server, 4 threads, Hadi dict_01): 5.8-6.3 s per dictation in total (both
+Whisper models 3.3 s, note 2.8-3.0 s).
 
 ## On the phone (Termux)
 
@@ -31,7 +40,7 @@ It builds `llama-server` once, loads the note writer, and opens http://127.0.0.1
 
 ## On the PC
 
-    llama.cpp/build/bin/llama-server -m models/nabz-note/nn-0.8b-dual-q4_0.gguf -c 2048 --port 8081 -t 4
+    llama.cpp/build/bin/llama-server -m models/nabz-note/nn-0.8b-dual-q4_0.gguf -c 2048 --port 8081 -t 4 -ngl 0
     python app/server.py
 
 ## Native Android app (not built yet)
