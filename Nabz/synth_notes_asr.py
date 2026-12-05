@@ -21,6 +21,7 @@ on whisper.cpp transcripts of the real clips: a runtime shift it has to survive.
 Writes data/synth_notes/aug/<id>.wav and data/synth_notes/asr/{ft,base}/<id>.txt.
 """
 import argparse
+import os
 import json
 import random
 import shutil
@@ -34,7 +35,7 @@ from scipy.signal import butter, fftconvolve, resample_poly, sosfilt
 
 from nabzlib import ROOT, levenshtein, load_config, text_skeleton
 
-D = ROOT / "data/synth_notes"
+D = ROOT / os.environ.get("NABZ_NOTES_DIR", "data/synth_notes")  # v2: data/synth_notes_v2
 SR = 16000
 
 

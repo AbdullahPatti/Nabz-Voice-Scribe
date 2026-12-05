@@ -873,3 +873,21 @@ extra medicines +12 [+2, +22]; all 39 clips: medicines +5 [-10, +19], extra +16 
    but gives the best negatives (73%). The witness helps the model trained to read it (dual vs single), not a
    prompted stock model.
 3. Stock 0.8B is not usable (3 invalid notes, 23 flips, 3 avoid violations on test), as on reference text before.
+
+## Nabz-Note v2: richer negation in the synthetic grammar, protocol (written 5 December 2026 ~06:00, before any v2 data)
+
+**Why.** v1 drops negatives the transcript states (error analysis above). v1's grammar: 0-2 negatives per dictation,
+six phrasings, always one sentence per negative.
+
+**Change (synth_notes.py `--v2`; v1 output untouched).** (1) 0-4 negatives per dictation (weights 1,2,2,2,1);
+(2) eight more general phrasings ("{s} ki koi shikayat nahi", "{s} nahi hota", "{s} nahi hua", "{s} wagaira nahi",
+"na hi {s} hai", "{s} ka masla nahi", English "no {s}", "{s} nahi aate"); (3) with two or more negatives, 50% are
+said as one list ("bukhar nahi, khansi nahi", "na bukhar hai na khansi", "bukhar aur khansi nahi hai"). Fresh seed 31,
+the same 5-word filter against refs/ and ASR-training exclusion; same TTS, same degradation range [1.0, 1.8], same
+two recognisers, same trainer settings as nn-0.8b-dual (0.8B, dual, 1 epoch, bs 4 x accum 4). Tag `nn2-0.8b-dual`.
+
+**Honesty about the test set.** "{s} nahi aate" and the list forms were chosen after reading clips whose scripts the
+test speakers also read (every speaker read the same dict_01-10), and the motivating error analysis used test
+notes. So **v2 cannot be tested cleanly on these speakers.** Decision rule: v2 replaces v1 in the app only if it wins
+on Hadi by the fixed rule (avoid violations, then medicines) without losing negatives; test-speaker numbers are
+reported as **reused test set, not a held-out result**. The paper's result of record stays v1.

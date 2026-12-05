@@ -14,6 +14,7 @@ LoRA on every linear layer, loss on the answer tokens only, bf16, greedy-decodin
     python train_nabznote.py --model models/hf/Qwen3.5-0.8B --input dual --name nn-0.8b-dual
 """
 import argparse
+import os
 import json
 import math
 import random
@@ -26,7 +27,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from nabzlib import ROOT
 from nabznote import SYSTEM, SYSTEM_SINGLE, from_note, user_message
 
-D = ROOT / "data/synth_notes"
+D = ROOT / os.environ.get("NABZ_NOTES_DIR", "data/synth_notes")  # v2: data/synth_notes_v2
 
 
 def read_asr(tag, i):
