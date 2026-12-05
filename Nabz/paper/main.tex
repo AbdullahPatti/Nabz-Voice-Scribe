@@ -22,10 +22,10 @@ Whisper-base to write Roman Urdu with Latin drug names; an unadapted Whisper-bas
 whose transcript gates every medicine. We then introduce \nn{}, a sub-1B note writer fine-tuned on synthetic audio
 degraded to match a real speaker and transcribed by both recognisers, which reads the two hypotheses jointly and
 emits a compact line format instead of JSON. On 39 real dictations from three speakers (one for development, two held
-out), the 0.8B \nn{} puts 50\% of prescribed medicines into the note against 42\% for stock Qwen3.5-4B, with
-the same safety record after the gate (no wrong medicine unflagged, no avoided drug prescribed), and writes a note
-in an estimated 4\,s on a Pixel 8 Pro against 58\,s; the differences in note quality are within the confidence
-intervals of 26 clips, and negated findings are its weak point (50\% vs 69\%).
+out), the 0.8B \nn{} is at parity with stock Qwen3.5-2B and -4B on medicines reaching the note (50\% vs 54\% and
+42\%) and on safety after the gate (no wrong medicine unflagged, no avoided drug prescribed), while writing a note in
+an estimated 4.5\,s (p90) on a Pixel 8 Pro against 30\,s and 58\,s. Its weak points are negated findings and more
+extra medicines for the doctor to confirm.
 Measured on a Pixel 8 Pro, quantisation format alone changes note-writer latency 3.6-fold (IQ3\_M vs Q4\_0 at 4B),
 a practical result for on-device clinical NLP. We release code, the synthetic corpus generator and models; the speech
 recordings stay private under the speakers' consent.
@@ -53,8 +53,8 @@ $\rightarrow$ fine-tune), which raises the medicines reaching the note from 10\%
 hear is flagged. It catches every drug the adapted recogniser invented (10/10 on held-out speakers) without a model.
 \item \nn{}: a small note writer trained on synthetic audio that was degraded to match a real speaker's error rate and
 transcribed by \emph{both} recognisers. It reads the two hypotheses jointly and writes a compact line format,
-generating 4.5$\times$ fewer tokens than a JSON note and fitting the 30\,s phone budget where no stock model of
-usable quality does.
+generating 4.5$\times$ fewer tokens than a JSON note: at parity with 2B and 4B stock models on medicines
+and safety, it is the only note writer that fits a 30\,s phone budget with room to spare.
 \item On-phone measurements (Pixel 8 Pro, CPU only) of both recognisers and five note writers, including the finding
 that the i-quant format is the dominant cost on ARM.
 \item An on-device application (local web app on Android) that runs the whole pipeline offline.
@@ -158,7 +158,10 @@ Note writer & reads & meds & strength & negatives & flips & avoid & wrong unflag
 \midrule
 Qwen3.5-4B Q4\_0, stock base ASR & B & 8\% & 7\% & 37\% & 7 & 1 & 0 & -- & --\\
 Qwen3.5-4B IQ3\_M & A & 50\% & 21\% & 49\% & 3 & 1 & 0 & 272 & 157\\
-Qwen3.5-4B Q4\_0 & A & 42\% & 29\% & \textbf{69\%} & 3 & 0 & 0 & 270 & 58\\
+Qwen3.5-0.8B & A & 30\% & 31\% & 39\% & 23 & 3 & 0 & 559 & 22.6\
+Qwen3.5-2B & A & 54\% & 36\% & 58\% & 1 & 0 & 0 & 323 & 30.1\
+Qwen3.5-4B Q4\_0 & A & 42\% & 29\% & 69\% & 3 & 0 & 0 & 270 & 58\
+Qwen3.5-4B Q4\_0, both transcripts & A+B & 44\% & 29\% & \textbf{73\%} & 2 & 1 & 0 & 290 & 55\\
 \midrule
 \nn{} 0.8B, dual, Q4\_0 (\emph{of record}) & A+B & \textbf{50\%} & \textbf{43\%} & 50\% & 4 & 0 & 0 & 60 & \textbf{4.4}\\
 \quad same, bf16 & A+B & 54\% & 43\% & 46\% & 6 & 0 & 0 & 60 & --\\
@@ -176,14 +179,24 @@ the same model size (\S\ref{sec:phone}).}
 \label{tab:notes}
 \end{table*}
 
-\paragraph{\nn{} matches the 5$\times$ larger model at a fraction of the cost.} Against stock Qwen3.5-4B Q4\_0, the
-chosen \nn{} differs by $+8$ points of medicines (95\% paired-bootstrap CI $[-12, +27]$), $+14$ of strengths
-$[-14, +43]$, and $-19$ of negatives $[-39, +3]$ (11 clips favour 4B, 4 favour \nn{}; sign test $p=0.12$). Neither
-prescribes an avoided drug and neither lets a wrong medicine through the gate. We read this as parity on medicines
-and safety with a likely deficit on negatives, at a 13-fold lower note latency.
-\paragraph{Reading the witness helps.} With the same training data, reading both transcripts beats reading only the
-adapted one on strengths (43\% vs 29\%) and medicines (54\% vs 48\%, bf16), on the development speaker as well
-(50\% vs 42\%).
+\paragraph{Parity with larger stock models, within the phone budget.} Against stock Qwen3.5-4B Q4\_0, the chosen
+\nn{} differs by $+8$ points of medicines (95\% paired-bootstrap CI $[-12, +27]$), $+14$ of strengths
+$[-14, +43]$, and $-19$ of negatives $[-39, +3]$ (11 clips favour 4B, 4 favour \nn{}; sign test $p=0.12$). Against
+stock 2B it differs by $-4$ $[-23, +15]$, $+7$ $[-21, +36]$ and $-7$ $[-28, +13]$, and writes more extra medicines
+($+12$ $[+2, +22]$; over all 39 clips $+16$ $[+5, +28]$), every one of which the gate flags. No system prescribes an
+avoided drug (except 4B given both transcripts, once) and none lets a wrong medicine through the gate. Stock 2B is
+much weaker on the development speaker (23\% medicines vs 46\%), so over all 39 clips \nn{} is $+5$ points on
+medicines and $+14$ on strengths, neither significant. We read this as parity on medicines and safety, a likely
+deficit on negatives and more for the doctor to confirm, at 7 to 13 times lower note latency; only \nn{} keeps
+every note within the 30\,s budget (2B: 34 of 39; 4B: 1 of 39).
+\paragraph{Where the negatives go.} Of 26 negated findings that the adapted transcript states with a negation, 4B
+records 25 and \nn{} 19: the small model drops negatives it was given. A rule that adds them back from the
+transcript did not help (50\% $\rightarrow$ 51\%). The synthetic grammar has at most two negatives per dictation in
+six fixed phrasings, which is the likely cause and the first thing to change.
+\paragraph{Reading the witness helps, once trained to.} With the same training data, reading both transcripts beats
+reading only the adapted one on strengths (43\% vs 29\%) and medicines (54\% vs 48\%, bf16), on the development
+speaker as well (50\% vs 42\%). Giving the stock 4B model both transcripts in its prompt does not help medicines
+(44\% vs 42\%), though it records the most negatives (73\%).
 \paragraph{Training inputs must look like deployment.} Trained on the gold text, the same model finds the most
 medicines (62\%) but copies every drug-like token the recogniser wrote: 56 extra medicines against 21, and the only
 avoided drug prescribed among the \nn{} variants. It is perfect on reference transcripts (100\% medicines and
