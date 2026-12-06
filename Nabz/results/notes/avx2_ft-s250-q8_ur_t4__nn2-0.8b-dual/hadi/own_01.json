@@ -1,0 +1,42 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": "اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "P female 60\nC swelling|2 months\nN swelling\nN fever\nM Dexamethasone|-|2 tablets|as needed|1 month|-\nU return immediately if no improvement",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no swelling",
+      "no fever"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Dexamethasone",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "as needed",
+        "duration": "1 month",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "return immediately if no improvement"
+  },
+  "timings": {
+    "prompt_n": 214,
+    "predicted_n": 42,
+    "gpu_wall_s": 0.39
+  }
+}
