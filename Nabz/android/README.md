@@ -11,8 +11,10 @@ The phone app: speak a dictation, get a checked note, all on the phone. It ships
 | note writer | `llama-server` (llama.cpp b11912, as on the PC) kept loaded with `nn-0.8b-dual-q4_0.gguf`, 4 threads, ctx 2048 |
 | pipeline + safety gate | Python 3.12 via Chaquopy: `pipeline.py`, `nabznote.py`, `drug_check.py`, `negation_guard.py`, `complaint_guard.py`, `nabzlib.py` copied in at build time (`stageNabzPython`) |
 
-Models (661 MB) are stored uncompressed in the APK and copied into the app's private folder on first launch (the
-splash shows the progress); later launches only load the note writer. The dictation WAV is deleted right after the
+Models (661 MB) are not in the APK: a 700 MB APK stalled the Pixel installer (7 Dec), so the APK is ~20 MB and on
+first launch the splash asks for the three model files (`./gradlew modelsForPhone` writes them to
+`models-for-phone/`), checks each byte size, and copies them into the app private folder; later launches only load
+the note writer.
 note is written. Notes are kept only in the app's own storage (History), never sent anywhere: the only socket is
 the loopback one to the note writer on 127.0.0.1 (that is the only reason for the INTERNET permission).
 
@@ -39,5 +41,8 @@ Look at the screens on the PC without a phone: serve `app/src/main/assets/web/` 
 
 ## Install on the phone
 
-USB debugging on, then `D:\android\sdk\platform-tools\adb install -r NabzScribe-0.1.apk`, or copy the APK to the
-phone and open it (allow "install unknown apps" for the file manager). First launch takes a minute to unpack.
+1. Put `NabzScribe-0.2.apk`, `nabz-asr-primary.bin`, `nabz-asr-witness.bin` and `nabz-note-writer.gguf` on the phone
+   (Google Drive upload from the PC, then Download on the phone; or `adb install -r` plus `adb push` to Download/).
+2. Open the APK and install (allow unknown apps; Play Protect: More details, Install anyway).
+3. Open Nabz Scribe, tap "Choose the 3 model files" and select the three files in Downloads. It copies them, loads
+   the note writer, and is ready. The downloaded copies can then be deleted.
