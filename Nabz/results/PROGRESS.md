@@ -93,7 +93,7 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | +lex (grammar-constrained drug names) | done: loses on dev (35% vs 46%), dropped; Risac -> Risperdal example |
 | complaint guard in the gate | done: in scoring and the app |
 | on-device app (`app/`, `phone/start_nabz.sh`), tested on the PC | done on the PC (5.8-6.3 s per dictation, CPU); phone_bundle/nabz/ restaged with the app and nabz-note-0.8b-q4_0.gguf; phone run needs the user |
-| native Android APK | blocked: SDK licences must be accepted by the user |
+| native Android APK | built 7 Dec (`android/`, APK 698 MB at `D:\NabzScribe-0.1.apk`): design screens, same Python pipeline via Chaquopy, whisper.cpp + llama.cpp b11912 cross-built with NDK 27.3; bridge tested on the PC with Hadi dict_01 (5.7 s); not yet run on a device (no emulator hypervisor on this PC); waiting for the user's Pixel test |
 | paper draft (`paper/main.tex`, `paper/refs.bib`) | results, figure (`paper/fig_tradeoff.pdf`), ethics, citations written 5 Dec; open: co-authors, consent wording/ERC, on-phone measurement; no LaTeX on this PC (build on Overleaf) |
 | app over HTTP on the PC with nn-0.8b-dual Q4_0 (CPU) | done 5 Dec: Hadi dict_10 in 5.9 s; complaint guard corrected a fever flip in the UI output |
 | Nabz-Note v2 (richer negation grammar), dev decision | done 6 Dec: rejected by the fixed rule (medicines 38% vs 50%, strength 14% vs 43%) though negatives rose 47% to 65%; v1 stays; a half-v1 half-v2 mix lands between them (42% medicines, 55% negatives), also rejected (RUN_NOTES) |
@@ -127,3 +127,20 @@ which suits small-sample honest results). Alternative: Language Resources and Ev
 subscription route, but it expects a released resource, and the speaker recordings can't be released under the
 consent. Only the synthetic corpus can. Paper additions: pipeline diagram, synthetic-grammar table with Urdu/Roman-Urdu
 phrasings (v1 and v2), corpus statistics, the v2 and mix results, phone results after the user's test.
+
+## 7 Dec 2026, 00:30-00:50: APK built
+
+The user lifted the 8 pm rule and approved accepting the Android SDK licences. Done:
+- SDK: platform 35, build-tools 35, NDK 27.3, CMake 3.22.1 in `D:\android\sdk` (run sdkmanager from Git Bash: the
+  PowerShell sandbox resolves dl.google.com to a Fortinet block page).
+- `android/`: Java activity + WebView screens from `app/design/`; recording with AudioRecord at 16 kHz; models copied
+  out of the APK on first launch; llama-server kept loaded; `app/pipeline.py` and the guards run unchanged in Chaquopy
+  Python 3.12. Decision: run the evaluated Python rather than port it to Kotlin, so the phone's notes come from the
+  paper's system. Decision: Visit mode is shown as "not in this version" (no speaker separation; the note writer is
+  trained on dictations), and the transcript is not shown live (whisper.cpp runs on the finished recording).
+- Checked: APK contents (models stored, executables need only libc/libm/libdl), the screens in headless Chrome,
+  the Python bridge end to end on the PC (note written, gate flags, WAV deleted).
+- Not checked: running on Android. The PC has no emulator hypervisor (AEHD/WHPX needs admin and a reboot).
+
+**Next:** the user installs on the Pixel 8 Pro and times 3-5 dictations ("What Nabz heard" shows per-stage times);
+then the paper (TMLR) with those numbers.
