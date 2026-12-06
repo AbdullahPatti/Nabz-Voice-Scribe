@@ -3,7 +3,6 @@ package pk.nabz.scribe;
 import android.Manifest;
 import android.app.Activity;
 import android.content.pm.PackageManager;
-import android.content.res.AssetFileDescriptor;
 import android.media.AudioFormat;
 import android.media.AudioRecord;
 import android.media.MediaRecorder;
@@ -45,7 +44,6 @@ import java.util.concurrent.Executors;
  * Python pipeline. Everything stays on the phone; the only sockets are to 127.0.0.1.
  */
 public class MainActivity extends Activity {
-    private static final String[] MODELS = {"asr_primary.bin", "asr_witness.bin", "note_writer.gguf", "lexicon.txt"};
     private static final int RATE = 16000;
     private static final int MAX_SECONDS = 180;
     private static final int LLAMA_PORT = 8081;
@@ -123,28 +121,43 @@ public class MainActivity extends Activity {
         return new File(getFilesDir(), "models");
     }
 
+    /** Expected byte size of each model file, from assets/models/manifest.json (written at build time). */
+    private JSONObject manifest() throws Exception {
+        try (InputStream in = getAssets().open("models/manifest.json")) {
+            ByteArrayOutputStream b = new ByteArrayOutputStream();
+            byte[] buf = new byte[4096];
+            int n;
+            while ((n = in.read(buf)) > 0) b.write(buf, 0, n);
+            return new JSONObject(b.toString("UTF-8"));
+        }
+    }
+
+    /** The model names still missing (or the wrong size) in the app's private folder. */
+    private java.util.List<String> missingModels() throws Exception {
+        JSONObject m = manifest();
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (java.util.Iterator<String> it = m.keys(); it.hasNext(); ) {
+            String k = it.next();
+            if (new File(modelDir(), k).length() != m.getLong(k)) out.add(k);
+        }
+        return out;
+    }
+
     private void prepare() {
         try {
-            state = "unpacking";
             File dir = modelDir();
             dir.mkdirs();
-            long total = 0, done = 0;
-            for (String m : MODELS) total += assetLength(m);
-            for (String m : MODELS) {
-                File out = new File(dir, m);
-                long len = assetLength(m);
-                if (out.length() == len) { done += len; continue; }
-                detail = m;
-                try (InputStream in = getAssets().open("models/" + m);
-                     OutputStream o = new FileOutputStream(out)) {
-                    byte[] buf = new byte[1 << 20];
-                    int n;
-                    while ((n = in.read(buf)) > 0) {
-                        o.write(buf, 0, n);
-                        done += n;
-                        progress = (int) (100 * done / Math.max(1, total));
-                    }
-                }
+            try (InputStream in = getAssets().open("models/lexicon.txt");   // small, ships in the APK
+                 OutputStream o = new FileOutputStream(new File(dir, "lexicon.txt"))) {
+                byte[] buf = new byte[8192];
+                int n;
+                while ((n = in.read(buf)) > 0) o.write(buf, 0, n);
+            }
+            if (!missingModels().isEmpty()) {   // the big models come as separate files (the APK stays small)
+                state = "need_models";
+                detail = String.join(", ", missingModels());
+                push("status", statusJson());
+                return;                         // resumes from importModels()
             }
             progress = 100;
 
@@ -187,10 +200,92 @@ public class MainActivity extends Activity {
         push("status", statusJson());
     }
 
-    private long assetLength(String name) throws Exception {
-        try (AssetFileDescriptor fd = getAssets().openFd("models/" + name)) {   // works because stored, not deflated
-            return fd.getLength();
+    // ---- importing the model files the doctor picked (Downloads, Drive, a USB stick: any document provider) -------
+
+    private static final int PICK = 7;
+
+    private void pickModels() {
+        android.content.Intent i = new android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT);
+        i.addCategory(android.content.Intent.CATEGORY_OPENABLE);
+        i.setType("*/*");
+        i.putExtra(android.content.Intent.EXTRA_ALLOW_MULTIPLE, true);
+        startActivityForResult(i, PICK);
+    }
+
+    @Override
+    protected void onActivityResult(int req, int res, android.content.Intent data) {
+        super.onActivityResult(req, res, data);
+        if (req != PICK || res != RESULT_OK || data == null) return;
+        java.util.List<android.net.Uri> uris = new java.util.ArrayList<>();
+        if (data.getClipData() != null)
+            for (int i = 0; i < data.getClipData().getItemCount(); i++) uris.add(data.getClipData().getItemAt(i).getUri());
+        else if (data.getData() != null) uris.add(data.getData());
+        prep.execute(() -> importModels(uris));
+    }
+
+    /** Which model a picked file is: by its name first (nabz-note-writer.gguf, nabz-asr-primary.bin, ...), else by size. */
+    private String whichModel(String name, long size, JSONObject m) throws Exception {
+        String n = name == null ? "" : name.toLowerCase(java.util.Locale.ROOT);
+        if (n.endsWith(".gguf")) return "note_writer.gguf";
+        if (n.contains("primary")) return "asr_primary.bin";
+        if (n.contains("witness")) return "asr_witness.bin";
+        for (java.util.Iterator<String> it = m.keys(); it.hasNext(); ) {
+            String k = it.next();
+            if (m.getLong(k) == size) return k;
         }
+        return null;
+    }
+
+    private void importModels(java.util.List<android.net.Uri> uris) {
+        try {
+            state = "importing";
+            JSONObject m = manifest();
+            long total = 0, done = 0;
+            java.util.Map<String, android.net.Uri> plan = new java.util.HashMap<>();
+            for (android.net.Uri u : uris) {
+                String name = null;
+                long size = -1;
+                try (android.database.Cursor c = getContentResolver().query(u, null, null, null, null)) {
+                    if (c != null && c.moveToFirst()) {
+                        name = c.getString(c.getColumnIndexOrThrow(android.provider.OpenableColumns.DISPLAY_NAME));
+                        size = c.getLong(c.getColumnIndexOrThrow(android.provider.OpenableColumns.SIZE));
+                    }
+                }
+                String k = whichModel(name, size, m);
+                if (k == null) continue;
+                if (size >= 0 && size != m.getLong(k))
+                    throw new RuntimeException(name + " is " + size + " bytes, expected " + m.getLong(k) + " (download not finished?)");
+                plan.put(k, u);
+                total += m.getLong(k);
+            }
+            for (java.util.Map.Entry<String, android.net.Uri> e : plan.entrySet()) {
+                detail = e.getKey();
+                File tmp = new File(modelDir(), e.getKey() + ".part");
+                try (InputStream in = getContentResolver().openInputStream(e.getValue());
+                     OutputStream o = new FileOutputStream(tmp)) {
+                    byte[] buf = new byte[1 << 20];
+                    int n;
+                    while ((n = in.read(buf)) > 0) {
+                        o.write(buf, 0, n);
+                        done += n;
+                        progress = (int) (100 * done / Math.max(1, total));
+                    }
+                }
+                if (tmp.length() != m.getLong(e.getKey())) {
+                    tmp.delete();
+                    throw new RuntimeException(e.getKey() + ": copied " + tmp.length() + " bytes, expected " + m.getLong(e.getKey()));
+                }
+                File dst = new File(modelDir(), e.getKey());
+                dst.delete();
+                if (!tmp.renameTo(dst)) throw new RuntimeException("could not save " + e.getKey());
+            }
+        } catch (Exception e) {
+            state = "need_models";
+            detail = "Import failed: " + e.getMessage();
+            push("status", statusJson());
+            return;
+        }
+        prepare();
     }
 
     private boolean llamaHealthy() {
@@ -335,6 +430,11 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void finish() {
             process(stopAndCollect());
+        }
+
+        @JavascriptInterface
+        public void pickModels() {
+            ui.post(MainActivity.this::pickModels);
         }
 
         @JavascriptInterface

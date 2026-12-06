@@ -110,6 +110,7 @@ input[type=search],input[type=text]{flex-grow:1;border:0;outline:none;background
     </div>
     <button id="go" type="button" disabled><span id="goText">Preparing…</span>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div id="goNote" style="display:none;font-size:13px;line-height:1.5;text-align:center;color:rgba(255,250,250,.9)"></div>
   </div>
 </section>
 
@@ -317,8 +318,14 @@ function toast(msg) {
 let st = { state: "starting", progress: 0, detail: "" };
 function pollStatus() {
   if (N) { try { st = JSON.parse(N.status()); } catch (e) {} } else st = { state: "ready", progress: 100, mic: true };
-  const go = $("go"), txt = $("goText");
-  if (st.state === "unpacking") { txt.textContent = `Unpacking the models · ${st.progress}%`; go.disabled = true; }
+  const go = $("go"), txt = $("goText"), note = $("goNote");
+  note.style.display = st.state === "need_models" ? "block" : "none";
+  if (st.state === "need_models") {
+    txt.textContent = "Choose the 3 model files"; go.disabled = false;
+    note.textContent = /^Import failed/.test(st.detail || "") ? st.detail :
+      "First time only: pick nabz-asr-primary.bin, nabz-asr-witness.bin and nabz-note-writer.gguf from your Downloads (hold one, then tap the others).";
+  }
+  else if (st.state === "importing") { txt.textContent = `Copying the models · ${st.progress}%`; go.disabled = true; }
   else if (st.state === "loading" || st.state === "starting") { txt.textContent = "Loading the note writer…"; go.disabled = true; }
   else if (st.state === "error") { txt.textContent = "Could not start: " + st.detail; go.disabled = true; }
   else { txt.textContent = "Get started"; go.disabled = false; }
@@ -333,7 +340,7 @@ window.nabzEvent = function (kind, data) {
   else if (kind === "limit") finish();
   else if (kind === "result") gotResult(data);
 };
-$("go").onclick = () => { localStorage.setItem("nabz.started", "1"); show("home"); };
+$("go").onclick = () => { if (st.state === "need_models") { N.pickModels(); return; } localStorage.setItem("nabz.started", "1"); show("home"); };
 
 // ---------- home ----------
 function fmtTime(ts) { return new Date(ts).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }); }
