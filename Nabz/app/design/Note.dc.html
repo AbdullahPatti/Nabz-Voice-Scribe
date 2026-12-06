@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nabz note review</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F4FD8}a:hover{color:#1B2F8F}
+button{font-family:inherit;cursor:pointer}
+@keyframes nzRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes nzGlow{0%,100%{box-shadow:0 0 0 0 rgba(246,195,67,.0)}50%{box-shadow:0 0 0 4px rgba(246,195,67,.35)}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:1ms !important;animation-delay:0s !important;animation-iteration-count:1 !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFAFA; color: #0E1A4F; font-family: Manrope, system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden;">
+  <header style="flex-shrink: 0; display: flex; align-items: center; gap: 12px; padding: 22px 16px 8px;">
+    <a href="Live.dc.html" aria-label="Back to the recording" style="width: 44px; height: 44px; border-radius: 22px; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border: 1px solid #E6E8F2;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+    </a>
+    <div style="flex-grow: 1; display: flex; flex-direction: column;">
+      <div style="font-family: 'Instrument Serif', serif; font-size: 26px; line-height: 1.1;">Visit note</div>
+      <div style="font-size: 12px; font-weight: 600; color: #5A6285;">Male · 28 years · 11:42</div>
+    </div>
+    <div style="font-size: 11px; font-weight: 700; padding: 5px 10px; border-radius: 10px; background: #FFF4CC; color: #6B4E00;">1 to check</div>
+  </header>
+
+  <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 12px; padding: 10px 16px 16px; overflow: hidden;">
+    <section style="display: flex; flex-direction: column; gap: 10px; padding: 16px; border-radius: 22px; background: #FFFFFF; border: 1px solid #E6E8F2; animation: nzRise .55s cubic-bezier(.2,.8,.2,1) both;">
+      <h2 style="margin: 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Complaints</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        <span style="font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 12px; background: #EEF1FD; color: #1B2F8F;">Fever · 5 days</span>
+        <span style="font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 12px; background: #EEF1FD; color: #1B2F8F;">Headache</span>
+        <span style="font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 12px; background: #EEF1FD; color: #1B2F8F;">Weakness</span>
+        <span style="font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 12px; background: #EEF1FD; color: #1B2F8F;">Chills at night</span>
+      </div>
+      <h2 style="margin: 6px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Denied</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        <span style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 12px; border: 1px dashed #9AA6D6; color: #3C4775;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#3C4775" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>Vomiting</span>
+        <span style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 12px; border: 1px dashed #9AA6D6; color: #3C4775;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#3C4775" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"></path></svg>Diarrhoea</span>
+      </div>
+      <h2 style="margin: 6px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Findings</h2>
+      <div style="font-size: 14px; font-weight: 600;">Typhoid test positive</div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 22px; background: #FFFFFF; border: 1px solid #E6E8F2; animation: nzRise .55s cubic-bezier(.2,.8,.2,1) .1s both;">
+      <h2 style="margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Medicines</h2>
+      <div style="display: flex; flex-direction: column; gap: 10px; padding: 12px; margin: 0 -4px; border-radius: 16px; background: #FFFAEB; border: 1px solid #F6C343; animation: nzGlow 2.4s ease-in-out 1s infinite;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+          <div style="font-family: 'Instrument Serif', serif; font-size: 24px;">Azomax <span style="font-family: Manrope, sans-serif; font-size: 14px; font-weight: 700; color: #2F4FD8;">500 mg</span></div>
+          <div style="font-size: 12px; font-weight: 600; color: #5A6285;">7 days</div>
+        </div>
+        <div style="font-size: 13px; color: #3C4775;">1 tablet daily</div>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B4E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.01"></path></svg>
+          <div style="flex-grow: 1; font-size: 12px; font-weight: 600; color: #6B4E00;">Heard “Azomax”. Is this right?</div>
+          <button type="button" style="height: 32px; padding: 0 14px; border-radius: 16px; border: 0; background: #0E1A4F; color: #FFFAFA; font-size: 12px; font-weight: 700;">Confirm</button>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 8px 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+          <div style="font-family: 'Instrument Serif', serif; font-size: 24px;">Panadol</div>
+          <div style="font-size: 12px; font-weight: 600; color: #5A6285;">When fever</div>
+        </div>
+        <div style="font-size: 13px; color: #3C4775;">2 tablets, 3 times a day</div>
+      </div>
+    </section>
+
+    <section style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 22px; background: #FFFFFF; border: 1px solid #E6E8F2; animation: nzRise .55s cubic-bezier(.2,.8,.2,1) .2s both;">
+      <div style="width: 40px; height: 40px; border-radius: 14px; background: #EEF1FD; display: flex; align-items: center; justify-content: center;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+      </div>
+      <div style="display: flex; flex-direction: column;">
+        <div style="font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Follow up</div>
+        <div style="font-size: 15px; font-weight: 700;">Return in 3 days</div>
+      </div>
+    </section>
+  </div>
+
+  <div style="flex-shrink: 0; display: flex; gap: 10px; padding: 14px 16px 34px; background: #FFFFFF; border-top: 1px solid #EEF0F6;">
+    <button type="button" style="height: 56px; padding: 0 22px; border-radius: 28px; background: #FFFAFA; border: 1px solid #D9DDEC; color: #0E1A4F; font-size: 15px; font-weight: 700;">Edit</button>
+    <a href="History.dc.html" style="flex-grow: 1; height: 56px; border-radius: 28px; background: #2F4FD8; color: #FFFAFA; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 15px; font-weight: 700; text-decoration: none; box-shadow: 0 14px 30px -14px rgba(47,79,216,.7);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6C343" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Approve and save</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

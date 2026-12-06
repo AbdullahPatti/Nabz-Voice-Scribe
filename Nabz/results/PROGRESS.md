@@ -102,3 +102,28 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 
 **For the user:** the GitHub repo is public and tracks the speakers' recordings (56 files under `recordings/` and
 `data/<speaker>/`), while the consent text says they will not be published. Make the repo private or purge them.
+
+## Next session (requested 6 Dec 2026, 19:40): APK + journal paper
+
+**User request.** An end-to-end Android APK following the design canvas (copied to `app/design/`: Plan, Home, Live,
+Note, History; snow white #FFFAFA, royal blue #2F4FD8, yellow #F6C343 only for the live pulse and unsure items,
+Noto Nastaliq Urdu wordmark, Instrument Serif titles, Manrope body), with the models inside, for the user to
+install and test. Then the paper rewritten for a free journal, with the full pipeline, Urdu phrasings, synthetic
+corpus, figures; to be finished after the phone test.
+
+**State of this PC.** No JDK, no Android SDK/NDK (the APK has been blocked since 5 Dec). Needs: JDK 17, Android
+command-line tools + platform 34 + NDK, then **the user runs `sdkmanager --licenses`** (licence acceptance is theirs).
+
+**APK plan.**
+1. Native app (Kotlin), UI as a WebView port of the design screens (keeps the design exact, reuses `app/static`).
+2. whisper.cpp (ft-s250 q8_0 + base q8_0) and llama.cpp (nabz-note-0.8b Q4_0, ~500 MB) built with the NDK, called
+   over JNI; drug_check, the negation guard and the complaint guard ported from `app/pipeline.py`.
+3. Models: about 0.7 GB in total. They go in the APK as uncompressed assets if under the sideload limit, otherwise
+   they're copied from `phone_bundle/` on first run.
+4. Test on the PC emulator for the UI, then the user installs on the Pixel 8 Pro and reports timing.
+
+**Journal.** Recommendation: **TMLR** (free, open access; reviews correctness of claims rather than novelty,
+which suits small-sample honest results). Alternative: Language Resources and Evaluation (Springer): no fee on the
+subscription route, but it expects a released resource, and the speaker recordings can't be released under the
+consent. Only the synthetic corpus can. Paper additions: pipeline diagram, synthetic-grammar table with Urdu/Roman-Urdu
+phrasings (v1 and v2), corpus statistics, the v2 and mix results, phone results after the user's test.
