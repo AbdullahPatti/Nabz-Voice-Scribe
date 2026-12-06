@@ -144,3 +144,7 @@ The user lifted the 8 pm rule and approved accepting the Android SDK licences. D
 
 **Next:** the user installs on the Pixel 8 Pro and times 3-5 dictations ("What Nabz heard" shows per-stage times);
 then the paper (TMLR) with those numbers.
+
+**7 Dec, 01:25:** the 698 MB APK stalled at "Installing" on the Pixel (bar did not move in 3 min). Rebuilt as a 19.7 MB
+APK (arm64 only, no models); the app imports the three model files on first launch, checking byte sizes. Upload set
+for the user in `D:\NabzScribe-upload\` (APK + 3 models).
