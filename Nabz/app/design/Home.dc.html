@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nabz home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F4FD8}a:hover{color:#1B2F8F}
+@keyframes nzRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes nzBreath{0%,100%{box-shadow:0 0 0 0 rgba(246,195,67,.55)}50%{box-shadow:0 0 0 12px rgba(246,195,67,0)}}
+.nz-card{transition:transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s}
+.nz-card:hover{transform:translateY(-2px)}
+.nz-card:active{transform:scale(.98)}
+@media (prefers-reduced-motion: reduce){*{animation-duration:1ms !important;animation-delay:0s !important;transition:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFAFA; color: #0E1A4F; font-family: Manrope, system-ui, sans-serif; display: flex; flex-direction: column; position: relative; overflow: hidden;">
+  <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 24px; padding: 28px 20px 0; overflow: hidden;">
+    <div style="display: flex; align-items: center; justify-content: space-between; animation: nzRise .6s cubic-bezier(.2,.8,.2,1) both;">
+      <div lang="ur" dir="rtl" style="font-family: 'Noto Nastaliq Urdu', serif; font-weight: 700; font-size: 30px; line-height: 1.6; color: #2F4FD8;">نبض</div>
+      <div style="display: flex; align-items: center; gap: 6px; height: 30px; padding: 0 12px; border-radius: 15px; background: #EEF1FD; color: #1B2F8F; font-size: 12px; font-weight: 600;">
+        <span style="width: 7px; height: 7px; border-radius: 50%; background: #2F4FD8;"></span>Offline ready
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 4px; animation: nzRise .6s cubic-bezier(.2,.8,.2,1) .08s both;">
+      <div style="font-size: 13px; font-weight: 500; color: #5A6285;">Monday, 9 November</div>
+      <h1 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 38px; line-height: 1.1; letter-spacing: -.3px;">Good afternoon,<br><span style="font-style: italic; color: #2F4FD8;">Dr. [NAME]</span></h1>
+    </div>
+
+    <a href="Live.dc.html" class="nz-card" style="display: flex; flex-direction: column; gap: 20px; padding: 22px; border-radius: 28px; background: #2F4FD8; color: #FFFAFA; text-decoration: none; box-shadow: 0 18px 40px -18px rgba(47,79,216,.6); animation: nzRise .6s cubic-bezier(.2,.8,.2,1) .16s both;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+          <div style="font-size: 12px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: #F6C343;">Visit mode</div>
+          <div style="font-family: 'Instrument Serif', serif; font-size: 28px; line-height: 1.1;">Doctor and patient</div>
+        </div>
+        <div style="width: 56px; height: 56px; border-radius: 50%; background: #F6C343; display: flex; align-items: center; justify-content: center; animation: nzBreath 2.4s ease-in-out infinite;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg>
+        </div>
+      </div>
+      <div style="font-size: 14px; line-height: 1.5; color: rgba(255,250,250,.88);">Records the whole consultation and writes every word live, in Urdu, Punjabi and English.</div>
+    </a>
+
+    <a href="Live.dc.html" class="nz-card" style="display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 24px; background: #FFFFFF; border: 1px solid #E6E8F2; color: #0E1A4F; text-decoration: none; animation: nzRise .6s cubic-bezier(.2,.8,.2,1) .24s both;">
+      <div style="width: 48px; height: 48px; flex-shrink: 0; border-radius: 16px; background: #FFF4CC; display: flex; align-items: center; justify-content: center;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+      </div>
+      <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px;">
+        <div style="font-size: 16px; font-weight: 700;">Dictation</div>
+        <div style="font-size: 13px; color: #5A6285;">Only you speak. Nabz writes the note.</div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+
+    <div style="display: flex; flex-direction: column; gap: 10px; animation: nzRise .6s cubic-bezier(.2,.8,.2,1) .32s both;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 24px;">Today</h2>
+        <a href="History.dc.html" style="font-size: 13px; font-weight: 600; text-decoration: none;">See all</a>
+      </div>
+      <div style="display: flex; flex-direction: column; background: #FFFFFF; border: 1px solid #E6E8F2; border-radius: 22px;">
+        <div style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-bottom: 1px solid #F0F1F7;">
+          <div style="font-size: 12px; font-weight: 600; color: #5A6285; width: 40px;">11:42</div>
+          <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 14px; font-weight: 600;">Fever, 5 days</div>
+            <div style="font-size: 12px; color: #5A6285;">Male, 28 · Azomax 500</div>
+          </div>
+          <div style="font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 10px; background: #FFF4CC; color: #6B4E00;">Review</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px; padding: 14px 16px;">
+          <div style="font-size: 12px; font-weight: 600; color: #5A6285; width: 40px;">10:15</div>
+          <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px;">
+            <div style="font-size: 14px; font-weight: 600;">Raised sugar</div>
+            <div style="font-size: 12px; color: #5A6285;">Male, 50 · Glucophage 1000</div>
+          </div>
+          <div style="font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 10px; background: #EEF1FD; color: #1B2F8F;">Saved</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav aria-label="Main" style="height: 76px; flex-shrink: 0; display: flex; justify-content: space-around; align-items: center; background: #FFFFFF; border-top: 1px solid #EEF0F6; padding-bottom: 8px;">
+    <a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 700; color: #2F4FD8; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"></path></svg>Home</a>
+    <a href="History.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 600; color: #5A6285; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>History</a>
+    <a href="#settings" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 600; color: #5A6285; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

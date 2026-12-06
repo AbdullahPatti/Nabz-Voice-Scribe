@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nabz history</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F4FD8}a:hover{color:#1B2F8F}
+button{font-family:inherit;cursor:pointer;transition:background .2s, color .2s}
+input{font-family:inherit}
+input::placeholder{color:#6A7192}
+@keyframes nzRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes nzSaved{0%{transform:translateY(-120%);opacity:0}12%,80%{transform:none;opacity:1}100%{transform:translateY(-120%);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:1ms !important;animation-delay:0s !important;transition:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #FFFAFA; color: #0E1A4F; font-family: Manrope, system-ui, sans-serif; display: flex; flex-direction: column; position: relative; overflow: hidden;">
+  <div role="status" style="position: absolute; top: 14px; left: 16px; right: 16px; height: 48px; border-radius: 24px; background: #0E1A4F; color: #FFFAFA; display: flex; align-items: center; gap: 10px; padding: 0 18px; font-size: 14px; font-weight: 600; z-index: 2; animation: nzSaved 3.6s cubic-bezier(.2,.8,.2,1) .3s both;">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6C343" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Note saved on this phone
+  </div>
+
+  <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 16px; padding: 28px 20px 0; overflow: hidden;">
+    <h1 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 38px; letter-spacing: -.3px;">History</h1>
+
+    <label style="display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 16px; border-radius: 25px; background: #FFFFFF; border: 1px solid #E6E8F2;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);">Search notes</span>
+      <input type="search" placeholder="Search by complaint or medicine" style="flex-grow: 1; border: 0; outline: none; background: transparent; font-size: 14px; color: #0E1A4F;">
+    </label>
+
+    <div style="display: flex; gap: 8px;">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="3"><button type="button" onClick="{{f.pick}}" aria-pressed="{{f.on}}" style="{{f.style}}">{{f.label}}</button></sc-for>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <h2 style="margin: 4px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #5A6285;">Today</h2>
+      <sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
+        <a href="Note.dc.html" style="{{r.anim}}">
+          <div style="width: 44px; height: 44px; flex-shrink: 0; border-radius: 15px; background: #EEF1FD; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #1B2F8F;">{{r.time}}</div>
+          <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+            <div style="font-size: 15px; font-weight: 700; color: #0E1A4F;">{{r.title}}</div>
+            <div style="font-size: 12px; color: #5A6285; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{{r.sub}}</div>
+          </div>
+          <span style="{{r.pill}}">{{r.status}}</span>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+
+  <nav aria-label="Main" style="height: 76px; flex-shrink: 0; display: flex; justify-content: space-around; align-items: center; background: #FFFFFF; border-top: 1px solid #EEF0F6; padding-bottom: 8px;">
+    <a href="Home.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 600; color: #5A6285; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"></path></svg>Home</a>
+    <a href="History.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 700; color: #2F4FD8; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>History</a>
+    <a href="#profile" style="display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; font-size: 11px; font-weight: 600; color: #5A6285; text-decoration: none;">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>Profile</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { filter: 'all' }; }
+  renderVals() {
+    const sel = this.state.filter;
+    const chip = (on) => 'height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px; font-weight: 700; border: 1px solid ' + (on ? '#2F4FD8' : '#E6E8F2') + '; background: ' + (on ? '#2F4FD8' : '#FFFFFF') + '; color: ' + (on ? '#FFFAFA' : '#0E1A4F') + ';';
+    const filters = [['all', 'All'], ['review', 'To check'], ['saved', 'Saved']].map(([id, label]) => ({
+      label, on: sel === id, style: chip(sel === id), pick: () => this.setState({ filter: id })
+    }));
+    const all = [
+      { time: '11:42', title: 'Fever, 5 days', sub: 'Male, 28 · Azomax 500 · Panadol', status: 'Saved', s: 'saved' },
+      { time: '11:05', title: 'Cough and wheeze', sub: 'Female, 34 · Salbutamol inhaler', status: 'To check', s: 'review' },
+      { time: '10:15', title: 'Raised sugar', sub: 'Male, 50 · Glucophage 1000', status: 'Saved', s: 'saved' },
+      { time: '09:30', title: 'Knee pain, 2 months', sub: 'Female, 60 · Panadol · light exercise', status: 'Saved', s: 'saved' }
+    ];
+    const pill = (s) => 'font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 10px; flex-shrink: 0; ' + (s === 'review' ? 'background: #FFF4CC; color: #6B4E00;' : 'background: #EEF1FD; color: #1B2F8F;');
+    const rows = all.filter(r => sel === 'all' || r.s === sel).map((r, i) => ({
+      ...r, pill: pill(r.s),
+      anim: 'display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E6E8F2; text-decoration: none; animation: nzRise .5s cubic-bezier(.2,.8,.2,1) ' + (0.05 + i * 0.07).toFixed(2) + 's both;'
+    }));
+    return { filters, rows };
+  }
+}
+</script>
+</body>
+</html>
