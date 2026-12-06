@@ -19,3 +19,5 @@ phone_bundle/
 data/synth_notes/wav/
 data/synth_notes/aug/
 data/synth_notes/calib_*/
+data/synth_notes_v2/wav/
+data/synth_notes_v2/aug/
