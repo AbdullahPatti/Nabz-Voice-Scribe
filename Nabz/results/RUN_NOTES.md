@@ -891,3 +891,24 @@ test speakers also read (every speaker read the same dict_01-10), and the motiva
 notes. So **v2 cannot be tested cleanly on these speakers.** Decision rule: v2 replaces v1 in the app only if it wins
 on Hadi by the fixed rule (avoid violations, then medicines) without losing negatives; test-speaker numbers are
 reported as **reused test set, not a held-out result**. The paper's result of record stays v1.
+
+## Nabz-Note v2: dev result and decision (6 December 2026)
+
+The 5 Dec v2 training finished all 428 steps but the process died while saving (empty `adapter/`, no `merged/`), so
+it was retrained unchanged (`dl/queue_v2b.sh`; val_loss 0.3431 vs 0.3424 in the lost run). Dev = Hadi, 13 notes,
+whisper.cpp pair transcripts, scored by the unchanged `nn_tables.sh dev`:
+
+| run | med_recall | strength | neg_recall | neg_flips | avoid_violations | extra_meds | wrong unflagged after cross-check | est. s/note (phone, median) |
+|---|---|---|---|---|---|---|---|---|
+| nn-0.8b-dual (v1) | 50% | 43% | 47% | 4 | 0 | 11 | 0 | 3.6 |
+| nn2-0.8b-dual (v2) | 38% | 14% | 65% | 4 | 0 | 11 | 0 | 3.6 |
+
+**Decision by the rule fixed beforehand: v2 is rejected.** Avoid violations tie at 0, and v2 loses on medicines (38% vs 50%).
+v1 stays in the app and remains the paper's result of record. The test speakers were not run for v2. With v2 rejected,
+the reused-test caveat leaves nothing to report there.
+
+**What v2 shows.** The richer negation grammar does what it was meant to do: negatives recalled rose from 47% to 65%
+on dev, and flips stayed at 4. But it costs medicine accuracy, and strengths most of all (43% to 14%). One explanation
+is that longer negative sections take a larger share of each training target, so less of the training goes to the
+medicine lines. This is not yet tested. At 13 notes, a 12-point medicine gap is 1-2 medicines. Next idea, not run:
+mix v1 and v2 corpora (or weight medicine-line tokens) so negation improves without losing medicines.

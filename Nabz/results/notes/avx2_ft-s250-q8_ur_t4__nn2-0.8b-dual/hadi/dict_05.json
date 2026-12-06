@@ -1,0 +1,53 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": "مرد 50 ساتھ شوگر کا پر آنہ مریس نہار موش شوگر ایک سو اصیر کھانے گا دوستہ ساتھ پہلے گلوکو فیج پانس دین میں دو بار لے رہا تھا پلوکو فیجھا چاہد دین میں دو بار کھانے گے چاہد تھا تین مینے والا شوگر ٹیسٹ کروان ہے پیروں میں سون ہونہ نہیں ہے",
+  "raw": "P male 50\nC numbness in feet|-\nN red eye\nF blood sugar 111\nM Glucophage|200|5 ml|twice daily|1 week|-\nM Paracetamol|1000|1 teaspoon|as needed|3 months|when fever\nI blood sugar",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "numbness in feet",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no red eye"
+    ],
+    "findings": [
+      "blood sugar 111"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "200",
+        "dose": "5 ml",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      },
+      {
+        "name": "Paracetamol",
+        "strength": "1000",
+        "dose": "1 teaspoon",
+        "frequency": "as needed",
+        "duration": "3 months",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 292,
+    "predicted_n": 70,
+    "gpu_wall_s": 0.45
+  }
+}
