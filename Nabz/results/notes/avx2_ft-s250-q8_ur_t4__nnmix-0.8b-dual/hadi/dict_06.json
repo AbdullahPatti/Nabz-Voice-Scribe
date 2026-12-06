@@ -1,0 +1,48 @@
+{
+  "transcript": "Khatoon, 30 saal. Percopra jalan hoti hai. Kharish baad zyada kaan dikharti. Dicveran deni. Ulti nahi. Vazan kam nahi waqt. Risac 20 subah khali pait, do aath ko. Gaviscon ke do chamach chakkar. Mixte kam karein.",
+  "witness": "خاتون تیس سال پیٹ کیوں پر جلن ہوتی ہے کھانے گواتھ زیادہ کندی یہ کھٹے دکھا ہر اندے نے اولٹی نہیں وزن کم نہیں ہوا ریسک بھی سبہ خری پیٹ دو تیر آت کو گیویس کون کے دو چھاہر میچ کم کریں",
+  "raw": "P female 30\nC itching|-\nC burning urination|-\nN vomiting\nN weakness\nM Risqil|20|2 puffs|twice daily|-|-\nD reduce salt",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 30
+    },
+    "complaints": [
+      {
+        "symptom": "itching",
+        "duration": null
+      },
+      {
+        "symptom": "burning urination",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no vomiting",
+      "no weakness"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Risqil",
+        "strength": "20",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 250,
+    "predicted_n": 43,
+    "gpu_wall_s": 0.66
+  }
+}

@@ -912,3 +912,17 @@ on dev, and flips stayed at 4. But it costs medicine accuracy, and strengths mos
 is that longer negative sections take a larger share of each training target, so less of the training goes to the
 medicine lines. This is not yet tested. At 13 notes, a 12-point medicine gap is 1-2 medicines. Next idea, not run:
 mix v1 and v2 corpora (or weight medicine-line tokens) so negation improves without losing medicines.
+
+**Follow-up the same evening: v1+v2 mix (`nnmix-0.8b-dual`, `dl/queue_mix.sh`).** Half of each corpus (3,765 v1 +
+3,573 v2 items, about the size of v1 alone; trainer change: comma-separated `NABZ_NOTES_DIR`), same settings, val_loss 0.3177.
+
+| run (dev, Hadi, 13 notes) | med_recall | strength | neg_recall | neg_flips | avoid_violations | wrong unflagged after cross-check |
+|---|---|---|---|---|---|---|
+| nn-0.8b-dual (v1) | 50% | 43% | 47% | 4 | 0 | 0 |
+| nn2-0.8b-dual (v2) | 38% | 14% | 65% | 4 | 0 | 0 |
+| nnmix-0.8b-dual | 42% | 29% | 55% | 2 | 0 | 0 |
+
+The mix lands between v1 and v2 on every column: a clean trade between medicines and negatives, not a free gain.
+It is also **rejected** by the same rule (42% < 50% medicines). v1 stays. This was the third look at the same 13 dev
+notes, so no further grammar changes will be tuned on Hadi. The next negation idea needs new dev data (new speaker
+or own-words clips), or a loss weighting fixed in advance.

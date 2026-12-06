@@ -1,0 +1,57 @@
+{
+  "transcript": "Mard, 22 saal. Rahaat ko. Saansi taki hai. Fucinec se siti ke waqt. Serti hai. Caprax thandi hai. Bukhar nahi. Ventolin hai leir. Hydroxychlorothiaxin 5 din mein 4 chamach zyada nahi. Rahaat ko. Zyrtecreg goli doloxin subah nahar subah nahar.",
+  "witness": "بیرد بائیش سال رات کو سانسی تکی فر سینے سے سیٹی کی یہ واضاتی ہے کہ بھر آٹ ہندی ہے وہ خار نہیں ونٹولی نے نحیلہ رضرورت پر دو پف دنے چار دمسی زیادہ نہیں رات کو زیٹیک ایک گولی دولوں دونے سے بچھیں",
+  "raw": "P male 22\nC chills|-\nC cough|-\nN fever\nF pulse 106\nM Zyrtec|-|1 tablet|in the morning|1 week|on an empty stomach\nM Hydrochlorothiazide|5|2 teaspoons|twice daily|1 week|-\nD drink plenty of water",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 22
+    },
+    "complaints": [
+      {
+        "symptom": "chills",
+        "duration": null
+      },
+      {
+        "symptom": "cough",
+        "duration": null
+      }
+    ],
+    "negatives": [
+      "no fever"
+    ],
+    "findings": [
+      "pulse 106"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zyrtec",
+        "strength": null,
+        "dose": "1 tablet",
+        "frequency": "in the morning",
+        "duration": "1 week",
+        "instructions": "on an empty stomach"
+      },
+      {
+        "name": "Hydrochlorothiazide",
+        "strength": "5",
+        "dose": "2 teaspoons",
+        "frequency": "twice daily",
+        "duration": "1 week",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "drink plenty of water"
+    ],
+    "follow_up": null
+  },
+  "timings": {
+    "prompt_n": 254,
+    "predicted_n": 71,
+    "gpu_wall_s": 0.64
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "transcript": "Mareez mardat, 23 saal. 5 din se test bukhar hai. Sar dastra kamzori bhi hai. Cairn dard nahi. Rahat nahi. Bhook thand lagi liye. Ulti nahi hai. Dastry nahi. Typhoid khali pait. Pulse hai. Azamlac paanch ml rozana. Renqually 7 din. Paradal do goli din mein teen baar. jab bukhar ho, 3 din. baad dobara hai.",
+  "witness": "مریز مرت اٹھائیس سال پہ اچن سے تیز وہ ہار ہے سردتر کمزوری بھی ہے کندہ راتن بوٹھانلک دیئے بھولٹی نہیں ہے دستوی نہیں ٹیفٹ کٹیس پوسٹے بایا ہے از میکس پانس رزانے گولی سات دن اور دولی دن میں تین بار جب وہ ہارو تین دن بات دبار آئے",
+  "raw": "P male 23\nC fever|5 days\nN weakness\nN ear pain\nN vomiting\nN diarrhoea\nM Zyloric|-|2 tablets|three times daily|3 days|when fever\nM Azomax|-|5 ml|daily|-|-\nM Telfast|-|1 puff|-|-|on an empty stomach\nU after 7 days",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 23
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "5 days"
+      }
+    ],
+    "negatives": [
+      "no weakness",
+      "no ear pain",
+      "no vomiting",
+      "no diarrhoea"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Zyloric",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "three times daily",
+        "duration": "3 days",
+        "instructions": "when fever"
+      },
+      {
+        "name": "Azomax",
+        "strength": null,
+        "dose": "5 ml",
+        "frequency": "daily",
+        "duration": null,
+        "instructions": null
+      },
+      {
+        "name": "Telfast",
+        "strength": null,
+        "dose": "1 puff",
+        "frequency": null,
+        "duration": null,
+        "instructions": "on an empty stomach"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 7 days"
+  },
+  "timings": {
+    "prompt_n": 297,
+    "predicted_n": 79,
+    "gpu_wall_s": 0.82
+  }
+}
