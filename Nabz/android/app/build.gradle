@@ -20,7 +20,7 @@ android {
         targetSdk 35
         versionCode 1
         versionName "0.1"
-        ndk { abiFilters "arm64-v8a", "x86_64" }        // the phone, and the PC emulator
+        ndk { abiFilters "arm64-v8a" }                  // the phone (add "x86_64" for an emulator)
     }
     buildTypes {
         release { minifyEnabled false; signingConfig signingConfigs.debug }
@@ -50,13 +50,28 @@ tasks.register("stageNabzPython", Copy) {
     into stagedPy
 }
 // Models of record (RUN_NOTES): ASR A = Whisper base fine-tuned (ft-synth-full-s250, q8_0), ASR B = stock base
-// q8_0 (witness), note writer = nn-0.8b-dual Q4_0.
-tasks.register("stageNabzModels", Copy) {
-    from(new File(nabz, "models/ft-synth-full-s250/ggml-model-q8_0.bin")) { rename { "asr_primary.bin" } }
-    from(new File(nabz, "whisper.cpp/models/ggml-base-q8_0.bin")) { rename { "asr_witness.bin" } }
-    from(new File(nabz, "models/nabz-note/nn-0.8b-dual-q4_0.gguf")) { rename { "note_writer.gguf" } }
-    from(new File(nabz, "lexicon.txt"))
-    into new File(stagedModels, "models")
+// q8_0 (witness), note writer = nn-0.8b-dual Q4_0. They are NOT packed in the APK (a 700 MB APK stalled the Pixel's
+// installer): the app imports them on first launch from files the user picks. The APK carries the lexicon and the
+// expected byte size of each model, so a half-downloaded file is refused.
+def modelFiles = [
+    "asr_primary.bin" : new File(nabz, "models/ft-synth-full-s250/ggml-model-q8_0.bin"),
+    "asr_witness.bin" : new File(nabz, "whisper.cpp/models/ggml-base-q8_0.bin"),
+    "note_writer.gguf": new File(nabz, "models/nabz-note/nn-0.8b-dual-q4_0.gguf"),
+]
+tasks.register("stageNabzModels") {
+    outputs.dir stagedModels
+    doLast {
+        def dir = new File(stagedModels, "models"); dir.mkdirs()
+        new File(dir, "lexicon.txt").bytes = new File(nabz, "lexicon.txt").bytes
+        new File(dir, "manifest.json").text = "{" + modelFiles.collect { k, f -> "\"${k}\": ${f.length()}" }.join(", ") + "}"
+    }
+}
+// The files to put on the phone, named so the app recognises them: android/models-for-phone/
+tasks.register("modelsForPhone", Copy) {
+    from(modelFiles["asr_primary.bin"]) { rename { "nabz-asr-primary.bin" } }
+    from(modelFiles["asr_witness.bin"]) { rename { "nabz-asr-witness.bin" } }
+    from(modelFiles["note_writer.gguf"]) { rename { "nabz-note-writer.gguf" } }
+    into new File(rootProject.projectDir, "models-for-phone")
 }
 preBuild.dependsOn "stageNabzPython", "stageNabzModels"
 tasks.configureEach { t ->

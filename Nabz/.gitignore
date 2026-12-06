@@ -29,3 +29,4 @@ android/local.properties
 android/app/src/main/jniLibs/
 android/native-build/
 android/build-apk.log
+android/models-for-phone/
