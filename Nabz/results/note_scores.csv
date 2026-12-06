@@ -1364,6 +1364,19 @@ avx2_ft-s250-q8_ur_t4__nn2-0.8b-dual,hadi,dict_10,,True,1.0,,,0,0,0.25,1,fever,F
 avx2_ft-s250-q8_ur_t4__nn2-0.8b-dual,hadi,own_01,,True,0.0,Panadol,,1,0,1.0,1,swelling,True,True
 avx2_ft-s250-q8_ur_t4__nn2-0.8b-dual,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__nn2-0.8b-dual,hadi,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_01,,True,0.5,Panadol,0.0,2,0,1.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_02,,True,0.0,Panadol,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_03,,True,0.0,ORS Flagyl,0.0,1,0,0.0,0,,False,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_04,,True,0.0,Norvasc,0.0,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_05,,True,1.0,,0.0,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_06,,True,0.0,Risek Gaviscon,0.0,1,0,0.5,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_07,,True,0.5,Cough syrup,1.0,1,0,0.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_08,,True,1.0,,1.0,0,0,0.667,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_09,,True,0.5,Ventolin,,1,0,1.0,0,,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,dict_10,,True,1.0,,,0,0,0.5,1,cough,False,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,own_01,,True,0.0,Panadol,,1,0,0.5,1,swelling,True,True
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,own_02,,True,1.0,,,0,0,1.0,0,,True,False
+avx2_ft-s250-q8_ur_t4__nnmix-0.8b-dual,hadi,own_03,,True,0.0,Panadol,,1,0,0.0,0,,True,True
 avx2_ft-s250-q8_ur_t4__qwen35-0.8b-cap,hadi,dict_01,3.65,True,0.0,Azomax Panadol,0.0,0,0,1.0,2,vomiting; diarrhoea,False,True
 avx2_ft-s250-q8_ur_t4__qwen35-0.8b-cap,hadi,dict_02,2.73,True,0.0,Panadol,,0,0,0.0,1,bleeding,True,False
 avx2_ft-s250-q8_ur_t4__qwen35-0.8b-cap,hadi,dict_03,2.86,True,0.0,ORS Flagyl,0.0,1,0,0.0,1,blood in stool,False,True

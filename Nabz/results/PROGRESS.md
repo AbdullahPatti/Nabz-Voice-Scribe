@@ -96,7 +96,7 @@ Protocol: RUN_NOTES "Nabz-Note ... protocol". GPU queue: `dl/queue_nabznote.sh` 
 | native Android APK | blocked: SDK licences must be accepted by the user |
 | paper draft (`paper/main.tex`, `paper/refs.bib`) | results, figure (`paper/fig_tradeoff.pdf`), ethics, citations written 5 Dec; open: co-authors, consent wording/ERC, on-phone measurement; no LaTeX on this PC (build on Overleaf) |
 | app over HTTP on the PC with nn-0.8b-dual Q4_0 (CPU) | done 5 Dec: Hadi dict_10 in 5.9 s; complaint guard corrected a fever flip in the UI output |
-| Nabz-Note v2 (richer negation grammar), dev decision | done 6 Dec: rejected by the fixed rule (medicines 38% vs 50%, strength 14% vs 43%) though negatives rose 47% to 65%; v1 stays (RUN_NOTES) |
+| Nabz-Note v2 (richer negation grammar), dev decision | done 6 Dec: rejected by the fixed rule (medicines 38% vs 50%, strength 14% vs 43%) though negatives rose 47% to 65%; v1 stays; a half-v1 half-v2 mix lands between them (42% medicines, 55% negatives), also rejected (RUN_NOTES) |
 
 **Push status (6 Dec):** the user was told that the repo is public and that these commits contain speaker transcripts. They chose to push anyway, and everything is now on GitHub.
 

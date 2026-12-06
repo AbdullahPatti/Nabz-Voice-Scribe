@@ -1,0 +1,47 @@
+{
+  "transcript": "Khatoon, 55 saal. Aadhi piyeksu 7 hazaar. Bhareli hai. Cbc kar nahi. Atencine mein dard nahi hai. Novorapid 5 raat ko. Ek goli se bukhar dikhayein. Namak kam karna hai. Doft baad bilkul bukharwa chakkar hai.",
+  "witness": "خاتون پچپنسار آج بیپیکس ساتر سو آیا سار بھاری رہتا ہے چکر نہیں آتے سینی میں ترد نہیں ہے نورویس کپانچ رات کو ایک گلی شروع کر دی ہے نمکام کرنا ہے دوفت بات بیپی دوارہ چکھا ہے",
+  "raw": "P female 55\nC fever|since last night\nN chest pain\nN dizziness\nN cough\nF blood sugar 70\nM Novorapid|5|1 tablet|at night|-|-\nD reduce salt\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 55
+    },
+    "complaints": [
+      {
+        "symptom": "fever",
+        "duration": "since last night"
+      }
+    ],
+    "negatives": [
+      "no chest pain",
+      "no dizziness",
+      "no cough"
+    ],
+    "findings": [
+      "blood sugar 70"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Novorapid",
+        "strength": "5",
+        "dose": "1 tablet",
+        "frequency": "at night",
+        "duration": null,
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [
+      "reduce salt"
+    ],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 240,
+    "predicted_n": 55,
+    "gpu_wall_s": 0.82
+  }
+}

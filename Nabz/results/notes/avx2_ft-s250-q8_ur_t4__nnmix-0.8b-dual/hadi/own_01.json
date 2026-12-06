@@ -1,0 +1,42 @@
+{
+  "transcript": "Aurat, 60 saal. 2 mahine se neepend. Sujan pesartan goli no swelling, no fever. Dexamepaira doalka do tabla. Halki aksa. Serc deli aur ek mahine baad, wapas aayein.",
+  "witness": "اورت 60 YEARS تو مہینے سنیپین سیڈیوں پیزاتا بوری نوس ویلگ نو فیور دین میں پیرنڈال کے دور ٹیب لیٹ حلکی ایک سیس دیلی اور ایک مہینے بعد باپے سائیں",
+  "raw": "P female 60\nC swelling|2 months\nN fever\nN anxiety\nM Fefol|-|2 tablets|as needed|1 month|-\nU after 1 month",
+  "note": {
+    "patient": {
+      "sex": "female",
+      "age_years": 60
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": "2 months"
+      }
+    ],
+    "negatives": [
+      "no fever",
+      "no anxiety"
+    ],
+    "findings": [],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Fefol",
+        "strength": null,
+        "dose": "2 tablets",
+        "frequency": "as needed",
+        "duration": "1 month",
+        "instructions": null
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [],
+    "advice": [],
+    "follow_up": "after 1 month"
+  },
+  "timings": {
+    "prompt_n": 214,
+    "predicted_n": 39,
+    "gpu_wall_s": 0.64
+  }
+}

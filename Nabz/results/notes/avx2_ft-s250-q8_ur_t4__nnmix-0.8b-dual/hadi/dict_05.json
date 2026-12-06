@@ -1,0 +1,53 @@
+{
+  "transcript": "Mard, 50 saal. Sugar Kaafi rana. Mareez nahar mun. Sugar 111. Cbc khane ke baad. 200 saal. Pairlil Glucophage paanch ml mein do baar, lena. HB 7. Glucophage 7 din mein do baar. Cbc khane ka saal. 3 meinye walaam. Sugar test karwana hai. Paramix sun ho na nahi hai.",
+  "witness": "مرد 50 ساتھ شوگر کا پر آنہ مریس نہار موش شوگر ایک سو اصیر کھانے گا دوستہ ساتھ پہلے گلوکو فیج پانس دین میں دو بار لے رہا تھا پلوکو فیجھا چاہد دین میں دو بار کھانے گے چاہد تھا تین مینے والا شوگر ٹیسٹ کروان ہے پیروں میں سون ہونہ نہیں ہے",
+  "raw": "P male 50\nC swelling|since yesterday\nN runny nose\nF blood sugar 111\nM Glucophage|5|2 puffs|twice daily|7 days|-\nM Fefol|200|1 capsule|as needed|1 week|when fever\nI blood sugar\nU after 1 week",
+  "note": {
+    "patient": {
+      "sex": "male",
+      "age_years": 50
+    },
+    "complaints": [
+      {
+        "symptom": "swelling",
+        "duration": "since yesterday"
+      }
+    ],
+    "negatives": [
+      "no runny nose"
+    ],
+    "findings": [
+      "blood sugar 111"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Glucophage",
+        "strength": "5",
+        "dose": "2 puffs",
+        "frequency": "twice daily",
+        "duration": "7 days",
+        "instructions": null
+      },
+      {
+        "name": "Fefol",
+        "strength": "200",
+        "dose": "1 capsule",
+        "frequency": "as needed",
+        "duration": "1 week",
+        "instructions": "when fever"
+      }
+    ],
+    "drugs_to_avoid": [],
+    "investigations_ordered": [
+      "blood sugar"
+    ],
+    "advice": [],
+    "follow_up": "after 1 week"
+  },
+  "timings": {
+    "prompt_n": 292,
+    "predicted_n": 74,
+    "gpu_wall_s": 0.66
+  }
+}
