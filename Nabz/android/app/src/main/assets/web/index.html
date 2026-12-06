@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nabz Scribe</title>
+<!-- Screens follow app/design (canvas "Nabz App Design"): snow #FFFAFA, royal #2F4FD8, ink #0E1A4F; yellow #F6C343
+     only for the live pulse and for what Nabz is unsure of. Fonts are bundled (SIL OFL), nothing loads from the web. -->
+<style>
+@font-face{font-family:"Noto Nastaliq Urdu";src:url(fonts/NotoNastaliqUrdu.ttf);font-weight:400 700}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:"Instrument Serif";src:url(fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+@font-face{font-family:Manrope;src:url(fonts/Manrope.ttf);font-weight:200 800}
+:root{--snow:#FFFAFA;--royal:#2F4FD8;--ink:#0E1A4F;--mute:#5A6285;--line:#E6E8F2;--line2:#EEF0F6;--tint:#EEF1FD;
+  --tintInk:#1B2F8F;--yel:#F6C343;--yelBg:#FFF4CC;--yelInk:#6B4E00;--soft:#3C4775;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--snow);color:var(--ink);font-family:Manrope,system-ui,sans-serif;overflow:hidden}
+button{font-family:inherit;cursor:pointer}
+a{color:var(--royal)}
+.screen{position:absolute;inset:0;display:none;flex-direction:column;overflow:hidden;background:var(--snow)}
+.screen.on{display:flex}
+.ur{font-family:"Noto Nastaliq Urdu",serif}
+.serif{font-family:"Instrument Serif",serif;font-weight:400}
+.cap{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--mute);margin:0}
+.pill{font-size:11px;font-weight:700;padding:4px 10px;border-radius:10px;flex-shrink:0;white-space:nowrap}
+.pill.check{background:var(--yelBg);color:var(--yelInk)}
+.pill.saved{background:var(--tint);color:var(--tintInk)}
+.round{width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);padding:0;flex-shrink:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px}
+.rise{animation:nzRise .6s var(--ease) both}
+.scroll{overflow-y:auto;-webkit-overflow-scrolling:touch}
+.toast{position:absolute;top:14px;left:16px;right:16px;min-height:48px;border-radius:24px;background:var(--ink);color:var(--snow);display:flex;
+  align-items:center;gap:10px;padding:10px 18px;font-size:14px;font-weight:600;z-index:20;animation:nzSaved 3.6s var(--ease) both}
+@keyframes nzRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes nzDraw{to{stroke-dashoffset:0}}
+@keyframes nzRing{0%{transform:scale(.6);opacity:0}30%{opacity:.9}100%{transform:scale(1.35);opacity:0}}
+@keyframes nzBreath{0%,100%{box-shadow:0 0 0 0 rgba(246,195,67,.55)}50%{box-shadow:0 0 0 12px rgba(246,195,67,0)}}
+@keyframes nzDot{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes nzPulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.55);opacity:0}}
+@keyframes nzGlow{0%,100%{box-shadow:0 0 0 0 rgba(246,195,67,0)}50%{box-shadow:0 0 0 4px rgba(246,195,67,.35)}}
+@keyframes nzSaved{0%{transform:translateY(-120%);opacity:0}12%,80%{transform:none;opacity:1}100%{transform:translateY(-120%);opacity:0}}
+@keyframes nzSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:1ms !important;animation-delay:0s !important}}
+
+/* splash */
+#splash{background:var(--royal);color:var(--snow);align-items:center;padding:0 28px 44px}
+#splash .rings{position:absolute;left:50%;top:36%;width:0;height:0}
+#splash .rings div{position:absolute;left:-190px;top:-190px;width:380px;height:380px;border-radius:50%;border:1px solid rgba(255,250,250,.22);animation:nzRing 3.2s var(--ease) infinite}
+#splash .rings div+div{border-color:rgba(246,195,67,.35);animation-delay:1.6s}
+#go{width:100%;height:56px;border-radius:28px;background:var(--yel);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;border:0}
+#go:disabled{background:rgba(255,250,250,.18);color:rgba(255,250,250,.85)}
+
+/* home & history */
+nav.tabs{height:76px;flex-shrink:0;display:flex;justify-content:space-around;align-items:center;background:#fff;border-top:1px solid var(--line2);padding-bottom:8px}
+nav.tabs button{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:64px;font-size:11px;font-weight:600;color:var(--mute);background:none;border:0}
+nav.tabs button.on{color:var(--royal);font-weight:700}
+nav.tabs svg{stroke:currentColor}
+.row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid #F0F1F7;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;color:var(--ink)}
+.row:last-child{border-bottom:0}
+.hrow{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:20px;background:#fff;border:1px solid var(--line);width:100%;text-align:left;color:var(--ink)}
+.chip{height:36px;padding:0 16px;border-radius:18px;font-size:13px;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.chip.on{border-color:var(--royal);background:var(--royal);color:var(--snow)}
+
+/* live */
+.bars{height:44px;display:flex;align-items:center;justify-content:center;gap:4px}
+.bars span{display:block;width:4px;border-radius:2px;background:var(--royal);transition:height .12s linear}
+.ctl{width:56px;height:56px;border-radius:28px;background:var(--snow);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:0}
+.stage{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--mute)}
+.stage i{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);flex-shrink:0}
+.stage.now{color:var(--ink)}
+.stage.now i{border-color:var(--royal);border-top-color:transparent;animation:nzSpin .8s linear infinite}
+.stage.done{color:var(--ink)}
+.stage.done i{border-color:var(--royal);background:var(--royal)}
+
+/* note */
+.tag{font-size:13px;font-weight:600;padding:7px 12px;border-radius:12px;background:var(--tint);color:var(--tintInk)}
+.neg{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:12px;border:1px dashed #9AA6D6;color:var(--soft)}
+.unsure{display:flex;flex-direction:column;gap:10px;padding:12px;margin:0 -4px;border-radius:16px;background:#FFFAEB;border:1px solid var(--yel);animation:nzGlow 2.4s ease-in-out 1s infinite}
+.med{display:flex;flex-direction:column;gap:4px;padding:12px 8px 4px}
+.mname{font-family:"Instrument Serif",serif;font-size:24px}
+.mname b{font-family:Manrope,sans-serif;font-size:14px;font-weight:700;color:var(--royal)}
+.why{display:flex;align-items:center;gap:8px}
+.why div{flex-grow:1;font-size:12px;font-weight:600;color:var(--yelInk)}
+.sbtn{height:32px;padding:0 14px;border-radius:16px;border:0;background:var(--ink);color:var(--snow);font-size:12px;font-weight:700}
+.sbtn.ghost{background:transparent;color:var(--ink);border:1px solid #D9DDEC}
+.sec{display:flex;flex-direction:column;gap:10px;padding:16px}
+.wrap{display:flex;flex-wrap:wrap;gap:6px}
+[contenteditable=true]{outline:1.5px dashed var(--royal);outline-offset:2px;border-radius:6px}
+.big{height:56px;border-radius:28px;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+input[type=search],input[type=text]{flex-grow:1;border:0;outline:none;background:transparent;font-size:14px;color:var(--ink);font-family:inherit}
+</style>
+</head>
+<body>
+
+<!-- 1 · Splash -->
+<section id="splash" class="screen on">
+  <div class="rings" aria-hidden="true"><div></div><div></div></div>
+  <div style="flex-grow:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;position:relative;padding-bottom:40px">
+    <div class="ur" lang="ur" dir="rtl" style="font-weight:700;font-size:104px;line-height:1.7;animation:nzRise .9s var(--ease) both">نبض</div>
+    <svg width="220" height="48" viewBox="0 0 220 48" aria-hidden="true" style="margin-top:-18px"><path d="M0 24 H76 L86 24 L94 8 L104 40 L114 14 L122 24 H220" fill="none" stroke="#F6C343" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:300;stroke-dashoffset:300;animation:nzDraw 1.6s cubic-bezier(.65,0,.35,1) .5s forwards"/></svg>
+    <div class="serif" style="font-size:34px;letter-spacing:.5px;margin-top:18px;animation:nzRise .9s var(--ease) .7s both">Nabz Scribe</div>
+    <div class="ur" lang="ur" dir="rtl" style="font-size:18px;line-height:2.2;color:rgba(255,250,250,.86);animation:nzRise .9s var(--ease) .9s both">آپ بولیں، نبض لکھے</div>
+  </div>
+  <div style="width:100%;display:flex;flex-direction:column;gap:18px;align-items:center;animation:nzRise .9s var(--ease) 1.2s both">
+    <div style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:500;color:rgba(255,250,250,.9)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F6C343" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span>Works offline. Audio never leaves this phone.</span>
+    </div>
+    <button id="go" type="button" disabled><span id="goText">Preparing…</span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- 2 · Home -->
+<section id="home" class="screen">
+  <div class="scroll" style="flex-grow:1;display:flex;flex-direction:column;gap:24px;padding:28px 20px 20px">
+    <div class="rise" style="display:flex;align-items:center;justify-content:space-between">
+      <div class="ur" lang="ur" dir="rtl" style="font-weight:700;font-size:30px;line-height:1.6;color:var(--royal)">نبض</div>
+      <div id="ready" style="display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;background:var(--tint);color:var(--tintInk);font-size:12px;font-weight:600">
+        <span id="readyDot" style="width:7px;height:7px;border-radius:50%;background:var(--royal)"></span><span id="readyText">Offline ready</span></div>
+    </div>
+    <div class="rise" style="display:flex;flex-direction:column;gap:4px;animation-delay:.08s">
+      <div id="today" style="font-size:13px;font-weight:500;color:var(--mute)"></div>
+      <h1 class="serif" style="margin:0;font-size:38px;line-height:1.1;letter-spacing:-.3px"><span id="greet">Good day,</span><br><span id="drname" style="font-style:italic;color:var(--royal)">Doctor</span></h1>
+    </div>
+
+    <button id="dictateCard" type="button" class="rise" style="display:flex;flex-direction:column;gap:20px;padding:22px;border-radius:28px;background:var(--royal);color:var(--snow);border:0;text-align:left;box-shadow:0 18px 40px -18px rgba(47,79,216,.6);animation-delay:.16s">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;width:100%">
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <div style="font-size:12px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:var(--yel)">Dictation</div>
+          <div class="serif" style="font-size:28px;line-height:1.1">Speak the note</div>
+        </div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center;animation:nzBreath 2.4s ease-in-out infinite">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        </div>
+      </div>
+      <div style="font-size:14px;line-height:1.5;color:rgba(255,250,250,.88)">Only you speak, in Urdu with English medicine names. Nabz writes the note on this phone and marks what it is unsure of.</div>
+    </button>
+
+    <button id="visitCard" type="button" class="rise" style="display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:24px;background:#fff;border:1px solid var(--line);color:var(--ink);text-align:left;animation-delay:.24s">
+      <div style="width:48px;height:48px;flex-shrink:0;border-radius:16px;background:var(--tint);display:flex;align-items:center;justify-content:center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></svg>
+      </div>
+      <div style="flex-grow:1;display:flex;flex-direction:column;gap:2px">
+        <div style="font-size:16px;font-weight:700">Visit mode</div>
+        <div style="font-size:13px;color:var(--mute)">Doctor and patient together. Not in this version.</div>
+      </div>
+      <span class="pill saved">Later</span>
+    </button>
+
+    <div class="rise" style="display:flex;flex-direction:column;gap:10px;animation-delay:.32s">
+      <div style="display:flex;justify-content:space-between;align-items:baseline">
+        <h2 class="serif" style="margin:0;font-size:24px">Today</h2>
+        <button type="button" data-go="history" style="font-size:13px;font-weight:600;color:var(--royal);background:none;border:0;padding:0">See all</button>
+      </div>
+      <div id="todayList" class="card" style="display:flex;flex-direction:column;border-radius:22px"></div>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Main"></nav>
+</section>
+
+<!-- 3 · Dictation (recording) -->
+<section id="live" class="screen">
+  <header style="height:64px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:12px 16px 0">
+    <button type="button" class="round" id="liveBack" aria-label="Back to home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:2px">
+      <div class="serif" style="font-size:22px">Dictation</div>
+      <div style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--mute)">
+        <span id="liveDot" style="width:8px;height:8px;border-radius:50%;background:var(--yel);animation:nzDot 1.4s ease-in-out infinite"></span><span id="liveState">Listening · 00:00</span></div>
+    </div>
+    <div style="width:44px"></div>
+  </header>
+  <div style="display:flex;gap:6px;padding:14px 20px 6px;flex-wrap:wrap">
+    <span class="pill saved" style="font-size:11px;padding:5px 10px">Urdu</span>
+    <span class="pill saved" style="font-size:11px;padding:5px 10px">English medicine names</span>
+    <span style="font-size:11px;font-weight:600;padding:5px 4px;color:var(--mute)">recognised on this phone</span>
+  </div>
+  <div style="flex-grow:1;display:flex;flex-direction:column;gap:14px;padding:12px 20px;overflow:hidden;justify-content:flex-end">
+    <div id="liveHint" class="rise" style="display:flex;flex-direction:column;gap:4px;max-width:92%">
+      <div class="cap" style="color:var(--royal)">Doctor · now</div>
+      <div style="font-size:18px;line-height:1.55;padding:14px 16px;border-radius:4px 18px 18px 18px;background:#fff;border:1.5px solid var(--royal);box-shadow:0 10px 28px -14px rgba(47,79,216,.45)">
+        Say the patient, the complaints, what is absent, the findings and each medicine with its dose. Tap the square when you finish.</div>
+      <div style="display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--yelInk)">
+        <span style="width:10px;height:10px;border-radius:3px;background:var(--yel)"></span>Yellow means Nabz is unsure. You check it on the note.</div>
+    </div>
+    <div id="stages" style="display:none;flex-direction:column;gap:14px;padding:18px;border-radius:22px;background:#fff;border:1px solid var(--line)">
+      <div class="cap">Writing the note on this phone</div>
+      <div class="stage" data-s="0"><i></i>Hearing the dictation (two listeners)</div>
+      <div class="stage" data-s="1"><i></i>Writing the note</div>
+      <div class="stage" data-s="2"><i></i>Checking medicines and negations</div>
+      <div id="elapsed" style="font-size:12px;font-weight:600;color:var(--mute)"></div>
+    </div>
+  </div>
+  <div style="flex-shrink:0;display:flex;flex-direction:column;gap:18px;padding:16px 20px 34px;background:#fff;border-top:1px solid var(--line2);border-radius:28px 28px 0 0">
+    <div class="bars" id="bars" aria-hidden="true"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:0 12px">
+      <button type="button" class="ctl" id="pauseBtn" aria-label="Pause recording"><svg id="pauseIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg></button>
+      <div style="position:relative;width:84px;height:84px">
+        <span id="pulseRing" style="position:absolute;inset:0;border-radius:50%;border:2px solid var(--yel);animation:nzPulse 1.8s var(--ease) infinite" aria-hidden="true"></span>
+        <button type="button" id="finishBtn" aria-label="Finish and write the note" style="position:absolute;inset:0;border-radius:50%;background:var(--royal);border:0;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -12px rgba(47,79,216,.7)">
+          <span style="width:24px;height:24px;border-radius:6px;background:var(--yel)"></span></button>
+      </div>
+      <button type="button" class="ctl" id="discardBtn" aria-label="Discard this recording"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+    </div>
+    <div id="liveFoot" style="text-align:center;font-size:12px;font-weight:600;color:var(--mute);margin-top:-6px">Tap the square to finish</div>
+  </div>
+</section>
+
+<!-- 4 · Note review -->
+<section id="note" class="screen">
+  <header style="flex-shrink:0;display:flex;align-items:center;gap:12px;padding:22px 16px 8px">
+    <button type="button" class="round" id="noteBack" aria-label="Back"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div style="flex-grow:1;display:flex;flex-direction:column">
+      <div class="serif" style="font-size:26px;line-height:1.1">Dictation note</div>
+      <div id="notePt" style="font-size:12px;font-weight:600;color:var(--mute)"></div>
+    </div>
+    <span id="toCheck" class="pill check" style="padding:5px 10px"></span>
+  </header>
+  <div id="noteBody" class="scroll" style="flex-grow:1;display:flex;flex-direction:column;gap:12px;padding:10px 16px 16px"></div>
+  <div style="flex-shrink:0;display:flex;gap:10px;padding:14px 16px 34px;background:#fff;border-top:1px solid var(--line2)">
+    <button type="button" id="editBtn" class="big" style="padding:0 22px;background:var(--snow);border:1px solid #D9DDEC;color:var(--ink)">Edit</button>
+    <button type="button" id="approveBtn" class="big" style="flex-grow:1;background:var(--royal);color:var(--snow);border:0;box-shadow:0 14px 30px -14px rgba(47,79,216,.7)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6C343" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span id="approveText">Approve and save</span></button>
+  </div>
+</section>
+
+<!-- 5 · History -->
+<section id="history" class="screen">
+  <div style="flex-grow:1;display:flex;flex-direction:column;gap:16px;padding:28px 20px 0;overflow:hidden">
+    <h1 class="serif" style="margin:0;font-size:38px;letter-spacing:-.3px">History</h1>
+    <label style="display:flex;align-items:center;gap:10px;height:50px;padding:0 16px;border-radius:25px;background:#fff;border:1px solid var(--line)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5A6285" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="search" type="search" placeholder="Search by complaint or medicine" aria-label="Search notes">
+    </label>
+    <div id="filters" style="display:flex;gap:8px"></div>
+    <div id="histList" class="scroll" style="display:flex;flex-direction:column;gap:8px;padding-bottom:16px"></div>
+  </div>
+  <nav class="tabs" aria-label="Main"></nav>
+</section>
+
+<!-- Profile -->
+<section id="profile" class="screen">
+  <div class="scroll" style="flex-grow:1;display:flex;flex-direction:column;gap:16px;padding:28px 20px 20px">
+    <h1 class="serif" style="margin:0;font-size:38px;letter-spacing:-.3px">Profile</h1>
+    <label class="card" style="display:flex;flex-direction:column;gap:6px;padding:14px 16px">
+      <span class="cap">Your name, for the greeting</span>
+      <input id="nameIn" type="text" placeholder="e.g. Dr. Ayesha" maxlength="40" autocomplete="off">
+    </label>
+    <div class="card sec">
+      <div class="cap">On this phone</div>
+      <div id="about" style="font-size:13px;line-height:1.6;color:var(--soft)"></div>
+    </div>
+    <div class="card sec">
+      <div class="cap">Notes</div>
+      <div style="font-size:13px;line-height:1.6;color:var(--soft)">Notes are kept only inside this app. The recording is deleted as soon as the note is written.</div>
+      <button type="button" id="wipeBtn" class="sbtn ghost" style="align-self:flex-start;height:40px;padding:0 18px">Delete all notes</button>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Main"></nav>
+</section>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const N = window.NabzNative || null;   // the Android bridge; absent only when the page is opened on a PC for a look
+const ICON = {
+  home: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>',
+  history: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  profile: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+  warn: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B4E00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>',
+  minus: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#3C4775" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>',
+  tick: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F6C343" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
+  cal: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F4FD8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  play: '<path d="M7 5l12 7-12 7Z"/>', pause: '<path d="M9 5v14M15 5v14"/>'
+};
+
+// ---------- storage (this app's private WebView storage) ----------
+const store = {
+  notes() { try { return JSON.parse(localStorage.getItem("nabz.notes") || "[]"); } catch (e) { return []; } },
+  save(list) { localStorage.setItem("nabz.notes", JSON.stringify(list.slice(0, 500))); },
+  put(rec) { const l = store.notes().filter(x => x.id !== rec.id); l.unshift(rec); store.save(l); },
+  name() { return localStorage.getItem("nabz.name") || ""; },
+};
+
+// ---------- navigation ----------
+let screen = "splash", stack = [];
+function show(id, push = true) {
+  if (push && screen !== id && screen !== "splash") stack.push(screen);
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+  screen = id;
+  document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.go === id));
+  if (id === "home") renderHome();
+  if (id === "history") renderHistory();
+  if (id === "profile") renderProfile();
+}
+window.nabzBack = function () {          // Android back button
+  if (screen === "live") { discard(); return true; }
+  if (screen === "home" || screen === "splash") return false;
+  show(stack.pop() || "home", false); return true;
+};
+document.querySelectorAll("nav.tabs").forEach(n => {
+  n.innerHTML = [["home", "Home"], ["history", "History"], ["profile", "Profile"]]
+    .map(([id, l]) => `<button type="button" data-go="${id}">${ICON[id]}${l}</button>`).join("");
+});
+document.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) { stack = []; show(b.dataset.go); } });
+
+function toast(msg) {
+  const t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status");
+  t.innerHTML = ICON.tick + "<span>" + esc(msg) + "</span>";
+  document.querySelector(".screen.on").appendChild(t); setTimeout(() => t.remove(), 3700);
+}
+
+// ---------- engine status ----------
+let st = { state: "starting", progress: 0, detail: "" };
+function pollStatus() {
+  if (N) { try { st = JSON.parse(N.status()); } catch (e) {} } else st = { state: "ready", progress: 100, mic: true };
+  const go = $("go"), txt = $("goText");
+  if (st.state === "unpacking") { txt.textContent = `Unpacking the models · ${st.progress}%`; go.disabled = true; }
+  else if (st.state === "loading" || st.state === "starting") { txt.textContent = "Loading the note writer…"; go.disabled = true; }
+  else if (st.state === "error") { txt.textContent = "Could not start: " + st.detail; go.disabled = true; }
+  else { txt.textContent = "Get started"; go.disabled = false; }
+  const ready = st.state === "ready";
+  $("readyText").textContent = ready ? "Offline ready" : st.state === "error" ? "Engine error" : "Getting ready";
+  $("readyDot").style.background = ready ? "var(--royal)" : "var(--yel)";
+  if (!ready && st.state !== "error") setTimeout(pollStatus, 400);
+}
+window.nabzEvent = function (kind, data) {
+  if (kind === "status") pollStatus();
+  else if (kind === "level") level(data);
+  else if (kind === "limit") finish();
+  else if (kind === "result") gotResult(data);
+};
+$("go").onclick = () => { localStorage.setItem("nabz.started", "1"); show("home"); };
+
+// ---------- home ----------
+function fmtTime(ts) { return new Date(ts).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }); }
+function titleOf(n) {
+  const c = (n.complaints || [])[0];
+  return c ? cap1(c.symptom) + (c.duration ? ", " + c.duration : "") : (n.findings || [])[0] ? cap1(n.findings[0]) : "Dictation";
+}
+function subOf(n) {
+  const p = n.patient || {}, bits = [];
+  const who = [p.sex && p.sex !== "unknown" ? cap1(p.sex) : "", p.age_years != null ? p.age_years : ""].filter(x => x !== "").join(", ");
+  if (who) bits.push(who);
+  (n.medications || []).slice(0, 2).forEach(m => bits.push(m.name + (m.strength ? " " + m.strength.replace(/\s*mg$/i, "") : "")));
+  return bits.join(" · ") || "No medicines";
+}
+function cap1(s) { s = String(s || ""); return s.charAt(0).toUpperCase() + s.slice(1); }
+function pillFor(r) { return r.status === "saved" ? '<span class="pill saved">Saved</span>' : '<span class="pill check">Review</span>'; }
+function renderHome() {
+  const now = new Date(), h = now.getHours();
+  $("today").textContent = now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  $("greet").textContent = h < 12 ? "Good morning," : h < 17 ? "Good afternoon," : "Good evening,";
+  $("drname").textContent = store.name() || "Doctor";
+  const day = now.toDateString();
+  const list = store.notes().filter(r => new Date(r.ts).toDateString() === day).slice(0, 3);
+  $("todayList").innerHTML = list.length ? list.map(r => `
+    <button type="button" class="row" data-open="${r.id}">
+      <div style="font-size:12px;font-weight:600;color:var(--mute);width:40px">${fmtTime(r.ts)}</div>
+      <div style="flex-grow:1;display:flex;flex-direction:column;gap:2px;min-width:0">
+        <div style="font-size:14px;font-weight:600">${esc(titleOf(r.note))}</div>
+        <div style="font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(subOf(r.note))}</div></div>
+      ${pillFor(r)}</button>`).join("")
+    : '<div style="padding:16px;font-size:13px;color:var(--mute)">No notes yet today. Tap Dictation to write the first.</div>';
+  pollStatus();
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-open]"); if (b) openNote(b.dataset.open); });
+$("dictateCard").onclick = startDictation;
+$("visitCard").onclick = () => toast("Visit mode needs to tell doctor and patient apart. This version writes notes from your dictation.");
+
+// ---------- dictation ----------
+const NB = 32; let levels = new Array(NB).fill(0), t0 = 0, tick = null, pausedAt = 0, pausedTotal = 0, paused = false, working = false;
+function drawBars() {
+  $("bars").innerHTML = levels.map((v, i) => {
+    const h = 6 + Math.round(38 * Math.min(1, v * 9));
+    return `<span style="height:${h}px;background:${i % 7 === 3 ? "#F6C343" : "#2F4FD8"}"></span>`;
+  }).join("");
+}
+function level(v) { if (paused) v = 0; levels.push(+v || 0); levels = levels.slice(-NB); drawBars(); }
+const mmss = s => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+function setLive(rec) {
+  $("liveHint").style.display = rec ? "flex" : "none";
+  $("stages").style.display = rec ? "none" : "flex";
+  ["pauseBtn", "discardBtn", "finishBtn"].forEach(id => $(id).disabled = !rec);
+  $("pulseRing").style.display = rec ? "" : "none";
+  $("liveFoot").textContent = rec ? "Tap the square to finish" : "Keep the app open while the note is written";
+}
+function startDictation() {
+  if (st.state !== "ready") { toast(st.state === "error" ? "The engine did not start: " + st.detail : "Still getting ready. One moment."); return; }
+  if (N && !N.start()) { toast("Allow the microphone for Nabz, then tap again."); return; }
+  levels.fill(0); drawBars(); paused = false; pausedTotal = 0; working = false;
+  $("pauseIcon").innerHTML = ICON.pause; setLive(true);
+  t0 = Date.now(); show("live");
+  clearInterval(tick);
+  tick = setInterval(() => {
+    const s = ((paused ? pausedAt : Date.now()) - t0 - pausedTotal) / 1000;
+    $("liveState").textContent = (paused ? "Paused · " : "Listening · ") + mmss(s);
+    if (!N) level(Math.random() * 0.08);
+  }, 100);
+}
+$("pauseBtn").onclick = () => {
+  paused = !paused;
+  if (paused) pausedAt = Date.now(); else pausedTotal += Date.now() - pausedAt;
+  if (N) N.pause(paused);
+  $("pauseIcon").innerHTML = paused ? ICON.play : ICON.pause;
+  $("pauseBtn").setAttribute("aria-label", paused ? "Resume recording" : "Pause recording");
+};
+function discard() {
+  if (working) { toast("The note is being written. It will open when ready."); return; }
+  clearInterval(tick); if (N) N.cancel(); show("home"); stack = [];
+}
+$("discardBtn").onclick = discard; $("liveBack").onclick = discard;
+let stageTimer = null, workStart = 0;
+function finish() {
+  if (working) return;
+  working = true; clearInterval(tick); setLive(false);
+  $("liveState").textContent = "Writing the note";
+  workStart = Date.now();
+  const stages = document.querySelectorAll(".stage");
+  // the pipeline reports only at the end; the steps advance on the PC-measured shares of the time (ASR ~55%)
+  stageTimer = setInterval(() => {
+    const s = (Date.now() - workStart) / 1000;
+    const k = s < 3.5 ? 0 : 1;
+    stages.forEach((e, i) => e.className = "stage" + (i < k ? " done" : i === k ? " now" : ""));
+    $("elapsed").textContent = mmss(s) + " so far";
+  }, 250);
+  if (N) N.finish(); else setTimeout(() => gotResult(DEMO), 1500);
+}
+$("finishBtn").onclick = finish;
+function gotResult(j) {
+  clearInterval(stageTimer); working = false;
+  if (!j || j.error) { toast("Could not write the note: " + (j ? j.error : "no answer")); show("home"); stack = []; return; }
+  const rec = { id: String(Date.now()), ts: Date.now(), status: "review", note: j.note, review: j.review || [],
+    confirmed: {}, removed: {}, transcript: j.transcript, witness: j.witness, seconds: j.seconds, llm: j.llm };
+  store.put(rec); stack = ["home"]; openNote(rec.id, false);
+}
+
+// ---------- note review ----------
+let cur = null, editing = false;
+function openNote(id, push = true) {
+  cur = store.notes().find(r => r.id === id); if (!cur) return;
+  editing = false; renderNote(); show("note", push);
+}
+function reviewOf(name) { return (cur.review || []).find(r => r.name === name) || { status: "ok", reasons: [] }; }
+function pending() {   // items the doctor still has to look at
+  const out = [];
+  (cur.note.medications || []).forEach((m, i) => { if (reviewOf(m.name).status !== "ok" && !cur.confirmed["m" + i] && !cur.removed["m" + i]) out.push("m" + i); });
+  (cur.note.drugs_to_avoid || []).forEach((x, i) => { if (/confirm\)$/.test(x) && !cur.confirmed["a" + i]) out.push("a" + i); });
+  (cur.note.negatives || []).forEach((x, i) => { if (/confirm\)$/.test(x) && !cur.confirmed["n" + i]) out.push("n" + i); });
+  return out;
+}
+const ed = (path, text) => `<span data-p="${path}"${editing ? ' contenteditable="true"' : ""}>${esc(text)}</span>`;
+function reasonText(r) {
+  const why = (r.reasons || []).join("; ");
+  return why.replace("not in drug list", "not in the drug list").replace("witness did not hear it", "the second listener did not hear it");
+}
+function renderNote() {
+  const n = cur.note, p = n.patient || {}, todo = pending();
+  const who = [p.sex && p.sex !== "unknown" ? cap1(p.sex) : "Sex not said", p.age_years != null ? p.age_years + " years" : "age not said", fmtTime(cur.ts)];
+  $("notePt").textContent = who.join(" · ");
+  $("toCheck").textContent = todo.length ? todo.length + " to check" : cur.status === "saved" ? "Saved" : "All checked";
+  $("toCheck").className = "pill " + (todo.length ? "check" : "saved");
+  const sect = (title, inner, first) => inner ? `<h2 class="cap"${first ? "" : ' style="margin-top:6px"'}>${title}</h2>${inner}` : "";
+  const comp = (n.complaints || []).map((c, i) => `<span class="tag">${ed("c" + i + ".symptom", cap1(c.symptom))}${c.duration ? " · " + ed("c" + i + ".duration", c.duration) : ""}</span>`).join("");
+  const negs = (n.negatives || []).map((x, i) => {
+    const m = /^(.*) \(moved from complaints: (.*) - confirm\)$/.exec(x);
+    if (m && !cur.confirmed["n" + i]) return `<div class="unsure" style="margin:0;width:100%"><div class="why">${ICON.warn}<div>${esc(cap1(m[1]))}: said with a negation (${esc(m[2])}), so moved from the complaints. Right?</div><button type="button" class="sbtn" data-ok="n${i}">Confirm</button></div></div>`;
+    return `<span class="neg">${ICON.minus}${ed("n" + i, cap1((m ? m[1] : x).replace(/^no /, "")))}</span>`;
+  }).join("");
+  const list = (key, arr) => (arr || []).map((x, i) => `<div style="font-size:14px;font-weight:600">${ed(key + i, cap1(x))}</div>`).join("");
+  let html = "";
+  const s1 = sect("Complaints", comp ? `<div class="wrap">${comp}</div>` : "", true) + sect("Denied", negs ? `<div class="wrap">${negs}</div>` : "") +
+    sect("Findings", list("f", n.findings)) + sect("Allergies", list("l", n.allergies));
+  if (s1) html += `<section class="card sec rise">${s1}</section>`;
+
+  const meds = (n.medications || []).map((m, i) => {
+    if (cur.removed["m" + i]) return "";
+    const r = reviewOf(m.name), sure = r.status === "ok" || cur.confirmed["m" + i];
+    const line = [m.dose, m.frequency].filter(Boolean).join(", ");
+    const head = `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+        <div class="mname">${ed("m" + i + ".name", m.name)}${m.strength ? ' <b>' + ed("m" + i + ".strength", m.strength) + "</b>" : ""}</div>
+        <div style="font-size:12px;font-weight:600;color:var(--mute);text-align:right">${m.duration ? ed("m" + i + ".duration", m.duration) : ""}</div></div>
+      ${line || editing ? `<div style="font-size:13px;color:var(--soft)">${ed("m" + i + ".dose", m.dose || "")}${m.frequency ? ", " + ed("m" + i + ".frequency", m.frequency) : ""}</div>` : ""}
+      ${m.instructions ? `<div style="font-size:13px;color:var(--soft)">${ed("m" + i + ".instructions", m.instructions)}</div>` : ""}`;
+    if (sure) return `<div class="med">${head}${cur.confirmed["m" + i] ? '<div style="font-size:12px;font-weight:600;color:var(--mute)">Confirmed by you</div>' : ""}</div>`;
+    return `<div class="unsure">${head}<div class="why">${ICON.warn}<div>Heard “${esc(m.name)}”: ${esc(reasonText(r))}. Is this right?</div></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="sbtn ghost" data-rm="m${i}">Remove</button><button type="button" class="sbtn" data-ok="m${i}">Confirm</button></div></div>`;
+  }).join("");
+  html += `<section class="card rise" style="display:flex;flex-direction:column;gap:4px;padding:16px;animation-delay:.1s"><h2 class="cap" style="margin-bottom:6px">Medicines</h2>${meds || '<div style="font-size:13px;color:var(--mute)">No medicines.</div>'}</section>`;
+
+  const avoid = (n.drugs_to_avoid || []).map((x, i) => {
+    const m = /^(.*) \(said with a negation - confirm\)$/.exec(x);
+    if (m && !cur.confirmed["a" + i]) return `<div class="unsure" style="margin:0"><div class="why">${ICON.warn}<div>“${esc(m[1])}” was said with a negation, so it is here and not in the medicines. Right?</div><button type="button" class="sbtn" data-ok="a${i}">Confirm</button></div></div>`;
+    return `<div style="font-size:14px;font-weight:600">${ed("a" + i, m ? m[1] : x)}</div>`;
+  }).join("");
+  const s3 = sect("Do not give", avoid, true) + sect("Tests ordered", list("t", n.investigations_ordered)) + sect("Advice", list("v", n.advice));
+  if (s3) html += `<section class="card sec rise" style="animation-delay:.15s">${s3}</section>`;
+
+  if (n.follow_up) html += `<section class="card rise" style="display:flex;align-items:center;gap:14px;padding:14px 16px;animation-delay:.2s">
+      <div style="width:40px;height:40px;border-radius:14px;background:var(--tint);display:flex;align-items:center;justify-content:center;flex-shrink:0">${ICON.cal}</div>
+      <div style="display:flex;flex-direction:column"><div class="cap">Follow up</div><div style="font-size:15px;font-weight:700">${ed("u", cap1(n.follow_up))}</div></div></section>`;
+
+  const s = cur.seconds || {}, l = cur.llm || {};
+  html += `<details class="card rise" style="padding:14px 16px;animation-delay:.25s"><summary class="cap" style="display:flex;justify-content:space-between">What Nabz heard<span style="text-transform:none;letter-spacing:0">${s.total != null ? "written in " + s.total + " s" : ""}</span></summary>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px;font-size:13px;line-height:1.55;color:var(--soft)">
+      <div><b style="color:var(--ink)">Listener A</b> (tuned): ${esc(cur.transcript)}</div>
+      <div><b style="color:var(--ink)">Listener B</b> (witness): ${esc(cur.witness)}</div>
+      <div style="font-size:12px;color:var(--mute)">Times on this phone: listener A ${s.asr_primary ?? "-"} s · B ${s.asr_witness ?? "-"} s · note ${s.note ?? "-"} s · total ${s.total ?? "-"} s${l.predicted_n ? " · " + l.predicted_n + " tokens at " + (+l.predicted_per_second || 0).toFixed(1) + "/s" : ""}</div></div></details>`;
+  $("noteBody").innerHTML = html;
+  $("editBtn").textContent = editing ? "Done" : "Edit";
+  $("approveBtn").disabled = editing;
+  $("approveBtn").style.opacity = editing ? ".5" : "1";
+  $("approveText").textContent = todo.length ? `Check ${todo.length} first` : cur.status === "saved" ? "Saved" : "Approve and save";
+}
+$("noteBody").addEventListener("click", e => {
+  const ok = e.target.closest("[data-ok]"), rm = e.target.closest("[data-rm]");
+  if (ok) cur.confirmed[ok.dataset.ok] = true;
+  else if (rm) cur.removed[rm.dataset.rm] = true;
+  else return;
+  store.put(cur); renderNote();
+});
+function readEdits() {
+  const n = cur.note;
+  document.querySelectorAll("#noteBody [data-p]").forEach(el => {
+    const v = el.textContent.trim(), p = el.dataset.p, k = p[0], rest = p.slice(1), [i, f] = rest.split(".");
+    if (k === "c") n.complaints[+i][f] = v || null;
+    else if (k === "m") { n.medications[+i][f] = v || null; }
+    else if (k === "n") n.negatives[+i] = "no " + v.replace(/^no /i, "");
+    else if (k === "u") n.follow_up = v || null;
+    else { const key = { f: "findings", l: "allergies", a: "drugs_to_avoid", t: "investigations_ordered", v: "advice" }[k]; if (key) n[key][+i] = v; }
+  });
+  n.complaints = n.complaints.filter(c => c.symptom);
+}
+$("editBtn").onclick = () => {
+  if (editing) { readEdits(); cur.edited = true; store.put(cur); }
+  editing = !editing; renderNote();
+  if (editing) toast("Tap any text to change it, then tap Done.");
+};
+$("approveBtn").onclick = () => {
+  const todo = pending();
+  if (todo.length) { const el = document.querySelector("#noteBody .unsure"); if (el) el.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+  if (cur.status === "saved") return;
+  cur.status = "saved";
+  // removed medicines leave the saved note
+  cur.note.medications = (cur.note.medications || []).filter((m, i) => !cur.removed["m" + i]);
+  cur.removed = {}; const conf = {}; Object.keys(cur.confirmed).forEach(k => { if (k[0] !== "m") conf[k] = true; });
+  cur.note.medications.forEach((m, i) => conf["m" + i] = true); cur.confirmed = conf;
+  store.put(cur); stack = []; show("history"); toast("Note saved on this phone");
+};
+$("noteBack").onclick = () => window.nabzBack();
+
+// ---------- history ----------
+let filt = "all";
+function renderHistory() {
+  $("filters").innerHTML = [["all", "All"], ["review", "To check"], ["saved", "Saved"]].map(([id, l]) =>
+    `<button type="button" class="chip${filt === id ? " on" : ""}" aria-pressed="${filt === id}" data-f="${id}">${l}</button>`).join("");
+  const q = $("search").value.trim().toLowerCase();
+  const rows = store.notes().filter(r => filt === "all" || r.status === filt).filter(r => !q || JSON.stringify(r.note).toLowerCase().includes(q));
+  let html = "", lastDay = "";
+  rows.forEach((r, i) => {
+    const d = new Date(r.ts), day = d.toDateString() === new Date().toDateString() ? "Today" : d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
+    if (day !== lastDay) { html += `<h2 class="cap" style="margin:4px 0 0">${day}</h2>`; lastDay = day; }
+    html += `<button type="button" class="hrow" data-open="${r.id}" style="animation:nzRise .5s var(--ease) ${(0.05 + Math.min(i, 8) * 0.07).toFixed(2)}s both">
+      <div style="width:44px;height:44px;flex-shrink:0;border-radius:15px;background:var(--tint);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--tintInk)">${fmtTime(r.ts)}</div>
+      <div style="flex-grow:1;display:flex;flex-direction:column;gap:2px;min-width:0"><div style="font-size:15px;font-weight:700">${esc(titleOf(r.note))}</div>
+      <div style="font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(subOf(r.note))}</div></div>
+      ${r.status === "saved" ? '<span class="pill saved">Saved</span>' : '<span class="pill check">To check</span>'}</button>`;
+  });
+  $("histList").innerHTML = html || `<div style="font-size:13px;color:var(--mute);padding:8px 2px">${q || filt !== "all" ? "No notes match." : "No notes yet."}</div>`;
+}
+$("filters").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if (b) { filt = b.dataset.f; renderHistory(); } });
+$("search").addEventListener("input", renderHistory);
+
+// ---------- profile ----------
+function renderProfile() {
+  $("nameIn").value = store.name();
+  $("about").innerHTML = "Speech: two Whisper base models (one tuned on Roman-Urdu dictations, one stock as a witness).<br>" +
+    "Note writer: Nabz-Note 0.8B (Qwen3.5 0.8B fine-tuned), 4-bit.<br>Checks: drug list, both listeners heard it, negations.<br>" +
+    "Engine: " + esc(st.state) + ". Nothing is sent anywhere.";
+}
+$("nameIn").addEventListener("input", e => localStorage.setItem("nabz.name", e.target.value.trim()));
+$("wipeBtn").onclick = () => {
+  if (!confirm("Delete every note on this phone? This cannot be undone.")) return;
+  store.save([]); toast("All notes deleted");
+};
+
+// a sample result, used only when the page is opened outside the app (no NabzNative) to look at the screens
+const DEMO = N ? null : { transcript: "Mareez mard 28 saal, paanch din se bukhar, sar dard. Ulti nahi, dast nahi. Typhoid test positive. Azomax 500 mg rozana ek goli saat din. Panadol do goli din mein teen baar bukhar ho to. Teen din baad dobara.",
+  witness: "Mareez mard 28 saal paanch din se bukhar sar dard ulti nahi dast nahi typhoid test positive Azomex 500 rozana ek goli saat din Panadol do goli din mein teen baar",
+  note: { patient: { sex: "male", age_years: 28 }, complaints: [{ symptom: "fever", duration: "5 days" }, { symptom: "headache", duration: null }],
+    negatives: ["no vomiting", "no diarrhoea"], findings: ["typhoid test positive"], allergies: [],
+    medications: [{ name: "Azomax", strength: "500 mg", dose: "1 tablet", frequency: "daily", duration: "7 days", instructions: null },
+      { name: "Panadol", strength: null, dose: "2 tablets", frequency: "3 times a day", duration: null, instructions: "when fever" }],
+    drugs_to_avoid: [], investigations_ordered: [], advice: [], follow_up: "return in 3 days" },
+  review: [{ name: "Azomax", status: "flagged", reasons: ["witness did not hear it"] }, { name: "Panadol", status: "ok", reasons: [] }],
+  seconds: { asr_primary: 1.9, asr_witness: 1.4, note: 2.8, total: 6.1 }, llm: {} };
+
+drawBars(); pollStatus();
+if (!N && location.hash) {   // PC preview only: index.html#home, #live, #note, #history, #profile
+  const h = location.hash.slice(1);
+  if (h === "live") startDictation();
+  else if (h === "note") gotResult(DEMO);
+  else { gotResult(DEMO); show(h, false); }
+} else if (localStorage.getItem("nabz.started")) {   // after the first launch the splash is just a moment
+  const wait = () => st.state === "ready" ? show("home") : setTimeout(wait, 300);
+  setTimeout(wait, 1400);
+}
+</script>
+</body>
+</html>

@@ -21,3 +21,11 @@ data/synth_notes/aug/
 data/synth_notes/calib_*/
 data/synth_notes_v2/wav/
 data/synth_notes_v2/aug/
+# Android app: build output, SDK path, cross-built engines (rebuilt by android/build_native.sh)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/jniLibs/
+android/native-build/
+android/build-apk.log
