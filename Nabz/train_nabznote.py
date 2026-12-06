@@ -27,19 +27,32 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from nabzlib import ROOT
 from nabznote import SYSTEM, SYSTEM_SINGLE, from_note, user_message
 
-D = ROOT / os.environ.get("NABZ_NOTES_DIR", "data/synth_notes")  # v2: data/synth_notes_v2
+# v2: data/synth_notes_v2. Several dirs, comma-separated (mix): an equal share of each, same total as one corpus.
+DIRS = [ROOT / d for d in os.environ.get("NABZ_NOTES_DIR", "data/synth_notes").split(",")]
+D = DIRS[0]
 
 
-def read_asr(tag, i):
-    p = D / "asr" / tag / f"{i}.txt"
+def read_asr(tag, i, d=None):
+    p = (d or D) / "asr" / tag / f"{i}.txt"
     return p.read_text(encoding="utf-8", errors="replace").strip() if p.is_file() else None
 
 
 def examples(mode):
+    if len(DIRS) == 1:
+        return examples_dir(mode, D, "")
     out = []
-    for l in (D / "items.jsonl").read_text(encoding="utf-8").splitlines():
+    for k, d in enumerate(DIRS):
+        ex = sorted(examples_dir(mode, d, f"m{k}_"), key=lambda e: e["id"])
+        random.Random(100 + k).shuffle(ex)
+        out += ex[: len(ex) // len(DIRS)]
+    return out
+
+
+def examples_dir(mode, d, prefix):
+    out = []
+    for l in (d / "items.jsonl").read_text(encoding="utf-8").splitlines():
         it = json.loads(l)
-        a, b = read_asr("ft", it["id"]), read_asr("base", it["id"])
+        a, b = read_asr("ft", it["id"], d), read_asr("base", it["id"], d)
         if mode == "clean":
             msg, system = user_message(it["target"]), SYSTEM_SINGLE
         elif a is None or b is None:
@@ -48,7 +61,7 @@ def examples(mode):
             msg, system = user_message(a), SYSTEM_SINGLE
         else:
             msg, system = user_message(a, b), SYSTEM
-        out.append({"id": it["id"], "system": system, "user": msg, "answer": from_note(it["note"])})
+        out.append({"id": prefix + it["id"], "system": system, "user": msg, "answer": from_note(it["note"])})
     return out
 
 
