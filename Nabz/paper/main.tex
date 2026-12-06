@@ -202,7 +202,12 @@ every note within the 30\,s budget (2B: 34 of 39; 4B: 1 of 39).
 \paragraph{Where the negatives go.} Of 26 negated findings that the adapted transcript states with a negation, 4B
 records 25 and \nn{} 19: the small model drops negatives it was given. A rule that adds them back from the
 transcript did not help (50\% $\rightarrow$ 51\%). The synthetic grammar has at most two negatives per dictation in
-six fixed phrasings, which is the likely cause and the first thing to change.
+six fixed phrasings, which we suspected was the cause. A second corpus with up to four negatives in fourteen
+phrasings, some said as lists, tests this: on the development speaker, negatives recorded rose from 47\% to 65\% with
+flips unchanged (4), but medicines fell from 50\% to 38\% and strengths from 43\% to 14\%. By the rule we fixed
+beforehand it was rejected, and the results above are from the first corpus. Because these phrasings were chosen
+after reading the test notes, we do not report test numbers for it. The grammar can teach negation, but here the
+gain came at the cost of medicines.
 \paragraph{Reading the witness helps, once trained to.} With the same training data, reading both transcripts beats
 reading only the adapted one on strengths (43\% vs 29\%) and medicines (54\% vs 48\%, bf16), on the development
 speaker as well (50\% vs 42\%). Giving the stock 4B model both transcripts in its prompt does not help medicines
