@@ -11,7 +11,7 @@ Defaults are chosen up front, not tuned on the real clips:
   * fixed step budget; the only validation is held-out synthetic speech. The real clips are test data.
 
     python train_whisper.py --name synth-dec                                  # synthetic only
-    python train_whisper.py --name loso-hadi --real merab-haroon nouman-tanveer   # + real clips of 2 speakers
+    python train_whisper.py --name with-real --real speaker-a speaker-b   # + real clips of 2 speakers
 """
 import argparse
 import json

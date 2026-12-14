@@ -511,6 +511,8 @@ function renderNote() {
       <div style="display:flex;flex-direction:column"><div class="cap">Follow up</div><div style="font-size:15px;font-weight:700">${ed("u", cap1(n.follow_up))}</div></div></section>`;
 
   const s = cur.seconds || {}, l = cur.llm || {};
+  const unclear = (cur.review || []).filter(r => r.status === "unclear").map(r => cap1(r.name));
+  if (unclear.length) html += `<div class="unsure" style="margin:0"><div class="why">${ICON.warn}<div>${unclear.map(esc).join(", ")}: heard, but Nabz could not tell if the patient denied it. Please check.</div></div></div>`;
   const left = (cur.review || []).filter(r => r.status === "removed").map(r => r.name);
   html += `<details class="card rise" style="padding:14px 16px;animation-delay:.25s"><summary class="cap" style="display:flex;justify-content:space-between">What Nabz heard<span style="text-transform:none;letter-spacing:0">${s.total != null ? "written in " + s.total + " s" : ""}</span></summary>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px;font-size:13px;line-height:1.55;color:var(--soft)">

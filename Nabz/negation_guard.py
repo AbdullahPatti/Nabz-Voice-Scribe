@@ -63,9 +63,9 @@ def negated(transcript, name, window=4):
 
 def selftest():
     assert negated("Penicillin se allergy hai, is liye Augmentin nahi deni.", "Augmentin")[1]
-    # Hadi dict_10, Whisper base: the name is garbled ("کو منتن") but still close enough, and the "nahi" survived
+    # A real clip, Whisper base: the name is garbled ("کو منتن") but still close enough, and the "nahi" survived
     assert negated("پینے سرن سے لڑی ہے ایسلیوں کو منتن نہیں دینی", "Augmentin")[1]
-    # Merab dict_10, Whisper base: the "nahi" itself is garbled ("نیویںی"), so no guard can catch it
+    # Another real clip, Whisper base: the "nahi" itself is garbled ("نیویںی"), so no guard can catch it
     assert not negated("پینیسیلین سے ایلرجی ہے اسی اگوینٹن نیویںی، زرٹیک آدی گولی", "Augmentin")[1]
     assert negated("Brufen bilkul nahi leni, Panadol do goli", "Brufen", window=4)[1]
     assert not negated("Brufen bilkul nahi leni, Panadol do goli", "Panadol")[1]  # negation is in the other clause

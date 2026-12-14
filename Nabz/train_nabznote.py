@@ -2,7 +2,7 @@
 
 Training data is synthetic only (synth_notes.py → synth_audio.py → synth_notes_asr.py): the inputs are what the
 phone ASR pair actually wrote for degraded synthetic audio, the targets are the gold notes. No real clip is used,
-so all 39 real clips stay available for evaluation (Hadi dev, Merab + Nouman test).
+so all 39 real clips stay available for evaluation (1 dev speaker, 2 test speakers).
 
 Modes (the --input ablation):
   dual    A = fine-tuned ASR transcript, B = stock base transcript (the proposed setting)

@@ -6,7 +6,7 @@ beam hypothesis:
   * if the hypothesis ends in a partial drug name of d tokens, tokens that continue it get +lam, and every token that
     abandons it gets -lam*d, which takes back the bonus already paid, so half-names are not rewarded
     (Zhao et al. 2019, "Shallow-fusion end-to-end contextual biasing").
-Only drug-name tokens are touched; no prompt is used, because a prompt halved negation recall (RUN_NOTES, 9 Nov).
+Only drug-name tokens are touched; no prompt is used, because a prompt halved negation recall (README, 9 Nov).
 
 whisper.cpp exposes the same hook (whisper_full_params.logits_filter_callback), so this ports to the phone build.
 

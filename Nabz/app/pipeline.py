@@ -26,7 +26,7 @@ sys.path.insert(0, str(HERE.parent))  # nabzlib, nabznote, drug_check, negation_
 
 from complaint_guard import guard as complaint_guard  # noqa: E402
 from drug_check import in_lexicon, load_lexicon  # noqa: E402
-from grounding import ground  # noqa: E402
+from grounding import ambiguous, ground, symptom_forms  # noqa: E402
 from nabzlib import find_term  # noqa: E402
 from nabznote import SYSTEM, SYSTEM_SINGLE, lexicon_grammar, to_note, user_message  # noqa: E402
 from negation_guard import negated  # noqa: E402
@@ -97,7 +97,7 @@ class Pipeline:
             keep.append(m)
             review.append({"name": name, "status": "flagged" if reasons else "ok", "reasons": reasons})
         note["medications"] = keep
-        note, moved = complaint_guard(note, a)
+        note, moved = complaint_guard(note, a, lambda sym: ambiguous(a, symptom_forms(sym) or []))
         for sym, ev in moved:   # tell the doctor why it moved, as for medicines
             note["negatives"] = [f"{x} (moved from complaints: \"{ev}\" - confirm)" if x == "no " + sym else x
                                  for x in note["negatives"]]

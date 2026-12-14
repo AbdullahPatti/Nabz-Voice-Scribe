@@ -6,7 +6,7 @@ from other synthetic dictations), telephone band-limiting, gain; (2) transcribed
 the phone pair, exactly as on the phone: ft-s250-q8 (primary) and stock base-q8 (witness), `-l ur`.
 
 Neither ASR model saw these dictations: synth_notes.py uses a fresh seed and drops any item the ASR fine-tune
-trained on. Augmentation strength is checked on a calibration slice against the real dev speaker (Hadi) only.
+trained on. Augmentation strength is checked on a calibration slice against the real dev speaker only.
 
     python synth_notes_asr.py --calibrate 120 --level 1.5 --level-max 1.5 --batch 20   # sker vs target text
     python synth_notes_asr.py --workers 6         # everything, level per clip from [1.0, 1.8]; resumable

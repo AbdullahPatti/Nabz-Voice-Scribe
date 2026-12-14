@@ -1,6 +1,6 @@
 """NabzNote: a compact line format for the clinical note, and its exact conversion to the capped JSON schema.
 
-On a phone the note writer's time is almost all generation (RUN_NOTES, phone sections), and JSON spends most of its
+On a phone the note writer's time is almost all generation (README, phone sections), and JSON spends most of its
 tokens on keys, quotes and braces. NabzNote writes one fact per line with a one-letter tag:
 
     P female 34                 patient: sex, age (or -)
@@ -107,7 +107,7 @@ def to_note(text):
 
 def lexicon_grammar(names):
     """GBNF for llama.cpp: NabzNote lines where an M line can only name a drug from the lexicon. Every other line is
-    free text. Used by the '+lex' variant (RUN_NOTES, Nabz-Note protocol addendum)."""
+    free text. Used by the '+lex' variant (README, Nabz-Note protocol addendum)."""
     def q(x):
         return '"' + x.replace("\\", "\\\\").replace('"', '\\"') + '"'
     drugs = " | ".join(q(n) for n in sorted(set(names), key=lambda n: (-len(n), n)))

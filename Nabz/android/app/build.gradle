@@ -18,8 +18,8 @@ android {
         applicationId "pk.nabz.scribe"
         minSdk 26
         targetSdk 35
-        versionCode 3
-        versionName "0.3"
+        versionCode 4
+        versionName "0.4"
         ndk { abiFilters "arm64-v8a" }                  // the phone (add "x86_64" for an emulator)
     }
     buildTypes {
@@ -49,7 +49,7 @@ tasks.register("stageNabzPython", Copy) {
     from(nabz) { include "nabzlib.py", "nabznote.py", "drug_check.py", "negation_guard.py", "complaint_guard.py", "grounding.py" }
     into stagedPy
 }
-// Models of record (RUN_NOTES): ASR A = Whisper base fine-tuned (ft-synth-full-s250, q8_0), ASR B = stock base
+// Models of record (README): ASR A = Whisper base fine-tuned (ft-synth-full-s250, q8_0), ASR B = stock base
 // q8_0 (witness), note writer = nn-0.8b-dual Q4_0. They are NOT packed in the APK (a 700 MB APK stalled the Pixel's
 // installer): the app imports them on first launch from files the user picks. The APK carries the lexicon and the
 // expected byte size of each model, so a half-downloaded file is refused.

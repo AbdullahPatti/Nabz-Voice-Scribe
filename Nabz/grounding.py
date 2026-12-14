@@ -36,7 +36,8 @@ SYMPTOMS = {
     "nausea": ["matli", "ji matlana", "nausea", "متلی"],
     "dizziness": ["chakkar", "chakar", "dizz", "چکر"],
     "weakness": ["kamzori", "weakness", "kamzoori", "کمزوری"],
-    "sore throat": ["gala kharab", "gala dard", "gale mein dard", "throat", "گلا خراب", "گلے میں درد"],
+    "sore throat": ["gala kharab", "gala dard", "gale dard", "gale mein dard", "gala mein dard", "gale me dard",
+                    "gala me dard", "throat", "گلا خراب", "گلے"],
     "runny nose": ["nazla", "naak beh", "runny", "نزلہ"],
     "common cold": ["zukaam", "zukam", "cold", "flu", "زکام", "نزلہ زکام"],
     "heartburn": ["seene mein jalan", "sene mein jalan", "seene me jalan", "heartburn", "acidity", "tezabiyat",
@@ -115,6 +116,40 @@ def find_form(toks, form):
 def heard(text, forms):
     toks = words(text)
     return any(find_form(toks, f)[0] for f in forms)
+
+
+CONJ = {"aur", "ya", "or", "and", "اور", "یا"}
+
+
+def starts_symptom(toks, i):
+    """True if some symptom of the table starts at word i."""
+    for forms in SYMPTOMS.values():
+        for f in forms:
+            fw = WORD.findall(f.lower())
+            if i + len(fw) <= len(toks) and all(_match(toks[i + j], fw[j]) for j in range(len(fw))):
+                return True
+    return False
+
+
+def ambiguous(text, forms, window=4):
+    """True if the only negation after the symptom comes after another symptom that no "aur"/"ya" joins to it:
+    "pet dard aur dast bukhar nahi hai" denies the fever, and the pain is most likely a complaint. The speech step
+    often loses the comma there, so the words alone cannot decide; the note writer's reading is kept."""
+    toks = words(text)
+    for f in forms:
+        idx, n = find_form(toks, f)
+        for i in idx:
+            crossed = False
+            for j in range(i + n, min(i + n + window, len(toks))):
+                if toks[j] == "|":
+                    break
+                if toks[j] in NEG:
+                    if crossed:
+                        return True
+                    break
+                if starts_symptom(toks, j) and toks[j - 1] not in CONJ:
+                    crossed = True
+    return False
 
 
 def symptom_said(text, forms, window=4):
@@ -220,6 +255,9 @@ def ground(note, a, b, lexicon_names):
         if forms is None:   # outside the table: keep, the words are the note writer's own
             comps.append(c)
             continue
+        if ambiguous(a, forms):
+            comps.append(c)
+            continue
         _, pa, na = symptom_said(a, forms)
         _, pb, nb = symptom_said(b, forms)
         if (pa and nb and not pb) or (pb and na and not pa):   # the two transcripts disagree: the doctor decides
@@ -241,6 +279,9 @@ def ground(note, a, b, lexicon_names):
                                                                          note.get("complaints") or []]).lower()
     for sym, forms in SYMPTOMS.items():
         if sym in named:
+            continue
+        if ambiguous(a, forms):   # cannot tell which: leave it to the doctor, do not write "no ..."
+            review.append({"name": sym, "status": "unclear", "reasons": ["heard, but unclear whether it is denied"]})
             continue
         said, plain, neg = symptom_said(a, forms)   # A only: B's Urdu script is too loose to add from on its own
         if plain and len(comps) < 10:
@@ -300,6 +341,16 @@ def selftest():
     assert symptom_said("Panadol do goli jab bukhar ho", SYMPTOMS["fever"]) == (True, False, False)
     assert symptom_said("Sar dastra kamzori. Dastry nahi.", SYMPTOMS["diarrhoea"]) == (True, False, True)
     assert symptom_said("Do din se ultiyan ho rahi hain", SYMPTOMS["vomiting"]) == (True, True, False)
+    # 15 Dec: "gala mein dard" (the speech step's spelling) was not in the table, so a right sore throat was removed;
+    # and "nahi" reached back over the next symptom, so a complaint became "no ..."
+    n3 = {"complaints": [{"symptom": "sore throat", "duration": "3 days"}], "negatives": [], "medications": []}
+    out, _ = ground(n3, "3 din se gala mein dard hai.", "", lex)
+    assert [c["symptom"] for c in out["complaints"]] == ["sore throat"], out
+    n4 = {"complaints": [{"symptom": "abdominal pain", "duration": "2 days"}], "negatives": ["no fever"], "medications": []}
+    out, rev = ground(n4, "2 din se pet dard aur dast bukhar nahi hai.", "", lex)
+    assert [c["symptom"] for c in out["complaints"]] == ["abdominal pain"] and out["negatives"] == ["no fever"], out
+    assert [r["name"] for r in rev if r["status"] == "unclear"] == ["diarrhoea"], rev
+    assert not ambiguous("bukhar aur khansi nahi hai", SYMPTOMS["fever"])   # joined: both denied
     print("selftest ok")
 
 

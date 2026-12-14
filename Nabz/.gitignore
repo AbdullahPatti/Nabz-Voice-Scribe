@@ -1,32 +1,53 @@
-# Recordings (zips, clips, metadata.json), refs/ and per-clip results are tracked since 13 Nov 2026 (user's decision).
-# Still local only: big or re-downloadable files.
-data/synth/wav/
+# Never publish speech recordings, transcripts of them, or per-clip results: the speakers were promised this.
+recordings/
+refs/
+data/*
+!data/synth/
+data/synth/*
+!data/synth/texts.jsonl
+!data/synth_notes/
+data/synth_notes/*
+!data/synth_notes/items.jsonl
+results/*
+!results/note_summary.csv
+!results/asr_summary.csv
+!results/phone/
+
+# Models: only the small fine-tuned Whisper is tracked; the rest is on Google Drive or re-downloadable
 models/*
 !models/ft-synth-full-s250/
 models/ft-synth-full-s250/*
 !models/ft-synth-full-s250/ggml-model-q8_0.bin
+checkpoints/
 whisper.cpp/
 llama.cpp/
-.venv/
-__pycache__/
-*.log
-downloads/
-dl/
-run-*.txt
-checkpoints/
 phone_bundle/
-# Nabz-Note synthetic corpus: texts, manifest and ASR transcripts tracked; audio not
-data/synth_notes/wav/
-data/synth_notes/aug/
-data/synth_notes/calib_*/
-data/synth_notes_v2/wav/
-data/synth_notes_v2/aug/
-# Android app: build output, SDK path, cross-built engines (rebuilt by android/build_native.sh)
+
+# Android build output, SDK path, cross-built engines (rebuilt by android/build_native.sh)
 android/.gradle/
 android/build/
 android/app/build/
 android/local.properties
 android/app/src/main/jniLibs/
 android/native-build/
-android/build-apk.log
 android/models-for-phone/
+
+# Local working files and one-off research drivers
+.venv/
+__pycache__/
+*.log
+downloads/
+dl/
+run-*.txt
+/paper/
+/app/design/
+/README.md
+/NEXT_STEPS.md
+/plan.txt
+/nn_tables.sh
+/stage_*.sh
+/rerun_*.py
+/audit_overlap.py
+/asr_eval.py
+/stats_notes.py
+/prompts/note_system_v2.txt

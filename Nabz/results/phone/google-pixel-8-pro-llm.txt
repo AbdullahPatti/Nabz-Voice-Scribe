@@ -1,4 +1,4 @@
-# Nabz phone benchmark, note writer only 2026-12-05 (Termux output as pasted by the user; header lines not captured)
+# Nabz phone benchmark, note writer only 2026-12-05 
 device: Google Pixel 8 Pro  soc: Tensor G3  threads: 4  (same phone as google-pixel-8-pro.txt)
 
 ## Qwen_Qwen3.5-0.8B-Q4_K_M.gguf
@@ -28,7 +28,7 @@ peak_ram_mb 2670
 build: 961c376 (1)
 peak_ram_mb 3580
 
-# Second run, 2026-12-05 ~01:30 (Termux output as pasted by the user): 4B in Q4 quants
+# Second run, 2026-12-05 ~01:30 : 4B in Q4 quants
 ## Qwen_Qwen3.5-4B-Q4_0.gguf
 | model                          |       size |     params | backend    | threads |            test |                  t/s |
 | ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |

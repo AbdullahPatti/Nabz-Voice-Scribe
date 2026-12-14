@@ -5,12 +5,12 @@ battery: ?%
 
 ## speech to text (whisper-cli -l ur, default beam 5): wall seconds, peak RAM MB
 model clip audio_s wall_s peak_ram_mb
-ft-s250 hadi_dict_01 20 7.53 221
-ft-s250 merab-haroon_dict_05 37 11.56 260
-ft-s250 nouman-tanveer_own_01 12 6.20 220
-base hadi_dict_01 20 10.23 221
-base merab-haroon_dict_05 37 12.67 252
-base nouman-tanveer_own_01 12 8.03 220
+ft-s250 clip_typical 20 7.53 221
+ft-s250 clip_long 37 11.56 260
+ft-s250 clip_short 12 6.20 220
+base clip_typical 20 10.23 221
+base clip_long 37 12.67 252
+base clip_short 12 8.03 220
 
 ## note writer (llama-bench, Qwen3.5 4B IQ3_M): tokens per second; peak RAM MB
 | model                          |       size |     params | backend    | threads |            test |                  t/s |

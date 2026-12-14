@@ -1,5 +1,5 @@
 """Estimated seconds per note on the Pixel 8 Pro, from each note's own token counts and the throughput measured on
-that phone (RUN_NOTES "Phone test" sections, llama-bench -p 400 -n 360 -t 4):
+that phone (README "Phone test" sections, llama-bench -p 400 -n 360 -t 4):
 
     seconds = prompt_tokens / prompt_tps + generated_tokens / gen_tps        (cold start, no prompt cache)
 

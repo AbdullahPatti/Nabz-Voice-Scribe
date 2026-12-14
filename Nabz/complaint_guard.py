@@ -60,11 +60,12 @@ def negated_only(transcript, symptom):
     return seen > 0 and neg == seen, ev
 
 
-def guard(note, transcript):
+def guard(note, transcript, unclear=None):
+    """unclear(symptom) -> True keeps the complaint (the app passes grounding.ambiguous; the evaluated runs do not)."""
     keep, moved = [], []
     for c in note.get("complaints") or []:
         ok, ev = negated_only(transcript, c.get("symptom") or "")
-        if ok:
+        if ok and not (unclear and unclear(c.get("symptom") or "")):
             moved.append((c.get("symptom"), ev))
             if len(note["negatives"]) < 10:
                 note["negatives"].append("no " + c["symptom"])
@@ -75,7 +76,7 @@ def guard(note, transcript):
 
 
 def recover(note, transcript):
-    """Post hoc (added after the test run, RUN_NOTES): a grammar symptom the transcript only ever says with a
+    """Post hoc (added after the test run, README): a grammar symptom the transcript only ever says with a
     negation, and that the note does not mention at all, is added to the negatives."""
     have = " ".join((note.get("negatives") or []) +
                     [c.get("symptom") or "" for c in note.get("complaints") or []]).lower()

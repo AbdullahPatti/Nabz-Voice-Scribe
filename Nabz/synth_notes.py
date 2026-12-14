@@ -62,7 +62,7 @@ FOLLOW_EN = {"{n} din baad dobara aayein": "after {n} days", "ek hafte baad dikh
              "do hafte baad check up": "after 2 weeks"}
 READ_EN = {"BP": "BP {a}/{b}", "sugar": "blood sugar {a}", "temperature": "temperature {a} F", "pulse": "pulse {a}",
            "oxygen": "SpO2 {a}%", "weight": "weight {a} kg", "platelets": "platelets {a},000", "HB": "Hb {a}"}
-# v2 (RUN_NOTES "Nabz-Note v2"): more negatives per dictation, more phrasings, negatives said as one list
+# v2 (README "Nabz-Note v2"): more negatives per dictation, more phrasings, negatives said as one list
 NEG_V2 = NEG + ["{s} ki koi shikayat nahi", "{s} nahi hota", "{s} nahi hua", "{s} wagaira nahi", "na hi {s} hai",
                 "{s} ka masla nahi", "no {s}", "{s} nahi aate"]
 LIST_V2 = ["{a} nahi, {b} nahi", "na {a} hai na {b}", "{a} aur {b} nahi hai"]
@@ -167,7 +167,7 @@ def main():
     ap.add_argument("--n", type=int, default=8000)
     ap.add_argument("--seed", type=int, default=29)
     ap.add_argument("--out", default="data/synth_notes/items.jsonl")
-    ap.add_argument("--v2", action="store_true", help="richer negation (RUN_NOTES, Nabz-Note v2)")
+    ap.add_argument("--v2", action="store_true", help="richer negation (README, Nabz-Note v2)")
     args = ap.parse_args()
     global V2
     V2 = args.v2

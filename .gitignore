@@ -1,1 +1,4 @@
 .vscode/
+# local only
+/plan.txt
+/Preface/

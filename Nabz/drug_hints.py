@@ -1,7 +1,7 @@
 """Phonetic drug-name hints: cross-script sound-alike candidates from the lexicon, for the note writer.
 
 Whisper writes drug names as garbled Urdu script ("پر اندال" for Panadol). A consonant-skeleton match against the
-lexicon recovers most of them, but snapping the transcript to the match inserts false drugs (see RUN_NOTES, drug
+lexicon recovers most of them, but snapping the transcript to the match inserts false drugs (see README, drug
 lexicon experiments). Here the transcript is left unchanged: the candidates go to the LLM as hints, and the LLM keeps
 only those used as a treatment in context. drug_check.py and negation_guard.py still run on its output.
 
