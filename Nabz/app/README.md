@@ -16,6 +16,10 @@ microphone ─► 16 kHz WAV ─► whisper.cpp, fine-tuned base (A) ─┐
   (`checked` or `confirm` with the reason), the do-not-give list, the two transcripts and per-stage timings.
 - `config.json` (PC) / `config.phone.json` (Termux): binary and model paths.
 
+Grounding first (`grounding.py`): anything the note writer wrote that is not heard in A or B is removed (medicines,
+complaints, tests, advice, follow-up) and listed under "What Nabz heard"; repeated lines merge; a drug written out in
+both transcripts, or a symptom said, that the note missed is added for the doctor to confirm (RUN_NOTES, 14 Dec).
+
 Nothing is auto-accepted: a medicine the gate flags is shown with its reason, and a medicine said with a negation is
 moved to "do not give - confirm". A complaint the transcript only ever says with a negation ("bukhar nahi") is moved
 to the negatives, labelled "moved from complaints - confirm" (`complaint_guard.py`).

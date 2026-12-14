@@ -9,7 +9,7 @@ The phone app: speak a dictation, get a checked note, all on the phone. It ships
 | recording | `MainActivity.java`: Android `AudioRecord`, 16 kHz mono 16-bit, pause, discard, 3 min cap |
 | speech | `whisper-cli` (whisper.cpp, same source as the PC) with ASR A = `models/ft-synth-full-s250/ggml-model-q8_0.bin` and ASR B = stock `ggml-base-q8_0.bin` |
 | note writer | `llama-server` (llama.cpp b11912, as on the PC) kept loaded with `nn-0.8b-dual-q4_0.gguf`, 4 threads, ctx 2048 |
-| pipeline + safety gate | Python 3.12 via Chaquopy: `pipeline.py`, `nabznote.py`, `drug_check.py`, `negation_guard.py`, `complaint_guard.py`, `nabzlib.py` copied in at build time (`stageNabzPython`) |
+| pipeline + safety gate | Python 3.12 via Chaquopy: `pipeline.py`, `nabznote.py`, `drug_check.py`, `negation_guard.py`, `complaint_guard.py`, `grounding.py`, `nabzlib.py` copied in at build time (`stageNabzPython`) |
 
 Models (661 MB) are not in the APK: a 700 MB APK stalled the Pixel installer (7 Dec), so the APK is ~20 MB and on
 first launch the splash asks for the three model files (`./gradlew modelsForPhone` writes them to
@@ -41,7 +41,7 @@ Look at the screens on the PC without a phone: serve `app/src/main/assets/web/` 
 
 ## Install on the phone
 
-1. Put `NabzScribe-0.2.apk`, `nabz-asr-primary.bin`, `nabz-asr-witness.bin` and `nabz-note-writer.gguf` on the phone
+1. Put `NabzScribe-0.3.apk` (0.3, 14 Dec: grounding gate; installs over 0.2, models stay), `nabz-asr-primary.bin`, `nabz-asr-witness.bin` and `nabz-note-writer.gguf` on the phone
    (Google Drive upload from the PC, then Download on the phone; or `adb install -r` plus `adb push` to Download/).
 2. Open the APK and install (allow unknown apps; Play Protect: More details, Install anyway).
 3. Open Nabz Scribe, tap "Choose the 3 model files" and select the three files in Downloads. It copies them, loads

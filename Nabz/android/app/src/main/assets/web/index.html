@@ -511,8 +511,10 @@ function renderNote() {
       <div style="display:flex;flex-direction:column"><div class="cap">Follow up</div><div style="font-size:15px;font-weight:700">${ed("u", cap1(n.follow_up))}</div></div></section>`;
 
   const s = cur.seconds || {}, l = cur.llm || {};
+  const left = (cur.review || []).filter(r => r.status === "removed").map(r => r.name);
   html += `<details class="card rise" style="padding:14px 16px;animation-delay:.25s"><summary class="cap" style="display:flex;justify-content:space-between">What Nabz heard<span style="text-transform:none;letter-spacing:0">${s.total != null ? "written in " + s.total + " s" : ""}</span></summary>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px;font-size:13px;line-height:1.55;color:var(--soft)">
+      ${left.length ? `<div><b style="color:var(--ink)">Left out, not heard in the recording</b>: ${left.map(esc).join(", ")}</div>` : ""}
       <div><b style="color:var(--ink)">Listener A</b> (tuned): ${esc(cur.transcript)}</div>
       <div><b style="color:var(--ink)">Listener B</b> (witness): ${esc(cur.witness)}</div>
       <div style="font-size:12px;color:var(--mute)">Times on this phone: listener A ${s.asr_primary ?? "-"} s · B ${s.asr_witness ?? "-"} s · note ${s.note ?? "-"} s · total ${s.total ?? "-"} s${l.predicted_n ? " · " + l.predicted_n + " tokens at " + (+l.predicted_per_second || 0).toFixed(1) + "/s" : ""}</div></div></details>`;

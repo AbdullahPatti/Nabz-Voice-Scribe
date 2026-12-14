@@ -926,3 +926,34 @@ The mix lands between v1 and v2 on every column: a clean trade between medicines
 It is also **rejected** by the same rule (42% < 50% medicines). v1 stays. This was the third look at the same 13 dev
 notes, so no further grammar changes will be tuned on Hadi. The next negation idea needs new dev data (new speaker
 or own-words clips), or a loss weighting fixed in advance.
+
+## App: grounding gate after the first Pixel 8 Pro use (14 December 2026)
+
+The user tried APK 0.2 on the Pixel 8 Pro with their own dictations (about 88 s each). It said abdominal pain and
+vomiting, Panadol and a Brufen injection. The note had abdominal pain only, plus fever and heartburn nobody said, five
+other medicines, advice and a follow-up date nobody said. A second try (two medicines said) gave ten medicine lines:
+one name 3 times, another 7 times, both wrong. Cause: the 0.8B note writer invents medicines and loops, and its corpus
+has a follow-up in 60% of notes and advice in 40%, so it adds them by habit; the old gate only *flagged* an unheard
+medicine, so the doctor still saw it.
+
+New step `grounding.py`, run by `app/pipeline.py` before the old checks, no model: an item stays only if it is
+heard in transcript A or witness B (medicines by the drug_check fuzzy match; symptoms, tests, advice and follow-up
+by word tables in Roman Urdu, Urdu script and English); repeated lines merge into one; a lexicon drug written out in
+both A and B that the note lacks is added for the doctor to confirm (12/12 such names on the recorded clips were
+really said); symptoms said and missing are added; a complaint that one transcript says with a negation and the other
+without is moved to the negatives with Confirm. Removed items are listed in the note under "What Nabz heard".
+
+Stored notes re-gated (score_note.py unchanged; +gate1 = old app gate, +gate2 = new), phone model nn-0.8b-dual Q4_0:
+
+| split | gate | medicine recall | wrong medicines shown | avoid violations | negatives recall | negation flips |
+|---|---|---|---|---|---|---|
+| dev (Hadi, 13) | old | 46% | 11 | 0 | 49% | 2 |
+| dev (Hadi, 13) | new | 54% | 3 | 0 | 47% | 2 |
+| test (Merab + Nouman, 26) | old | 50% | 24 | 0 | 50% | 4 |
+| test (Merab + Nouman, 26) | new | 50% | 3 | 0 | 55% | 4 |
+
+The word tables and the negation rules (negation before the word, "jab bukhar ho" is a condition, the two
+transcripts disagreeing) were set while looking at flips on all three speakers, so the test row is not a clean
+held-out number; it is an app fix, not a paper result. What it cannot fix: a medicine the speech step garbles in both
+transcripts is still missed (medicine recall stays ~50%). That is the ASR, and the next thing to work on. The per-clip
++gate1/+gate2 notes stay local (they hold speakers' transcripts; the repo is public).

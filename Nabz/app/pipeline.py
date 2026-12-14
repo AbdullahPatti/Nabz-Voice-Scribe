@@ -5,7 +5,10 @@
        the independent witness.
     2. Note writer (llama-server, kept loaded): Nabz-Note reads A and B and writes NabzNote lines, which become
        the JSON note (nabznote.to_note).
-    3. Safety gate, no model: every medicine must be a lexicon drug, said in A and heard in B, otherwise it is
+    3. Grounding (grounding.py): anything the note writer wrote that is not heard in A or B is removed (medicines,
+       complaints, tests, advice, follow-up), repeated lines are merged, and drugs and symptoms that were said but
+       left out are added.
+    4. Safety gate, no model: every medicine must be a lexicon drug, said in A and heard in B, otherwise it is
        flagged for the doctor; a medicine followed by a negation in the transcript is moved to "avoid - confirm".
        Nothing is auto-accepted that the gate flags.
 
@@ -23,6 +26,7 @@ sys.path.insert(0, str(HERE.parent))  # nabzlib, nabznote, drug_check, negation_
 
 from complaint_guard import guard as complaint_guard  # noqa: E402
 from drug_check import in_lexicon, load_lexicon  # noqa: E402
+from grounding import ground  # noqa: E402
 from nabzlib import find_term  # noqa: E402
 from nabznote import SYSTEM, SYSTEM_SINGLE, lexicon_grammar, to_note, user_message  # noqa: E402
 from negation_guard import negated  # noqa: E402
@@ -43,6 +47,7 @@ class Pipeline:
         self.lex = load_lexicon(Path(self.p("lexicon")))
         names = [l.strip() for l in Path(self.p("lexicon")).read_text(encoding="utf-8").splitlines()
                  if l.strip() and not l.startswith("#")]
+        self.names = names
         self.grammar = lexicon_grammar(names) if self.cfg.get("lex_grammar") else None
 
     def asr(self, model_key, wav):
@@ -68,12 +73,17 @@ class Pipeline:
         return resp.get("content", "").strip(), time.perf_counter() - t0, resp.get("timings", {})
 
     def gate(self, note, a, b):
-        """Returns the note plus a review list: one entry per medicine with ok / reasons."""
-        review, keep = [], []
+        """Returns the note plus a review list: one entry per medicine with ok / reasons, and one per item the
+        grounding step removed (not heard) or added (heard, missed by the note writer)."""
+        note, grounded = ground(note, a, b, self.names)
+        added = {r["name"] for r in grounded if r["status"] == "added"}
+        review, keep = [r for r in grounded if r["name"] not in added], []
         for m in note["medications"]:
             name = m.get("name") or ""
             said, neg, evidence = negated(a, name)
-            reasons = []
+            if not neg:
+                said, neg, evidence = negated(b, name)
+            reasons = ["missing from the note writer's note, heard in both transcripts: add the dose"] if name in added else []
             if not in_lexicon(name, self.lex):
                 reasons.append("not in drug list")
             if not find_term(a, [name]):
@@ -92,6 +102,8 @@ class Pipeline:
             note["negatives"] = [f"{x} (moved from complaints: \"{ev}\" - confirm)" if x == "no " + sym else x
                                  for x in note["negatives"]]
             review.append({"name": sym, "status": "complaint moved to negatives", "reasons": ["negation: " + ev]})
+        note["negatives"] = list(dict.fromkeys(note["negatives"]))
+        note["drugs_to_avoid"] = list(dict.fromkeys(note["drugs_to_avoid"]))
         return note, review
 
     def run(self, wav):
